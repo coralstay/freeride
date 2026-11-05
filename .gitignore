@@ -1,0 +1,28 @@
+# 모든 하위 프로젝트 디렉토리는 각자 독립된 Git 저장소로 관리하므로 루트 Git에서는 전체 차단한다
+/*/
+dev-toolchain
+
+# 하위 컴포넌트 디렉토리 목록
+architecture/
+business/
+coding-style-refactoring-principles/
+databases/
+dev-toolchain/
+devOps-LifeCycle/
+doctree/
+handcrafted-cpp/
+handcrafted-java/
+handcrafted-python/
+handcrafted-ts/
+learning/
+math/
+real-estate/
+research/
+
+# macOS
+.DS_Store
+
+# 공개 저장소 제외 (TASK-16, 2026-10-31)
+*.pdf
+*.epub
+.opensource/
