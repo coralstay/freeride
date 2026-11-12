@@ -1,3 +1,12 @@
+# ---
+# title: layout
+# description: freeride 워크스페이스의 하위 컴포넌트와 프로필별 디렉토리·필수 파일 규격을 정의한 레이아웃 명세
+# authors: [coralstay]
+# license: AGPL-3.0-only
+# status: draft
+# created_date: '2026-11-06'
+# updated_date: '2026-11-06'
+# ---
 # freeride 워크스페이스 컴포넌트 구성 및 디렉토리 레이아웃 명세서
 schema_version: 1
 
