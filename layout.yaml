@@ -27,7 +27,7 @@ components:
     profile: "controller"
     path: "./doctree"
     repository: "git@github.com:coralstay/doctree.git"
-    role: "구글 드라이브 도서 대장 관리, 3-Way 동기화, 디렉토리 스캐폴딩 및 PDF 파싱 CLI"
+    role: "구글 드라이브 도서 대장 관리, 3-Way 동기화, 디렉토리 스캐폴딩(.doctree-track.yaml) 및 전사(ocr/vlm)·IR(migrate/validate/parse)·실습(practice) 통합 파이프라인 SSOT 컨트롤러 CLI"
 
   handcrafted-cpp:
     profile: "handcrafted"
