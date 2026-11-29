@@ -45,7 +45,7 @@ components:
     profile: "handcrafted"
     path: "./handcrafted-python"
     repository: "git@github.com:coralstay/handcrafted-python.git"
-    role: "Python 코어 및 AI·머신러닝·LLM·데이터 과학(ml/, llm/, data-science/, certifications/) 실습 프레임워크"
+    role: "Python 코어 및 AI·머신러닝·LLM·데이터 과학·데이터 자격증(ADP·빅분기) 실습 프레임워크 (contents/<도서명>/ 평탄 1:1 미러링 기준 구현)"
 
   handcrafted-ts:
     profile: "handcrafted"
@@ -57,13 +57,13 @@ components:
     profile: "handcrafted"
     path: "./math"
     repository: null
-    role: "수학 14권(이산수학·수리논리·해석학·위상수학·선형대수·공업수학·수치해석·통계학) 수식·증명·코드 실습 프레임워크"
+    role: "수학 13권(이산수학·수리논리·해석학·위상수학·선형대수·공업수학·수치해석·수리통계학) 수식·증명·코드 실습 프레임워크"
 
   coding-style-refactoring-principles:
     profile: "handcrafted"
     path: "./coding-style-refactoring-principles"
     repository: "git@github.com:coralstay/coding-style-refactoring-principles.git"
-    role: "소프트웨어 공학 9대 명저 클린 코드·리팩터링·테스팅 다국어 실습 프레임워크"
+    role: "소프트웨어 공학 명저 클린 코드·리팩터링·객체지향·테스팅 다국어 실습 프레임워크"
 
   databases:
     profile: "handcrafted"
@@ -75,13 +75,25 @@ components:
     profile: "handcrafted"
     path: "./devOps-LifeCycle"
     repository: "git@github.com:coralstay/devOps-LifeCycle.git"
-    role: "Terraform 기반 AWS 클라우드 인프라·아키텍처·보안 자격증 실습 프레임워크"
+    role: "Terraform 기반 AWS 클라우드 인프라·대규모 아키텍처·네트워크·관찰 가능성 실습 프레임워크"
+
+  it-certifications:
+    profile: "handcrafted"
+    path: "./it-certifications"
+    repository: null
+    role: "IT 자격증 8권(정보보안기사·리눅스마스터·컴퓨터일반·컴활) 이론·기출·명령어 실습 프레임워크"
 
   real-estate:
     profile: "handcrafted"
     path: "./real-estate"
     repository: null
-    role: "부동산·감정평가사·도시개발법·토지보상·법문서(17권) 실무 계산 및 사례 실습 프레임워크"
+    role: "부동산·감정평가사·도시개발법·PF·토지보상(14권) 실무 계산 및 사례 실습 프레임워크"
+
+  law:
+    profile: "handcrafted"
+    path: "./law"
+    repository: null
+    role: "법률·법문서 작성·행정법·판례·조문(3권+확장) 요건사실 및 사례 실습 프레임워크"
 
   architecture:
     profile: "handcrafted"
