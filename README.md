@@ -14,7 +14,7 @@
 
 ## 1. 현재 진행 현황 (Progress Tracker)
 
-* [완료] 사전 준비 : 8개 전체 프로젝트의 도서 보관 폴더를 contents/ 로 통일
+* [완료] 사전 준비 : `layout.yaml` 기준 15개 하위 컴포넌트(독립 Git 저장소 8개 + 스캐폴딩 트랙 7개) 토폴로지 정립 및 도서 보관 폴더를 `contents/`로 통일
 * [완료] Step 0 (doctree 개선) : 구글 드라이브 무규칙 PDF 대장 자동 갱신 (doctree update / classify / audit)
 * [완료] Step 1 (3-Way 동기화) : 드라이브 ⟷ 로컬 contents/ 변경 감지 및 3-Way 비교·가져오기 (doctree sync / pull)
 * [완료] Step 2 (구조 스캐폴딩) : 로컬 프로젝트 디렉토리 구조 강제 생성 및 규격 입출력 (doctree layout / scaffold)
@@ -42,7 +42,7 @@
                                        ▼
   ┌──────────────────────────────────────────────────────────────────────────┐
   │ Step 1. 양방향 변경 감지 & 3-Way 비교 ($ doctree sync / pull)            │
-  │   • 드라이브 스냅샷(SHA-256) ⟷ 로컬 8개 프로젝트 contents/(SHA-256) 대조 │
+  │   • 드라이브 스냅샷(SHA-256) ⟷ 로컬 트랙별 contents/(SHA-256) 전수 대조 │
   │   • 판별 결과 (터미널 출력):                                             │
   │     ① 드라이브에만 있는 것  ② 로컬에만 있는 것  ③ 양쪽 일치하는 것       │
   └────────────────────────────────────┬─────────────────────────────────────┘
@@ -51,7 +51,7 @@
   ┌──────────────────────────────────────────────────────────────────────────┐
   │ Step 2. 로컬 프로젝트 구조 강제 ($ doctree scaffold <프로필> <경로>)     │
   │   • 모든 프로젝트를 표준 폴더 구조로 생성 및 보정                        │
-  │   • 표준 폴더: contents/ , content_data/ , practice/ , scripts/ , tips/  │
+  │   • 표준 폴더: contents/, content_data/, practice/, scripts/, tips/, .opensource/ │
   └────────────────────────────────────┬─────────────────────────────────────┘
                                        │
                                        ▼
@@ -90,8 +90,8 @@
 ---
 
 ### Step 1. 양방향 변경 감지 & 3-Way 정합성 확인 (doctree sync & pull)
-구글 드라이브와 로컬 8개 프로젝트의 contents/ 폴더를 비교해 파일 일치 여부를 판별합니다.
-* 할 일 1 (고속 로컬 스캔): 로컬 8개 프로젝트의 contents/ 폴더를 재귀 탐색하되, 변경된 파일만 SHA-256을 다시 계산하는 캐시(`snapshots/.local_contents_cache.json`)를 두어 즉시 감지합니다.
+구글 드라이브와 `layout.yaml`에 정의된 전체 로컬 트랙의 `contents/` 폴더를 비교해 파일 일치 여부를 판별합니다.
+* 할 일 1 (고속 로컬 스캔): 각 트랙의 `contents/` 폴더를 재귀 탐색하되, 변경된 파일만 SHA-256을 다시 계산하는 캐시(`snapshots/.local_contents_cache.json`)를 두어 즉시 감지합니다.
 * 할 일 2 (3-Way 판별 및 출력): 폴더 구조가 달라도 SHA-256 해시로 비교하여 터미널 화면에 다음 3가지를 출력합니다.
   1. 드라이브에만 있는 것 (Drive Only): 드라이브 스냅샷에는 있지만 로컬 프로젝트 어디에도 안 쓰인 문서
   2. 로컬에만 있는 것 (Local Only): 로컬 contents/ 에 새로 넣었지만 드라이브에는 아직 안 올린 문서
@@ -102,12 +102,12 @@
 
 ### Step 2. 로컬 프로젝트 디렉토리 구조 강제 (doctree layout / scaffold)
 모든 로컬 프로젝트가 일관된 폴더 구조를 갖도록 템플릿(`config/project_layout_profiles.yaml`)으로 강제하며, 다른 컴포넌트들은 `doctree layout get|set|add|remove` CLI 명령으로 규격 데이터를 입출력합니다.
-* handcrafted 프로필 (handcrafted-cpp/java/python, databases, coding-style-..., devOps-LifeCycle):
-  * contents/ (원문 PDF), content_data/ (중간 결과물), practice/ (최종 실습 코드), scripts/ (run.sh, test.sh, locate.sh, snippets.sh, help.sh), tips/
-* research 프로필 (research):
-  * contents/, content_data/, notes/, experiments/
-* toolchain 프로필 (dev-toolchain):
-  * contents/, docs/, scripts/, spec/
+* `controller` 프로필 (`doctree`):
+  * `config/`, `snapshots/`, `src/`, `tests/`
+* `handcrafted` 프로필 (독립 저장소 6종: `handcrafted-cpp`/`java`/`python`, `databases`, `coding-style-refactoring-principles`, `devOps-LifeCycle` + 스캐폴딩 트랙 7종: `handcrafted-ts`, `math`, `real-estate`, `architecture`, `business`, `learning`, `research` — 구 `research` 프로필은 `handcrafted`로 통합):
+  * `contents/` (원문 PDF), `content_data/` (중간 결과물), `practice/` (최종 실습 코드), `scripts/` (`run.sh`, `test.sh`, `reset.sh`, `locate.sh`, `snippets.sh`, `help.sh`), `tips/`, `.opensource/`
+* `toolchain` 프로필 (`dev-toolchain` → `../dev-tools/dev-toolchain` 심볼릭 링크):
+  * `contents/`, `docs/`, `scripts/`, `spec/`
 
 ---
 
@@ -223,28 +223,30 @@ digraph BTreeIndex {
   ├── config/
   │   ├── category_tree.yaml            : 16개 대분야·55개 세부분야 고정 분류 트리 정의서
   │   ├── content_category_map.yaml     : 구글 드라이브 파일 ID를 세부분야 ID에 연결한 배정 매핑표
-  │   └── project_layout_profiles.yaml  : 로컬 프로젝트 폴더 구조 템플릿(handcrafted, research, toolchain) 정의서
+  │   └── project_layout_profiles.yaml  : 로컬 프로젝트 폴더 구조 템플릿(handcrafted, toolchain) 정의서
   │
   ├── src/doctree/                   : PyPA 표준 src-layout + 스스로 설명하는(Self-Documenting) 모듈 구조 (tests/ 와 1:1 대칭)
   │   │                                [작명·패키지 원칙: Code Complete 2판 Ch.5.2/6.6(패키지 분할), Ch.7.3/11.1(문제 지향적 명명), Ch.32(Self-Documenting Code)
   │   │                                 적용 PEP: PEP 517/518/621, PEP 544(Protocol), PEP 557(dataclass slots), PEP 562(모듈 __getattr__), PEP 563/604(타입), PEP 589(TypedDict), StrEnum(3.11)]
-  │   ├── runtime_env/{workspace_settings,layout_profile_store,project_scaffolder,boundary_errors}.py
-  │   ├── drive_ledger/{drive_pdf_fetcher,snapshot_diff_tracker,workspace_sync_engine}.py
-  │   ├── content_taxonomy/{category_classifier,duplicate_and_naming_linter,practice_kata_builder}.py
+  │   ├── runtime_env/{workspace_settings,layout_profile_store,project_scaffolder,track_manifest,boundary_errors}.py
+  │   ├── drive_sync/{contents_organizer,drive_pdf_fetcher,snapshot_diff_tracker,workspace_sync_engine}.py
+  │   ├── content_taxonomy/{category_classifier,duplicate_and_naming_linter,practice_kata_builder,snippet_registry}.py
   │   ├── pdf_threat_audit/{pdf_byte_inspector,pdf_page_ingestor,threat_intel_client}.py
-  │   └── doctree_cli/{command_dispatcher,terminal_tree_renderer}.py
+  │   ├── pipeline/{book_structurer,ocr_pdf.swift,section_ir,two_stage_vlm,verify_rules,vision_ocr,vlm_prompts}.py
+  │   └── doctree_cli/{command_dispatcher,terminal_tree_renderer}.py   (17개 CLI 서브커맨드: organize/ocr/vlm/validate/migrate 포함)
   │
-  ├── tests/                         : src/doctree/ 와 1:1 동일한 디렉토리·파일 구조의 오프라인 단위 테스트
-  │   ├── runtime_env/{test_workspace_settings,test_layout_profile_store,test_project_scaffolder,test_boundary_errors}.py
-  │   ├── drive_ledger/{test_drive_pdf_fetcher,test_snapshot_diff_tracker,test_workspace_sync_engine}.py
-  │   ├── content_taxonomy/{test_category_classifier,test_duplicate_and_naming_linter,test_practice_kata_builder}.py
+  ├── tests/                         : src/doctree/ 와 1:1 동일한 6개 도메인 디렉토리·파일 구조의 오프라인 단위 테스트
+  │   ├── runtime_env/{test_workspace_settings,test_layout_profile_store,test_project_scaffolder,test_track_manifest,test_boundary_errors}.py
+  │   ├── drive_sync/{test_contents_organizer,test_drive_pdf_fetcher,test_snapshot_diff_tracker,test_workspace_sync_engine}.py
+  │   ├── content_taxonomy/{test_category_classifier,test_duplicate_and_naming_linter,test_practice_kata_builder,test_snippet_registry}.py
   │   ├── pdf_threat_audit/{test_pdf_byte_inspector,test_pdf_page_ingestor,test_threat_intel_client}.py
+  │   ├── pipeline/{test_book_structurer,test_section_ir,test_two_stage_vlm,test_verify_rules,test_vision_ocr,test_vlm_prompts}.py
   │   └── doctree_cli/{test_command_dispatcher,test_terminal_tree_renderer}.py
   │
   └── snapshots/
       ├── YYYY-MM-DD.json            : 구글 드라이브 전체 PDF 목록 스냅샷 (ID, 이름, SHA-256, 용량, 경로)
       ├── .vt_cache.json             : SHA-256 해시별 보안 평판 조회 캐시
-      └── .local_contents_cache.json : 로컬 8개 프로젝트 contents/ 파일들의 SHA-256 해시 캐시 (Step 1)
+      └── .local_contents_cache.json : 로컬 전체 트랙 contents/ 파일들의 SHA-256 해시 캐시 (Step 1)
 
 
 ================================================================================
