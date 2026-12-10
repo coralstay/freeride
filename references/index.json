@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-10 16:59:16 UTC+09:00",
+  "generated_at": "2026-12-10 22:42:08 UTC+09:00",
   "store_root": ".opensource",
   "snapshot_pointer": "2026-10-28.json",
   "doctree_pointers": {
@@ -44,7 +44,7 @@
         "aws-well-architected"
       ],
       "tracks": [
-        "devOps-LifeCycle"
+        "cloud-devops"
       ]
     },
     {
@@ -198,7 +198,7 @@
         "oci-runtime-image-spec"
       ],
       "tracks": [
-        "devOps-LifeCycle"
+        "cloud-devops"
       ]
     },
     {
@@ -269,7 +269,7 @@
       ],
       "tracks": [
         "handcrafted-cpp",
-        "devOps-LifeCycle"
+        "networking"
       ]
     },
     {
@@ -358,7 +358,8 @@
         "oci-runtime-image-spec"
       ],
       "tracks": [
-        "devOps-LifeCycle"
+        "cloud-devops",
+        "software-architecture"
       ]
     },
     {
@@ -515,7 +516,8 @@
         "graphql-spec"
       ],
       "tracks": [
-        "devOps-LifeCycle"
+        "cloud-devops",
+        "software-architecture"
       ]
     },
     {
@@ -635,7 +637,7 @@
         "iso-iec-ieee-42010"
       ],
       "tracks": [
-        "devOps-LifeCycle",
+        "software-architecture",
         "databases"
       ]
     },
@@ -699,7 +701,9 @@
         "oci-runtime-image-spec"
       ],
       "tracks": [
-        "devOps-LifeCycle",
+        "cloud-devops",
+        "software-architecture",
+        "networking",
         "research"
       ]
     },
@@ -731,7 +735,8 @@
         "cncf-k8s-api"
       ],
       "tracks": [
-        "devOps-LifeCycle"
+        "cloud-devops",
+        "software-architecture"
       ]
     },
     {
@@ -797,7 +802,8 @@
       ],
       "tracks": [
         "handcrafted-cpp",
-        "devOps-LifeCycle",
+        "networking",
+        "software-architecture",
         "it-certifications",
         "research"
       ]
@@ -980,7 +986,7 @@
         "oci-runtime-image-spec"
       ],
       "tracks": [
-        "devOps-LifeCycle"
+        "cloud-devops"
       ]
     },
     {
@@ -1069,7 +1075,7 @@
         "ieee-1003-1-posix"
       ],
       "tracks": [
-        "devOps-LifeCycle"
+        "cloud-devops"
       ]
     },
     {
@@ -1128,7 +1134,9 @@
         "rfc-8446-tls13"
       ],
       "tracks": [
-        "devOps-LifeCycle"
+        "networking",
+        "cloud-devops",
+        "software-architecture"
       ]
     },
     {
@@ -1254,7 +1262,9 @@
         "opentelemetry-spec"
       ],
       "tracks": [
-        "devOps-LifeCycle"
+        "cloud-devops",
+        "software-architecture",
+        "networking"
       ]
     },
     {
@@ -1378,7 +1388,7 @@
       ],
       "tracks": [
         "databases",
-        "devOps-LifeCycle",
+        "software-architecture",
         "research"
       ]
     },
@@ -1439,7 +1449,8 @@
         "openmetrics-spec"
       ],
       "tracks": [
-        "devOps-LifeCycle"
+        "cloud-devops",
+        "software-architecture"
       ]
     },
     {
@@ -1908,7 +1919,7 @@
         "aws-well-architected"
       ],
       "tracks": [
-        "devOps-LifeCycle"
+        "cloud-devops"
       ]
     },
     {
@@ -1939,7 +1950,7 @@
         "aws-well-architected"
       ],
       "tracks": [
-        "devOps-LifeCycle"
+        "cloud-devops"
       ]
     },
     {
@@ -2159,7 +2170,8 @@
       ],
       "tracks": [
         "databases",
-        "devOps-LifeCycle"
+        "software-architecture",
+        "cloud-devops"
       ]
     },
     {
@@ -2186,7 +2198,7 @@
         "ieee-1003-1-posix"
       ],
       "tracks": [
-        "devOps-LifeCycle"
+        "cloud-devops"
       ]
     }
   ],
@@ -9372,13 +9384,13 @@
       ]
     },
     {
-      "item_id": "contents:devOps-LifeCycle/docs-podman-io-en-stable",
+      "item_id": "contents:cloud-devops/docs-podman-io-en-stable",
       "origin": "local_corpus",
       "category_id": "infrastructure.containers-cloud",
       "category": "인프라·DevOps·클라우드",
       "subcategory": "컨테이너·클라우드",
       "title": "docs-podman-io-en-stable",
-      "track": "devOps-LifeCycle",
+      "track": "cloud-devops",
       "identifier": "",
       "sources": [
         "kubernetes",

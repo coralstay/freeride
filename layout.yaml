@@ -74,11 +74,23 @@ components:
     repository: "git@github.com:coralstay/databases.git"
     role: "데이터베이스 18권 SQL·스키마·실행계획 튜닝 실습 프레임워크"
 
-  devOps-LifeCycle:
+  cloud-devops:
     profile: "handcrafted"
-    path: "./devOps-LifeCycle"
-    repository: "git@github.com:coralstay/devOps-LifeCycle.git"
-    role: "Terraform 기반 AWS 클라우드 인프라·대규모 아키텍처·네트워크·관찰 가능성 실습 프레임워크"
+    path: "./cloud-devops"
+    repository: "git@github.com:coralstay/cloud-devops.git"
+    role: "클라우드(AWS)·컨테이너(Docker·Kubernetes·Podman)·DevOps·관찰 가능성·신뢰성(9권+공식문서 3종) 실습 프레임워크"
+
+  software-architecture:
+    profile: "handcrafted"
+    path: "./software-architecture"
+    repository: "git@github.com:coralstay/software-architecture.git"
+    role: "소프트웨어 아키텍처·대규모 분산 시스템(DDIA)·확장성·API(REST·GraphQL) 설계(10권) 실습 프레임워크"
+
+  networking:
+    profile: "handcrafted"
+    path: "./networking"
+    repository: "git@github.com:coralstay/networking.git"
+    role: "컴퓨터 네트워크·HTTP·데이터통신·통신이론·멀티미디어(4권) 프로토콜 실습 프레임워크"
 
   it-certifications:
     profile: "handcrafted"

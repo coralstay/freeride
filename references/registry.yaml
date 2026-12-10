@@ -31,7 +31,7 @@ sources:
   standards:
   - aws-well-architected
   tracks:
-  - devOps-LifeCycle
+  - cloud-devops
   current_version: null
   latest_version: 2.43.6
   latest_checked_at: 2026-12-10 16:05:38 UTC+09:00
@@ -137,7 +137,7 @@ sources:
   standards:
   - oci-runtime-image-spec
   tracks:
-  - devOps-LifeCycle
+  - cloud-devops
   current_version: v2.0.2
   latest_version: v2.4.3
   latest_checked_at: 2026-12-10 16:05:38 UTC+09:00
@@ -189,7 +189,7 @@ sources:
   - rfc-8446-tls13
   tracks:
   - handcrafted-cpp
-  - devOps-LifeCycle
+  - networking
   current_version: null
   latest_version: curl-8_24_0
   latest_checked_at: 2026-12-10 16:05:38 UTC+09:00
@@ -248,7 +248,8 @@ sources:
   standards:
   - oci-runtime-image-spec
   tracks:
-  - devOps-LifeCycle
+  - cloud-devops
+  - software-architecture
   current_version: main-5d9e0a17ab35
   latest_version: null
   latest_checked_at: null
@@ -358,7 +359,8 @@ sources:
   standards:
   - graphql-spec
   tracks:
-  - devOps-LifeCycle
+  - cloud-devops
+  - software-architecture
   current_version: October2021
   latest_version: September2026
   latest_checked_at: 2026-12-10 16:05:38 UTC+09:00
@@ -445,7 +447,7 @@ sources:
   standards:
   - iso-iec-ieee-42010
   tracks:
-  - devOps-LifeCycle
+  - software-architecture
   - databases
   current_version: null
   latest_version: null
@@ -488,7 +490,9 @@ sources:
   - cncf-k8s-api
   - oci-runtime-image-spec
   tracks:
-  - devOps-LifeCycle
+  - cloud-devops
+  - software-architecture
+  - networking
   - research
   current_version: v1.32.0
   latest_version: v1.37.4
@@ -511,7 +515,8 @@ sources:
   standards:
   - cncf-k8s-api
   tracks:
-  - devOps-LifeCycle
+  - cloud-devops
+  - software-architecture
   current_version: release-1.32-a6b9d383dfe5
   latest_version: null
   latest_checked_at: null
@@ -558,7 +563,8 @@ sources:
   - ebpf-isa-rfc9669
   tracks:
   - handcrafted-cpp
-  - devOps-LifeCycle
+  - networking
+  - software-architecture
   - it-certifications
   - research
   current_version: v6.12.6
@@ -686,7 +692,7 @@ sources:
   standards:
   - oci-runtime-image-spec
   tracks:
-  - devOps-LifeCycle
+  - cloud-devops
   current_version: v27.5.0
   latest_version: docker-v29.10.1
   latest_checked_at: 2026-12-10 16:05:38 UTC+09:00
@@ -752,7 +758,7 @@ sources:
   standards:
   - ieee-1003-1-posix
   tracks:
-  - devOps-LifeCycle
+  - cloud-devops
   current_version: null
   latest_version: v0.13.0
   latest_checked_at: 2026-12-10 16:05:38 UTC+09:00
@@ -794,7 +800,9 @@ sources:
   - rfc-9113-http2
   - rfc-8446-tls13
   tracks:
-  - devOps-LifeCycle
+  - networking
+  - cloud-devops
+  - software-architecture
   current_version: null
   latest_version: release-1.31.11
   latest_checked_at: 2026-12-10 16:05:38 UTC+09:00
@@ -881,7 +889,9 @@ sources:
   standards:
   - opentelemetry-spec
   tracks:
-  - devOps-LifeCycle
+  - cloud-devops
+  - software-architecture
+  - networking
   current_version: v1.40.0
   latest_version: v1.63.0
   latest_checked_at: 2026-12-10 16:05:38 UTC+09:00
@@ -967,7 +977,7 @@ sources:
   - iso-iec-9075-sql
   tracks:
   - databases
-  - devOps-LifeCycle
+  - software-architecture
   - research
   current_version: REL_17_2
   latest_version: REL_19_0
@@ -1011,7 +1021,8 @@ sources:
   standards:
   - openmetrics-spec
   tracks:
-  - devOps-LifeCycle
+  - cloud-devops
+  - software-architecture
   current_version: v3.1.0
   latest_version: v3.16.0
   latest_checked_at: 2026-12-10 16:05:38 UTC+09:00
@@ -1346,7 +1357,7 @@ sources:
   standards:
   - aws-well-architected
   tracks:
-  - devOps-LifeCycle
+  - cloud-devops
   current_version: v1.10.3
   latest_version: v1.17.3
   latest_checked_at: 2026-12-10 16:05:38 UTC+09:00
@@ -1370,7 +1381,7 @@ sources:
   standards:
   - aws-well-architected
   tracks:
-  - devOps-LifeCycle
+  - cloud-devops
   current_version: null
   latest_version: v6.75.0
   latest_checked_at: 2026-12-10 16:05:38 UTC+09:00
@@ -1526,7 +1537,8 @@ sources:
   - rfc-9293-tcp
   tracks:
   - databases
-  - devOps-LifeCycle
+  - software-architecture
+  - cloud-devops
   current_version: null
   latest_version: 9.2.2
   latest_checked_at: 2026-12-10 16:05:38 UTC+09:00
@@ -1545,7 +1557,7 @@ sources:
   standards:
   - ieee-1003-1-posix
   tracks:
-  - devOps-LifeCycle
+  - cloud-devops
   current_version: null
   latest_version: v9.2.1509
   latest_checked_at: 2026-12-10 16:05:38 UTC+09:00

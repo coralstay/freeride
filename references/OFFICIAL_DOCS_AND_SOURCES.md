@@ -2,7 +2,7 @@
 
 > **SSOT**: [`registry.yaml`](./registry.yaml) · **기계 조회용 JSON**: [`index.json`](./index.json) · **doctree 정준 분류**: [`doctree/config/category_tree.yaml`](../doctree/config/category_tree.yaml)
 
-- **최종 생성**: `2026-12-10 16:59:16 UTC+09:00` (doctree 최신 스냅샷 포인터: `2026-10-28.json`)
+- **최종 생성**: `2026-12-10 22:42:08 UTC+09:00` (doctree 최신 스냅샷 포인터: `2026-10-28.json`)
 - **연계 서지·코퍼스 (doctree 동적 집계)**: **총 883건** (Drive 스냅샷 `234건` + 로컬 코퍼스 `649건` · 정준 `81`개 `category_id` 전수 매핑)
 - **업스트림 소스·공식문서 패키지**: **70종** (로컬 `.opensource/` 고정 설치 `56종` · 링크 우선 `14종`)
 - **국제·산업·국가 표준 문서**: **54종** (RFC · ISO/IEC/IEEE · POSIX · JLS/JVMS · ECMA · KCS/KDS · 법제처 등)
@@ -580,7 +580,7 @@ doctree oss sync --slug postgres --apply
 | `business` | `business.economics-glossary` | 경영·경제·회계·금융 공식 용어집 | **4건** |
 | `business` | `business.hotel-commerce` | 호텔 FF&E·OS&E·F&B 커머스 표준·상품고시·분쟁해결 별표 | **2건** |
 | `business` | `business.hotel-standards` | 호텔 등급평가·USALI·F&B·시설위생 데팩토 표준 | **7건** |
-| `devOps-LifeCycle` | `infrastructure.containers-cloud` | 컨테이너·클라우드 | **1건** |
+| `cloud-devops` | `infrastructure.containers-cloud` | 컨테이너·클라우드 | **1건** |
 | `handcrafted-cpp` | `cs.operating-systems` | 운영체제·시스템 프로그래밍 | **4건** |
 | `handcrafted-cpp` | `languages.c-cpp` | C·C++ | **2건** |
 | `handcrafted-python` | `languages.python` | Python | **2건** |

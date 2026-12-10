@@ -3,14 +3,16 @@
 dev-toolchain
 
 # 독립 Git 저장소로 관리되는 하위 컴포넌트 (상위 freeride Git에서 제외)
+cloud-devops/
 coding-style-refactoring-principles/
 databases/
 dev-toolchain/
-devOps-LifeCycle/
 doctree/
 handcrafted-cpp/
 handcrafted-java/
 handcrafted-python/
+networking/
+software-architecture/
 
 # 상위 freeride 저장소에서 순수 스켈레톤(README · scripts · .doctree-track.yaml)을 직접 추적하는 9개 트랙
 !architecture/

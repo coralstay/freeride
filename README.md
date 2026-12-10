@@ -105,7 +105,7 @@
 모든 로컬 프로젝트가 일관된 폴더 구조를 갖도록 템플릿(`config/project_layout_profiles.yaml`)으로 강제하며, 다른 컴포넌트들은 `doctree layout get|set|add|remove` CLI 명령으로 규격 데이터를 입출력합니다. 또한 `doctree scaffold <프로필> <경로> --reset [--apply] [--lang <언어>]` 명령으로 비표준 항목·파생 산출물을 모두 비우고 `contents/` 원본(raw) 데이터와 순수 뼈대만 남도록 언제든 초기화할 수 있습니다.
 * `controller` 프로필 (`doctree`):
   * `config/`, `snapshots/`, `src/`, `tests/`
-* `handcrafted` 프로필 (총 15개 트랙 — 독립 저장소 6종: `handcrafted-cpp`, `handcrafted-java`, `handcrafted-python`, `databases`, `coding-style-refactoring-principles`, `devOps-LifeCycle` + 스캐폴딩 트랙 9종: `handcrafted-ts`, `math`, `it-certifications`, `real-estate`, `law`, `architecture`, `business`, `learning`, `research`):
+* `handcrafted` 프로필 (총 17개 트랙 — 독립 저장소 8종: `handcrafted-cpp`, `handcrafted-java`, `handcrafted-python`, `databases`, `coding-style-refactoring-principles`, `cloud-devops`, `software-architecture`, `networking` + 스캐폴딩 트랙 9종: `handcrafted-ts`, `math`, `it-certifications`, `real-estate`, `law`, `architecture`, `business`, `learning`, `research`):
   * `contents/` (원문 PDF·법령·데이터), `content_data/` (중간 결과물), `practice/` (최종 실습 코드), `scripts/` (`run.sh`, `test.sh`, `reset.sh`, `locate.sh`, `snippets.sh`, `help.sh`), `tips/`, `.opensource/`
   * **확장 스캐폴딩 트랙 (`handcrafted-ts` · `math` · `it-certifications` · `law` · `business` · `real-estate` · `architecture` · `learning` · `research`)**: 분야와 무관하게 텍스트로 이루어진 모든 원문 파일을 CS 트랙과 동일한 카타(`main.*` + `test.*`) 규격의 결정론적 실행·단위 테스트 코드로 변환해 하류 Agent OS 파이프라인에 공급합니다.
 * `toolchain` 프로필 (`dev-toolchain` → `../dev-tools/dev-toolchain` 심볼릭 링크):
