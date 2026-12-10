@@ -5,7 +5,7 @@
 # license: AGPL-3.0-only
 # status: draft
 # created_date: '2026-11-06'
-# updated_date: '2026-11-29'
+# updated_date: '2026-12-10'
 # ---
 # freeride 워크스페이스 컴포넌트 구성 및 디렉토리 레이아웃 명세서
 schema_version: 1
@@ -27,7 +27,7 @@ components:
     profile: "controller"
     path: "./doctree"
     repository: "git@github.com:coralstay/doctree.git"
-    role: "구글 드라이브 도서 대장 관리, 3-Way 동기화, 디렉토리 스캐폴딩(.doctree-track.yaml) 및 전사(ocr/vlm)·IR(migrate/validate/parse)·실습(practice) 통합 파이프라인 SSOT 컨트롤러 CLI"
+    role: "구글 드라이브 도서 대장 관리, 3-Way 동기화, 디렉토리 스캐폴딩·순수 뼈대 초기화(scaffold --reset, .doctree-track.yaml) 및 전사(ocr/vlm)·IR(migrate/validate/parse)·실습(practice)·스니펫(snippet) 통합 파이프라인 SSOT 컨트롤러 CLI"
 
   handcrafted-cpp:
     profile: "handcrafted"
@@ -87,25 +87,25 @@ components:
     profile: "handcrafted"
     path: "./real-estate"
     repository: null
-    role: "부동산·감정평가사·도시개발법·PF·토지보상(14권) 실무 계산 및 사례 실습 프레임워크"
+    role: "부동산·감정평가실무·도시개발법·PF·토지보상(14권) 도메인 산식·규칙 추출 및 소프트웨어 검증 코드 실습 프레임워크"
 
   law:
     profile: "handcrafted"
     path: "./law"
     repository: null
-    role: "법률·법문서 작성·행정법·판례·조문(3권+확장) 요건사실 및 사례 실습 프레임워크"
+    role: "법률·법문서 작성·행정법·판례·조문(3권+법령 코퍼스 564건) 요건사실 및 소프트웨어 정책 규칙 검증 프레임워크"
 
   architecture:
     profile: "handcrafted"
     path: "./architecture"
     repository: null
-    role: "건축기사·실내건축기사·건설사업관리(계약·공정·VE·LCC·품질안전 6권) 실습 프레임워크"
+    role: "건축·실내건축·건설사업관리(6권) 및 국가표준규격(KCS·NFPC·NFTC 42종) 기반 엔지니어링 제약 규칙·산식 코드화 프레임워크"
 
   business:
     profile: "handcrafted"
     path: "./business"
     repository: null
-    role: "재경관리사·보험계리사·핀테크·리스크·호텔경영·보건의료(15권) 재무·계리 실습 프레임워크"
+    role: "재경관리·보험계리·핀테크·리스크·경영관리(15권+규정 코퍼스 19종) 기반 재무·계리·정산 도메인 규칙 코드화 프레임워크"
 
   learning:
     profile: "handcrafted"

@@ -14,12 +14,12 @@
 
 ## 1. 현재 진행 현황 (Progress Tracker)
 
-* [완료] 사전 준비 : `layout.yaml` 기준 15개 하위 컴포넌트(독립 Git 저장소 8개 + 스캐폴딩 트랙 7개) 토폴로지 정립 및 도서 보관 폴더를 `contents/`로 통일
+* [완료] 사전 준비 : `layout.yaml` 기준 17개 하위 컴포넌트(`doctree` 컨트롤러 1 + `dev-toolchain` 툴체인 1 + `handcrafted` 트랙 15개: 독립 Git 저장소 6곳 + 스캐폴딩 트랙 9곳) 토폴로지 정립 및 도서 보관 폴더를 `contents/`로 통일
 * [완료] Step 0 (doctree 개선) : 구글 드라이브 무규칙 PDF 대장 자동 갱신 (doctree update / classify / audit)
-* [완료] Step 1 (3-Way 동기화) : 드라이브 ⟷ 로컬 contents/ 변경 감지 및 3-Way 비교·가져오기 (doctree sync / pull)
-* [완료] Step 2 (구조 스캐폴딩) : 로컬 프로젝트 디렉토리 구조 강제 생성 및 규격 입출력 (doctree layout / scaffold)
-* [완료] Step 3 (PDF 파싱 & 동일성 검증 — 중간 결과물) : 페이지별 .md + 크롭 .png + DOT .svg 생성 및 원본 PDF 5대 동일성 대조 검증 (doctree parse --verify)
-* [완료] Step 4 (실습 생성 — 최종 결과물) : 중간 결과물(content_data/)을 조합해 실행·테스트 가능한 실습 코드(practice/) 생성 (doctree practice)
+* [완료] Step 1 (3-Way 동기화) : 드라이브 ⟷ 로컬 contents/ 변경 감지·폴더 정준화·가져오기 (doctree sync / pull / organize)
+* [완료] Step 2 (구조 스캐폴딩 & 뼈대 초기화) : 로컬 프로젝트 표준 구조 강제 생성·검증 및 `contents/` 원본만 남기는 순수 뼈대 초기화 (doctree layout / scaffold [--check | --overwrite | --reset --apply])
+* [완료] Step 3 (PDF 파싱 & 동일성 검증 — 중간 결과물) : 페이지별 전사(ocr / vlm) · 섹션 IR 검증(migrate / validate / parse --verify) 및 크롭 .png + DOT .svg 생성
+* [완료] Step 4 (실습 생성 — 최종 결과물) : 중간 결과물(content_data/)을 조합해 실행·테스트 가능한 실습 코드(practice/) 및 스니펫(snippet) 생성 (doctree practice / snippet)
 
 ---
 
@@ -49,8 +49,8 @@
                                        │
                                        ▼
   ┌──────────────────────────────────────────────────────────────────────────┐
-  │ Step 2. 로컬 프로젝트 구조 강제 ($ doctree scaffold <프로필> <경로>)     │
-  │   • 모든 프로젝트를 표준 폴더 구조로 생성 및 보정                        │
+  │ Step 2. 로컬 프로젝트 구조 강제 & 초기화 ($ doctree scaffold <프로필> <경로>) │
+  │   • 표준 폴더·필수 문서·실행 스크립트 생성/검증(--check) 및 순수 뼈대 초기화(--reset --apply) │
   │   • 표준 폴더: contents/, content_data/, practice/, scripts/, tips/, .opensource/ │
   └────────────────────────────────────┬─────────────────────────────────────┘
                                        │
@@ -100,12 +100,13 @@
 
 ---
 
-### Step 2. 로컬 프로젝트 디렉토리 구조 강제 (doctree layout / scaffold)
-모든 로컬 프로젝트가 일관된 폴더 구조를 갖도록 템플릿(`config/project_layout_profiles.yaml`)으로 강제하며, 다른 컴포넌트들은 `doctree layout get|set|add|remove` CLI 명령으로 규격 데이터를 입출력합니다.
+### Step 2. 로컬 프로젝트 디렉토리 구조 강제 및 순수 뼈대 초기화 (doctree layout / scaffold)
+모든 로컬 프로젝트가 일관된 폴더 구조를 갖도록 템플릿(`config/project_layout_profiles.yaml`)으로 강제하며, 다른 컴포넌트들은 `doctree layout get|set|add|remove` CLI 명령으로 규격 데이터를 입출력합니다. 또한 `doctree scaffold <프로필> <경로> --reset [--apply] [--lang <언어>]` 명령으로 비표준 항목·파생 산출물을 모두 비우고 `contents/` 원본(raw) 데이터와 순수 뼈대만 남도록 언제든 초기화할 수 있습니다.
 * `controller` 프로필 (`doctree`):
   * `config/`, `snapshots/`, `src/`, `tests/`
-* `handcrafted` 프로필 (독립 저장소 6종: `handcrafted-cpp`/`java`/`python`, `databases`, `coding-style-refactoring-principles`, `devOps-LifeCycle` + 스캐폴딩 트랙 7종: `handcrafted-ts`, `math`, `real-estate`, `architecture`, `business`, `learning`, `research` — 구 `research` 프로필은 `handcrafted`로 통합):
-  * `contents/` (원문 PDF), `content_data/` (중간 결과물), `practice/` (최종 실습 코드), `scripts/` (`run.sh`, `test.sh`, `reset.sh`, `locate.sh`, `snippets.sh`, `help.sh`), `tips/`, `.opensource/`
+* `handcrafted` 프로필 (총 15개 트랙 — 독립 저장소 6종: `handcrafted-cpp`, `handcrafted-java`, `handcrafted-python`, `databases`, `coding-style-refactoring-principles`, `devOps-LifeCycle` + 스캐폴딩 트랙 9종: `handcrafted-ts`, `math`, `it-certifications`, `real-estate`, `law`, `architecture`, `business`, `learning`, `research`):
+  * `contents/` (원문 PDF·법령·데이터), `content_data/` (중간 결과물), `practice/` (최종 실습 코드), `scripts/` (`run.sh`, `test.sh`, `reset.sh`, `locate.sh`, `snippets.sh`, `help.sh`), `tips/`, `.opensource/`
+  * **확장 스캐폴딩 트랙 (`handcrafted-ts` · `math` · `it-certifications` · `law` · `business` · `real-estate` · `architecture` · `learning` · `research`)**: 분야와 무관하게 텍스트로 이루어진 모든 원문 파일을 CS 트랙과 동일한 카타(`main.*` + `test.*`) 규격의 결정론적 실행·단위 테스트 코드로 변환해 하류 Agent OS 파이프라인에 공급합니다.
 * `toolchain` 프로필 (`dev-toolchain` → `../dev-tools/dev-toolchain` 심볼릭 링크):
   * `contents/`, `docs/`, `scripts/`, `spec/`
 
@@ -221,23 +222,24 @@ digraph BTreeIndex {
 
   doctree/
   ├── config/
-  │   ├── category_tree.yaml            : 16개 대분야·55개 세부분야 고정 분류 트리 정의서
+  │   ├── category_tree.yaml            : 18개 대분야·81개 세부분야 고정 분류 트리 정의서
   │   ├── content_category_map.yaml     : 구글 드라이브 파일 ID를 세부분야 ID에 연결한 배정 매핑표
+  │   ├── local_corpus_map.yaml         : 로컬 비-드라이브 코퍼스(법령·기준·용어집) 및 버전 고정 오픈소스(.opensource) 배정표
   │   └── project_layout_profiles.yaml  : 로컬 프로젝트 폴더 구조 템플릿(handcrafted, toolchain) 정의서
   │
   ├── src/doctree/                   : PyPA 표준 src-layout + 스스로 설명하는(Self-Documenting) 모듈 구조 (tests/ 와 1:1 대칭)
   │   │                                [작명·패키지 원칙: Code Complete 2판 Ch.5.2/6.6(패키지 분할), Ch.7.3/11.1(문제 지향적 명명), Ch.32(Self-Documenting Code)
   │   │                                 적용 PEP: PEP 517/518/621, PEP 544(Protocol), PEP 557(dataclass slots), PEP 562(모듈 __getattr__), PEP 563/604(타입), PEP 589(TypedDict), StrEnum(3.11)]
-  │   ├── runtime_env/{workspace_settings,layout_profile_store,project_scaffolder,track_manifest,boundary_errors}.py
-  │   ├── drive_sync/{contents_organizer,drive_pdf_fetcher,snapshot_diff_tracker,workspace_sync_engine}.py
+  │   ├── runtime_env/{workspace_settings,layout_profile_store,project_scaffolder,project_resetter,track_manifest,boundary_errors}.py
+  │   ├── drive_sync/{contents_organizer,drive_pdf_fetcher,local_corpus_auditor,snapshot_diff_tracker,workspace_sync_engine,workspace_tree_auditor}.py
   │   ├── content_taxonomy/{category_classifier,duplicate_and_naming_linter,practice_kata_builder,snippet_registry}.py
   │   ├── pdf_threat_audit/{pdf_byte_inspector,pdf_page_ingestor,threat_intel_client}.py
   │   ├── pipeline/{book_structurer,ocr_pdf.swift,section_ir,two_stage_vlm,verify_rules,vision_ocr,vlm_prompts}.py
-  │   └── doctree_cli/{command_dispatcher,terminal_tree_renderer}.py   (17개 CLI 서브커맨드: organize/ocr/vlm/validate/migrate 포함)
+  │   └── doctree_cli/{command_dispatcher,terminal_tree_renderer}.py   (18개 CLI 서브커맨드: sync --sync-corpus/pull --missing/organize --flatten/audit --tree --fast --self-check/scaffold --reset 포함)
   │
-  ├── tests/                         : src/doctree/ 와 1:1 동일한 6개 도메인 디렉토리·파일 구조의 오프라인 단위 테스트
-  │   ├── runtime_env/{test_workspace_settings,test_layout_profile_store,test_project_scaffolder,test_track_manifest,test_boundary_errors}.py
-  │   ├── drive_sync/{test_contents_organizer,test_drive_pdf_fetcher,test_snapshot_diff_tracker,test_workspace_sync_engine}.py
+  ├── tests/                         : src/doctree/ 와 1:1 동일한 6개 도메인 디렉토리·파일 구조의 오프라인 단위·통합·E2E 테스트
+  │   ├── runtime_env/{test_workspace_settings,test_layout_profile_store,test_project_scaffolder,test_project_resetter,test_track_manifest,test_boundary_errors}.py
+  │   ├── drive_sync/{test_contents_organizer,test_drive_pdf_fetcher,test_local_corpus_auditor,test_snapshot_diff_tracker,test_workspace_sync_engine,test_workspace_tree_auditor}.py
   │   ├── content_taxonomy/{test_category_classifier,test_duplicate_and_naming_linter,test_practice_kata_builder,test_snippet_registry}.py
   │   ├── pdf_threat_audit/{test_pdf_byte_inspector,test_pdf_page_ingestor,test_threat_intel_client}.py
   │   ├── pipeline/{test_book_structurer,test_section_ir,test_two_stage_vlm,test_verify_rules,test_vision_ocr,test_vlm_prompts}.py
@@ -250,26 +252,30 @@ digraph BTreeIndex {
 
 
 ================================================================================
-  5.2 각 로컬 프로젝트 내부 파일 (handcrafted-*, databases, research 등)
+  5.2 각 로컬 프로젝트 내부 파일 (handcrafted-*, databases, law, research 등)
 ================================================================================
 
   <프로젝트>/
-  ├── contents/                      : [원본 콘텐츠] 구글 드라이브에서 골라 가져온 PDF 보관소 (.gitignore 제외)
+  ├── .doctree-track.yaml            : 트랙 식별자, 주 실습 언어(target_lang), 실행기(runner) 매니페스트
+  ├── contents/                      : [원본 콘텐츠] 구글 드라이브 PDF 및 도메인 원문 데이터 보관소 (.gitignore 제외)
   │
-  ├── content_data/<도서명>/         : [Step 3 중간 결과물] PDF를 페이지 단위로 파싱한 디렉토리
+  ├── content_data/<도서명>/         : [Step 3 중간 결과물] 원문을 페이지·섹션 단위로 파싱한 디렉토리 (.gitignore 제외)
   │   ├── index.json                 : 원본 PDF SHA-256, 총 페이지 수, 목차, 페이지별 동일성 검증 성적표(PASS/WARN)
-  │   ├── <도서명>-1page.md          : 1페이지 분량의 마크다운 (본문 + 코드 + 수식 + DOT 코드 + 이미지 링크)
+  │   ├── <도서명>-1page.txt / *.txt : 페이지별 텍스트 및 통합 섹션 IR (본문 + 코드 + 수식 + DOT 코드 + 이미지 링크)
   │   └── assets/
   │       ├── <도서명>-1page-fig1.png: PDF 페이지에서 잘라낸 원본 그림/그래프 이미지
   │       └── <도서명>-1page-diag1.svg: DOT 코드로 생성한 벡터 다이어그램 이미지 (GitHub 웹 렌더링용)
   │
-  ├── practice/<도서>/<장>/<절>/     : [Step 4 최종 결과물] 중간 결과물을 조합해 만든 실습·테스트 패키지
-  │   ├── README.md                  : 해당 실습의 원문 페이지 링크 + 핵심 원리 + DOT 다이어그램 + 목표 코드
-  │   ├── main.<ext>                 : 학습자가 직접 타이핑하며 연습하는 스켈레톤 코드 (.cpp/.java/.py/.sql)
+  ├── practice/<도서>/<장>/<절>/     : [Step 4 최종 결과물] 중간 결과물을 조합해 만든 4대 표준 실습·테스트 패키지
+  │   ├── README.md                  : 해당 실습의 원문 페이지 링크 + 핵심 원리 + DOT 다이어그램 + 목표 안내
+  │   ├── PITFALLS.md                : 경계값·오답 패턴·성능 및 정밀도 주의사항 가이드
+  │   ├── .skeleton/                 : ./scripts/reset.sh 초기 복원용 원본 스켈레톤 보관소
+  │   ├── main.<ext>                 : 학습자가 직접 타이핑하며 연습하는 실습 코드 (.cpp/.java/.py/.ts/.sql)
   │   └── test.<ext>                 : 0.1초 만에 정답 여부를 채점하는 단위 테스트 코드
   │
-  ├── scripts/                       : [실행 엔진] run.sh(실행), test.sh(테스트), locate.sh(역추적), snippets.sh
-  └── tips/                          : [지식 자산] 검증된 핵심 스니펫과 치트시트 보관 폴더
+  ├── scripts/                       : [실행 엔진] run.sh, test.sh, reset.sh, locate.sh, snippets.sh, help.sh
+  ├── tips/                          : [지식 자산] 검증된 핵심 스니펫(snippets_registry.json, snippets.md) 및 포스트
+  └── .opensource/                   : [외부 참조] 실습에 참고·연동하는 오픈소스 심볼릭 링크 보관소
 ```
 
 ## 라이선스
