@@ -1,16 +1,22 @@
 # ---
 # title: freeride-references-registry
-# description: 234권 보유 도서·논문 연계 공식문서, 국제·국가 표준, 업스트림 최신 릴리즈 소스코드 SSOT 레지스트리
+# description: doctree SSOT 포인터 기반 공식문서, 국제·국가 표준, 업스트림 최신 릴리즈 소스코드 레지스트리
 # authors: [coralstay]
 # license: AGPL-3.0-only
-# status: active
+# status: draft
 # created_date: '2026-12-10'
 # updated_date: '2026-12-10'
 # ---
-schema_version: 1
+schema_version: 2
 store_root: .opensource
-catalog_source: doctree/docs/VERIFIED_LIBRARY_CATALOG.md
-description: 234권 도서·논문과 연동된 공식문서, 국제·국가 표준(RFC/ISO/IEEE/KCS/법령), 업스트림 오픈소스 최신 릴리즈 SSOT 레지스트리
+doctree_pointers:
+  category_tree: doctree/config/category_tree.yaml
+  content_category_map: doctree/config/content_category_map.yaml
+  local_corpus_map: doctree/config/local_corpus_map.yaml
+  snapshots_dir: doctree/snapshots
+  verified_catalog_overlay: doctree/docs/VERIFIED_LIBRARY_CATALOG.md
+description: doctree SSOT 포인터(category_tree · content_category_map · local_corpus_map · snapshots)와 연동된 공식문서·국제/국가 표준·업스트림
+  최신 릴리즈 소스코드 레지스트리
 sources:
 - slug: aws-cli
   name: AWS CLI v2
@@ -1870,9 +1876,8 @@ standards:
   domain: 어학
   url: https://www.oxfordlearnersdictionaries.com/
   summary: 영문 어휘·정의·용례 공인 사전 레퍼런스
-domain_rules:
-- category: 컴퓨터 과학 기초
-  subcategory: 이론·고전
+category_rules:
+- category_id: cs.theory
   sources:
   - gcc
   - llvm-project
@@ -1880,8 +1885,7 @@ domain_rules:
   standards:
   - iso-iec-9899-c
   - ieee-754
-- category: 컴퓨터 과학 기초
-  subcategory: 알고리즘·자료구조
+- category_id: cs.algorithms
   sources:
   - llvm-project
   - gcc
@@ -1890,8 +1894,7 @@ domain_rules:
   standards:
   - iso-iec-14882-cpp
   - python-lang-ref
-- category: 컴퓨터 과학 기초
-  subcategory: 운영체제·시스템 프로그래밍
+- category_id: cs.operating-systems
   sources:
   - linux
   - man-pages
@@ -1904,8 +1907,7 @@ domain_rules:
   - ieee-1003-1-posix
   - ebpf-isa-rfc9669
   - iso-iec-9899-c
-- category: 컴퓨터 과학 기초
-  subcategory: 네트워크·통신·멀티미디어
+- category_id: cs.networks
   sources:
   - curl
   - nginx
@@ -1918,23 +1920,20 @@ domain_rules:
   - rfc-9293-tcp
   - rfc-8446-tls13
   - itu-t-multimedia
-- category: 프로그래밍 언어
-  subcategory: Java·JVM
+- category_id: languages.java
   sources:
   - openjdk-jdk
   - junit5
   standards:
   - jls-jvms-se
-- category: 프로그래밍 언어
-  subcategory: Kotlin
+- category_id: languages.kotlin
   sources:
   - kotlin
   - openjdk-jdk
   standards:
   - kotlin-lang-spec
   - jls-jvms-se
-- category: 프로그래밍 언어
-  subcategory: C·C++
+- category_id: languages.c-cpp
   sources:
   - llvm-project
   - gcc
@@ -1944,15 +1943,13 @@ domain_rules:
   - iso-iec-9899-c
   - iso-iec-14882-cpp
   - ieee-1003-1-posix
-- category: 프로그래밍 언어
-  subcategory: Python
+- category_id: languages.python
   sources:
   - cpython
   - fluentpython-example-code-2e
   standards:
   - python-lang-ref
-- category: 프로그래밍 언어
-  subcategory: JavaScript·TypeScript
+- category_id: languages.javascript-typescript
   sources:
   - TypeScript
   - TypeScript-Website
@@ -1964,8 +1961,7 @@ domain_rules:
   - ecma-262
   - typescript-handbook
   - w3c-html-web
-- category: 소프트웨어 설계·품질
-  subcategory: 클린 코드·리팩터링
+- category_id: software.clean-code
   sources:
   - openjdk-jdk
   - junit5
@@ -1973,16 +1969,14 @@ domain_rules:
   standards:
   - iso-iec-25010
   - iso-iec-ieee-29148
-- category: 소프트웨어 설계·품질
-  subcategory: 객체지향·디자인 패턴·DDD
+- category_id: software.object-oriented-design
   sources:
   - openjdk-jdk
   - spring-framework
   standards:
   - iso-iec-ieee-42010
   - iso-iec-25010
-- category: 소프트웨어 설계·품질
-  subcategory: 소프트웨어 아키텍처·대규모 시스템
+- category_id: software.architecture
   sources:
   - graphql-spec
   - kafka
@@ -1994,8 +1988,7 @@ domain_rules:
   - openapi-spec
   - graphql-spec
   - rfc-9110-http
-- category: 소프트웨어 설계·품질
-  subcategory: 테스트
+- category_id: software.testing
   sources:
   - junit5
   - jmeter
@@ -2003,15 +1996,13 @@ domain_rules:
   standards:
   - iso-iec-25010
   - iso-iec-ieee-29148
-- category: 소프트웨어 설계·품질
-  subcategory: 프로젝트 관리
+- category_id: software.project-management
   sources:
   - git
   standards:
   - pmbok-pmi
   - iso-iec-ieee-29148
-- category: 웹·백엔드 프레임워크
-  subcategory: Spring·JPA
+- category_id: web.spring-jpa
   sources:
   - spring-boot
   - spring-framework
@@ -2023,8 +2014,7 @@ domain_rules:
   - jakarta-ee-spec
   - jls-jvms-se
   - rfc-6749-oauth2
-- category: 웹·백엔드 프레임워크
-  subcategory: Java 웹(JSP/서블릿)
+- category_id: web.java-web
   sources:
   - tomcat
   - openjdk-jdk
@@ -2032,8 +2022,7 @@ domain_rules:
   standards:
   - jakarta-ee-spec
   - rfc-9110-http
-- category: 데이터베이스
-  subcategory: SQL 활용
+- category_id: databases.sql
   sources:
   - postgres
   - sqlite
@@ -2041,8 +2030,7 @@ domain_rules:
   - sqlfluff
   standards:
   - iso-iec-9075-sql
-- category: 데이터베이스
-  subcategory: SQL 튜닝·Oracle
+- category_id: databases.oracle-tuning
   sources:
   - postgres
   - mysql-server
@@ -2050,16 +2038,14 @@ domain_rules:
   standards:
   - iso-iec-9075-sql
   - oracle-db-docs
-- category: 데이터베이스
-  subcategory: MySQL·MongoDB
+- category_id: databases.mysql-mongodb
   sources:
   - mysql-server
   - mongo
   standards:
   - iso-iec-9075-sql
   - json-schema
-- category: 데이터베이스
-  subcategory: SQL 자격증(SQLP·SQLD)
+- category_id: databases.certifications
   sources:
   - postgres
   - mysql-server
@@ -2068,8 +2054,7 @@ domain_rules:
   standards:
   - iso-iec-9075-sql
   - oracle-db-docs
-- category: 인프라·DevOps·클라우드
-  subcategory: 컨테이너·클라우드
+- category_id: infrastructure.containers-cloud
   sources:
   - kubernetes
   - kubernetes-website
@@ -2083,8 +2068,7 @@ domain_rules:
   - oci-runtime-image-spec
   - cncf-k8s-api
   - aws-well-architected
-- category: 인프라·DevOps·클라우드
-  subcategory: DevOps·관찰 가능성·신뢰성
+- category_id: infrastructure.devops-observability
   sources:
   - prometheus
   - opentelemetry-specification
@@ -2096,8 +2080,7 @@ domain_rules:
   - openmetrics-spec
   - google-sre-book
   - aws-well-architected
-- category: 인프라·DevOps·클라우드
-  subcategory: Linux·개발 도구(Vim·Git)
+- category_id: infrastructure.linux-tools
   sources:
   - git
   - vim
@@ -2106,8 +2089,7 @@ domain_rules:
   - linux
   standards:
   - ieee-1003-1-posix
-- category: AI·데이터 과학
-  subcategory: 머신러닝·딥러닝 이론
+- category_id: ai.machine-learning
   sources:
   - pytorch
   - numpy
@@ -2116,8 +2098,7 @@ domain_rules:
   standards:
   - pytorch-docs
   - ieee-754
-- category: AI·데이터 과학
-  subcategory: LLM·NLP·AI 도구
+- category_id: ai.llm-nlp
   sources:
   - transformers
   - pytorch
@@ -2127,8 +2108,7 @@ domain_rules:
   - huggingface-docs
   - pytorch-docs
   - anthropic-claude-code-docs
-- category: AI·데이터 과학
-  subcategory: 데이터 분석·추천·검색
+- category_id: ai.data-analysis
   sources:
   - scikit-learn
   - pandas
@@ -2140,8 +2120,7 @@ domain_rules:
   standards:
   - stanford-ir-book
   - python-lang-ref
-- category: AI·데이터 과학
-  subcategory: 데이터 자격증(ADP·빅분기)
+- category_id: ai.certifications
   sources:
   - pandas
   - scikit-learn
@@ -2151,22 +2130,19 @@ domain_rules:
   standards:
   - python-lang-ref
   - nist-dlmf
-- category: 수학
-  subcategory: 이산수학·논리·증명
+- category_id: mathematics.discrete-logic
   sources:
   - sympy
   - cpython
   standards:
   - nist-dlmf
-- category: 수학
-  subcategory: 해석학·위상수학
+- category_id: mathematics.analysis-topology
   sources:
   - sympy
   - scipy
   standards:
   - nist-dlmf
-- category: 수학
-  subcategory: 선형대수
+- category_id: mathematics.linear-algebra
   sources:
   - numpy
   - scipy
@@ -2174,8 +2150,7 @@ domain_rules:
   standards:
   - nist-dlmf
   - ieee-754
-- category: 수학
-  subcategory: 공업수학·수치해석
+- category_id: mathematics.engineering-numerical
   sources:
   - scipy
   - numpy
@@ -2183,16 +2158,14 @@ domain_rules:
   standards:
   - ieee-754
   - nist-dlmf
-- category: 수학
-  subcategory: 통계학
+- category_id: mathematics.statistics
   sources:
   - statsmodels
   - scipy
   - numpy
   standards:
   - nist-dlmf
-- category: 기술 면접·코딩 테스트
-  subcategory: 면접 문제집
+- category_id: interviews.questions
   sources:
   - openjdk-jdk
   - spring-boot
@@ -2203,8 +2176,7 @@ domain_rules:
   - jls-jvms-se
   - iso-iec-ieee-42010
   - iso-iec-9075-sql
-- category: 기술 면접·코딩 테스트
-  subcategory: 코딩 테스트
+- category_id: interviews.coding-tests
   sources:
   - cpython
   - openjdk-jdk
@@ -2213,8 +2185,7 @@ domain_rules:
   - python-lang-ref
   - jls-jvms-se
   - iso-iec-14882-cpp
-- category: IT 자격증
-  subcategory: 정보보안기사
+- category_id: it-certifications.information-security
   sources:
   - openssl
   - linux
@@ -2225,8 +2196,7 @@ domain_rules:
   - fips-197-aes
   - kisa-isms-p
   - rfc-8446-tls13
-- category: IT 자격증
-  subcategory: 리눅스마스터
+- category_id: it-certifications.linux-master
   sources:
   - linux
   - man-pages
@@ -2235,8 +2205,7 @@ domain_rules:
   standards:
   - ieee-1003-1-posix
   - rfc-9293-tcp
-- category: IT 자격증
-  subcategory: 컴퓨터일반·컴활
+- category_id: it-certifications.computer-fundamentals
   sources:
   - sqlite
   - cpython
@@ -2244,48 +2213,46 @@ domain_rules:
   standards:
   - ieee-754
   - iso-iec-9075-sql
-- category: 부동산·감정평가·법
-  subcategory: 감정평가사
+- category_id: real-estate.appraisal
   sources:
   - catala
   standards:
   - korea-appraisal-kab
   - korea-law-moleg
-- category: 부동산·감정평가·법
-  subcategory: 부동산 개발·토지보상
+- category_id: real-estate.development-compensation
   sources:
   - catala
   standards:
   - korea-law-moleg
   - korea-appraisal-kab
-- category: 부동산·감정평가·법
-  subcategory: 법률·법문서
+- category_id: real-estate.law
   sources:
   - catala
   standards:
   - korea-law-moleg
-- category: 건축·건설 관리
-  subcategory: 건축 자격증
+- category_id: architecture.certifications
   sources: []
   standards:
   - kcs-kds-kcsc
   - korea-law-moleg
-- category: 건축·건설 관리
-  subcategory: 건설 사업 관리
+- category_id: architecture.construction-management
   sources: []
   standards:
   - kcs-kds-kcsc
   - pmbok-pmi
   - korea-law-moleg
-- category: 경영·금융·회계
-  subcategory: 회계(재경관리사)
+- category_id: architecture.standards-codes
+  sources: []
+  standards:
+  - kcs-kds-kcsc
+  - korea-law-moleg
+- category_id: business.accounting
   sources:
   - catala
   standards:
   - k-ifrs-kasb
   - korea-law-moleg
-- category: 경영·금융·회계
-  subcategory: 보험·금융·핀테크
+- category_id: business.insurance-finance
   sources:
   - catala
   - openssl
@@ -2293,50 +2260,63 @@ domain_rules:
   - k-ics-fss
   - korea-law-moleg
   - rfc-6749-oauth2
-- category: 경영·금융·회계
-  subcategory: 경영 관리·리스크
+- category_id: business.management-risk
   sources: []
   standards:
   - pmbok-pmi
   - k-ifrs-kasb
-- category: 경영·금융·회계
-  subcategory: 호텔 경영
+- category_id: business.hotel-management
   sources: []
   standards:
   - usali-ahla
   - korea-law-moleg
-- category: 경영·금융·회계
-  subcategory: 보건의료
+- category_id: business.health-informatics
   sources: []
   standards:
   - hl7-fhir
   - kisa-isms-p
-- category: 학습·글쓰기·교양
-  subcategory: 학습법·지식 관리
+- category_id: business.economics-glossary
+  sources: []
+  standards:
+  - k-ifrs-kasb
+  - k-ics-fss
+- category_id: business.actuarial-standards
+  sources:
+  - catala
+  standards:
+  - k-ics-fss
+  - korea-law-moleg
+- category_id: business.hotel-standards
+  sources: []
+  standards:
+  - usali-ahla
+  - korea-law-moleg
+- category_id: business.hotel-commerce
+  sources: []
+  standards:
+  - korea-law-moleg
+  - usali-ahla
+- category_id: learning.knowledge-management
   sources:
   - git
   standards:
   - google-tech-writing
-- category: 학습·글쓰기·교양
-  subcategory: 글쓰기·문서화
+- category_id: learning.writing
   sources:
   - git
   standards:
   - google-tech-writing
-- category: 학습·글쓰기·교양
-  subcategory: 교양 과학
+- category_id: learning.popular-science
   sources:
   - sympy
   - scipy
   standards:
   - nist-dlmf
-- category: 어학
-  subcategory: 영어 어휘
+- category_id: languages-human.english-vocabulary
   sources: []
   standards:
   - oxford-ets-lexicon
-- category: 논문(Saved from Chrome)
-  subcategory: 분산 시스템·보안
+- category_id: papers.distributed-security
   sources:
   - valkey
   - kafka
@@ -2346,8 +2326,7 @@ domain_rules:
   - arxiv-cs-ai
   - iso-iec-ieee-42010
   - nist-sp-800-53
-- category: 논문(Saved from Chrome)
-  subcategory: AI·ML
+- category_id: papers.ai-ml
   sources:
   - mamba
   - pytorch
@@ -2357,8 +2336,7 @@ domain_rules:
   - arxiv-cs-ai
   - pytorch-docs
   - huggingface-docs
-- category: 논문(Saved from Chrome)
-  subcategory: 수치 알고리즘
+- category_id: papers.numerical-algorithms
   sources:
   - scipy
   - numpy
@@ -2366,8 +2344,7 @@ domain_rules:
   - arxiv-cs-ai
   - ieee-754
   - nist-dlmf
-- category: 논문(Saved from Chrome)
-  subcategory: 미확인 arXiv
+- category_id: papers.unidentified-arxiv
   sources:
   - pytorch
   - transformers
@@ -2375,3 +2352,199 @@ domain_rules:
   standards:
   - arxiv-cs-ai
   - pytorch-docs
+- category_id: law.tax-accounting
+  sources:
+  - catala
+  standards:
+  - k-ifrs-kasb
+  - korea-law-moleg
+- category_id: law.actuarial-insurance
+  sources:
+  - catala
+  standards:
+  - k-ics-fss
+  - korea-law-moleg
+- category_id: law.intellectual-property
+  sources:
+  - catala
+  standards:
+  - korea-law-moleg
+- category_id: law.customs-trade
+  sources:
+  - catala
+  standards:
+  - korea-law-moleg
+- category_id: law.appraisal-land
+  sources:
+  - catala
+  standards:
+  - korea-appraisal-kab
+  - korea-law-moleg
+- category_id: law.labor-social
+  sources:
+  - catala
+  standards:
+  - korea-law-moleg
+- category_id: law.civil-commercial-registry
+  sources:
+  - catala
+  standards:
+  - korea-law-moleg
+- category_id: law.administrative-public
+  sources:
+  - catala
+  standards:
+  - korea-law-moleg
+  - kisa-isms-p
+- category_id: law.architecture-fire-safety
+  sources:
+  - catala
+  standards:
+  - kcs-kds-kcsc
+  - korea-law-moleg
+- category_id: law.tourism-hospitality-facility
+  sources:
+  - catala
+  standards:
+  - korea-law-moleg
+  - usali-ahla
+- category_id: law.hotel-commerce-product
+  sources:
+  - catala
+  standards:
+  - korea-law-moleg
+- category_id: opensource.cpp-linux
+  sources:
+  - linux
+  - man-pages
+  - libbpf
+  - bcc
+  - bpftrace
+  - llvm-project
+  - gcc
+  - curl
+  - ostep-code
+  - tlpi-dist
+  standards:
+  - ieee-1003-1-posix
+  - iso-iec-9899-c
+  - iso-iec-14882-cpp
+  - ebpf-isa-rfc9669
+- category_id: opensource.java-spring
+  sources:
+  - openjdk-jdk
+  - spring-boot
+  - spring-framework
+  - spring-security
+  - spring-data-jpa
+  - hibernate-orm
+  - kotlin
+  - tomcat
+  - Pro-Spring-7
+  standards:
+  - jls-jvms-se
+  - kotlin-lang-spec
+  - jakarta-ee-spec
+- category_id: opensource.python-ai
+  sources:
+  - cpython
+  - pytorch
+  - transformers
+  - numpy
+  - pandas
+  - pandas-docs
+  - scikit-learn
+  - LLMs-from-scratch
+  - deep-learning-from-scratch
+  - deep-learning-from-scratch-3
+  - fluentpython-example-code-2e
+  - claude-code
+  standards:
+  - python-lang-ref
+  - pytorch-docs
+  - huggingface-docs
+  - anthropic-claude-code-docs
+- category_id: opensource.typescript-web
+  sources:
+  - TypeScript
+  - TypeScript-Website
+  - TypeScript-Website-Localizations
+  - react
+  - react.dev
+  - next.js
+  standards:
+  - ecma-262
+  - typescript-handbook
+  - w3c-html-web
+- category_id: opensource.databases
+  sources:
+  - postgres
+  - mysql-server
+  - mongo
+  - sqlite
+  - sqlite-doc
+  - sqlfluff
+  - valkey
+  standards:
+  - iso-iec-9075-sql
+  - oracle-db-docs
+  - json-schema
+- category_id: opensource.software-testing
+  sources:
+  - junit5
+  - googletest
+  - jmeter
+  - graphql-spec
+  standards:
+  - iso-iec-25010
+  - iso-iec-ieee-29148
+  - graphql-spec
+- category_id: opensource.devops-cloud
+  sources:
+  - kubernetes
+  - kubernetes-website
+  - moby
+  - containerd
+  - docker-docs
+  - terraform
+  - terraform-provider-aws
+  - aws-cli
+  - prometheus
+  - opentelemetry-specification
+  - nginx
+  - kafka
+  - git
+  - vim
+  - neovim
+  standards:
+  - oci-runtime-image-spec
+  - cncf-k8s-api
+  - opentelemetry-spec
+  - openmetrics-spec
+  - aws-well-architected
+- category_id: opensource.security-crypto
+  sources:
+  - openssl
+  standards:
+  - rfc-8446-tls13
+  - fips-197-aes
+  - owasp-asvs-top10
+  - nist-sp-800-53
+- category_id: opensource.math-scientific
+  sources:
+  - sympy
+  - scipy
+  - statsmodels
+  - numpy
+  standards:
+  - ieee-754
+  - nist-dlmf
+- category_id: opensource.research-code
+  sources:
+  - mamba
+  - catala
+  - lucene
+  - LLMs-from-scratch
+  standards:
+  - arxiv-cs-ai
+  - stanford-ir-book

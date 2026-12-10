@@ -20,7 +20,7 @@
 * [완료] Step 2 (구조 스캐폴딩 & 뼈대 초기화) : 로컬 프로젝트 표준 구조 강제 생성·검증 및 `contents/` 원본만 남기는 순수 뼈대 초기화 (doctree layout / scaffold [--check | --overwrite | --reset --apply])
 * [완료] Step 3 (PDF 파싱 & 동일성 검증 — 중간 결과물) : 페이지별 전사(ocr / vlm) · 섹션 IR 검증(migrate / validate / parse --verify) 및 크롭 .png + DOT .svg 생성
 * [완료] Step 4 (실습 생성 — 최종 결과물) : 중간 결과물(content_data/)을 조합해 실행·테스트 가능한 실습 코드(practice/) 및 스니펫(snippet) 생성 (doctree practice / snippet)
-* [완료] Step 5 (234권 공식문서 · 국제/국가 표준 · 업스트림 최신 릴리즈 소스 허브) : [`references/OFFICIAL_DOCS_AND_SOURCES.md`](./references/OFFICIAL_DOCS_AND_SOURCES.md) · [`references/index.json`](./references/index.json) · [`references/registry.yaml`](./references/registry.yaml) SSOT 구축 및 `doctree oss <find|render|check|sync>` CLI 통합 (70개 업스트림 소스 · 54개 표준 · 234/234권 100% 매핑)
+* [완료] Step 5 (doctree SSOT 포인터 연계 공식문서 · 국제/국가 표준 · 업스트림 최신 릴리즈 소스 허브) : [`references/OFFICIAL_DOCS_AND_SOURCES.md`](./references/OFFICIAL_DOCS_AND_SOURCES.md) · [`references/index.json`](./references/index.json) · [`references/registry.yaml`](./references/registry.yaml) 구축 및 `doctree oss <find|render|check|sync>` CLI 통합 (`category_tree.yaml` 81개 정준 ID · Drive 스냅샷 · 로컬 코퍼스 동적 연동)
 
 ---
 
