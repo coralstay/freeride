@@ -1,0 +1,2377 @@
+# ---
+# title: freeride-references-registry
+# description: 234권 보유 도서·논문 연계 공식문서, 국제·국가 표준, 업스트림 최신 릴리즈 소스코드 SSOT 레지스트리
+# authors: [coralstay]
+# license: AGPL-3.0-only
+# status: active
+# created_date: '2026-12-10'
+# updated_date: '2026-12-10'
+# ---
+schema_version: 1
+store_root: .opensource
+catalog_source: doctree/docs/VERIFIED_LIBRARY_CATALOG.md
+description: 234권 도서·논문과 연동된 공식문서, 국제·국가 표준(RFC/ISO/IEEE/KCS/법령), 업스트림 오픈소스 최신 릴리즈 SSOT 레지스트리
+sources:
+- slug: aws-cli
+  name: AWS CLI v2
+  category: devops-cloud
+  release_strategy: github_tag
+  upstream_repo: aws/aws-cli
+  tag_prefix: '2.'
+  upstream_url: https://github.com/aws/aws-cli
+  official_docs:
+  - title: AWS CLI Command Reference
+    url: https://docs.aws.amazon.com/cli/latest/reference/
+  standards:
+  - aws-well-architected
+  tracks:
+  - devOps-LifeCycle
+  current_version: null
+  latest_version: 2.43.6
+  latest_checked_at: 2026-12-10 16:05:38 UTC+09:00
+  local_path: .opensource/aws-cli/current
+  doc_paths: []
+- slug: bcc
+  name: bcc
+  category: cpp-linux
+  release_strategy: github_release
+  upstream_repo: iovisor/bcc
+  tag_prefix: null
+  upstream_url: https://github.com/iovisor/bcc
+  official_docs:
+  - title: BCC Reference Guide
+    url: https://github.com/iovisor/bcc/blob/master/docs/reference_guide.md
+  standards:
+  - ebpf-isa-rfc9669
+  tracks:
+  - handcrafted-cpp
+  current_version: v0.31.0
+  latest_version: v0.37.0
+  latest_checked_at: 2026-12-10 16:05:38 UTC+09:00
+  local_path: .opensource/bcc/current
+  doc_paths:
+  - docs
+  - man
+  - README.md
+- slug: bpftrace
+  name: bpftrace
+  category: cpp-linux
+  release_strategy: github_release
+  upstream_repo: bpftrace/bpftrace
+  tag_prefix: null
+  upstream_url: https://github.com/bpftrace/bpftrace
+  official_docs:
+  - title: bpftrace Reference Guide
+    url: https://bpftrace.org/docs/
+  standards:
+  - ebpf-isa-rfc9669
+  tracks:
+  - handcrafted-cpp
+  current_version: v0.22.1
+  latest_version: v0.27.1
+  latest_checked_at: 2026-12-10 16:05:38 UTC+09:00
+  local_path: .opensource/bpftrace/current
+  doc_paths:
+  - docs
+  - man
+  - README.md
+- slug: catala
+  name: catala
+  category: research-code
+  release_strategy: github_release
+  upstream_repo: CatalaLang/catala
+  tag_prefix: null
+  upstream_url: https://github.com/CatalaLang/catala
+  official_docs:
+  - title: Catala Formal Law Language Docs
+    url: https://catala-lang.org/doc
+  standards:
+  - korea-law-moleg
+  tracks:
+  - research
+  current_version: 1.0.0
+  latest_version: 1.3.2
+  latest_checked_at: 2026-12-10 16:05:38 UTC+09:00
+  local_path: .opensource/catala/current
+  doc_paths:
+  - doc
+  - README.md
+- slug: claude-code
+  name: Anthropic Claude Code CLI
+  category: ai-ml
+  release_strategy: github_release
+  upstream_repo: anthropics/claude-code
+  tag_prefix: null
+  upstream_url: https://github.com/anthropics/claude-code
+  official_docs:
+  - title: Anthropic Claude Code Official Docs
+    url: https://docs.anthropic.com/en/docs/claude-code/overview
+  - title: Anthropic API Documentation
+    url: https://docs.anthropic.com/
+  standards:
+  - anthropic-claude-code-docs
+  tracks:
+  - handcrafted-python
+  - research
+  current_version: null
+  latest_version: v2.1.341
+  latest_checked_at: 2026-12-10 16:05:38 UTC+09:00
+  local_path: .opensource/claude-code/current
+  doc_paths: []
+- slug: containerd
+  name: containerd
+  category: devops-cloud
+  release_strategy: github_release
+  upstream_repo: containerd/containerd
+  tag_prefix: null
+  upstream_url: https://github.com/containerd/containerd
+  official_docs:
+  - title: containerd Official Docs
+    url: https://containerd.io/docs/
+  standards:
+  - oci-runtime-image-spec
+  tracks:
+  - devOps-LifeCycle
+  current_version: v2.0.2
+  latest_version: v2.4.3
+  latest_checked_at: 2026-12-10 16:05:38 UTC+09:00
+  local_path: .opensource/containerd/current
+  doc_paths:
+  - docs
+  - README.md
+- slug: cpython
+  name: cpython
+  category: python-ai
+  release_strategy: github_tag
+  upstream_repo: python/cpython
+  tag_prefix: v3.
+  upstream_url: https://github.com/python/cpython
+  official_docs:
+  - title: Python 3 Official Documentation
+    url: https://docs.python.org/3/
+  - title: Python PEPs Index
+    url: https://peps.python.org/
+  standards:
+  - python-lang-ref
+  tracks:
+  - handcrafted-python
+  - coding-style-refactoring-principles
+  - research
+  current_version: v3.12.13
+  latest_version: v3.15.3
+  latest_checked_at: 2026-12-10 16:09:53 UTC+09:00
+  local_path: .opensource/cpython/current
+  doc_paths:
+  - Doc
+  - README.rst
+- slug: curl
+  name: curl (HTTP/1.1 · HTTP/2 · HTTP/3 · TLS)
+  category: cpp-linux
+  release_strategy: github_release
+  upstream_repo: curl/curl
+  tag_prefix: null
+  upstream_url: https://github.com/curl/curl
+  official_docs:
+  - title: Everything curl Official Book
+    url: https://everything.curl.dev/
+  - title: curl Official Documentation
+    url: https://curl.se/docs/
+  standards:
+  - rfc-9110-http
+  - rfc-9113-http2
+  - rfc-9114-http3
+  - rfc-8446-tls13
+  tracks:
+  - handcrafted-cpp
+  - devOps-LifeCycle
+  current_version: null
+  latest_version: curl-8_24_0
+  latest_checked_at: 2026-12-10 16:05:38 UTC+09:00
+  local_path: .opensource/curl/current
+  doc_paths: []
+- slug: deep-learning-from-scratch
+  name: deep-learning-from-scratch
+  category: ai-ml
+  release_strategy: git_branch
+  upstream_repo: oreilly-japan/deep-learning-from-scratch
+  tag_prefix: null
+  upstream_url: https://github.com/oreilly-japan/deep-learning-from-scratch
+  official_docs:
+  - title: Deep Learning from Scratch 1 Official Code
+    url: https://github.com/oreilly-japan/deep-learning-from-scratch
+  standards:
+  - pytorch-docs
+  tracks:
+  - handcrafted-python
+  current_version: master-07b11618cdb5
+  latest_version: null
+  latest_checked_at: null
+  local_path: .opensource/deep-learning-from-scratch/current
+  doc_paths:
+  - README.md
+- slug: deep-learning-from-scratch-3
+  name: deep-learning-from-scratch-3
+  category: ai-ml
+  release_strategy: git_branch
+  upstream_repo: oreilly-japan/deep-learning-from-scratch-3
+  tag_prefix: null
+  upstream_url: https://github.com/oreilly-japan/deep-learning-from-scratch-3
+  official_docs:
+  - title: Deep Learning from Scratch 3 (DeZero)
+    url: https://github.com/oreilly-japan/deep-learning-from-scratch-3
+  standards:
+  - pytorch-docs
+  tracks:
+  - handcrafted-python
+  current_version: master-b5f3cf12a9e4
+  latest_version: null
+  latest_checked_at: null
+  local_path: .opensource/deep-learning-from-scratch-3/current
+  doc_paths:
+  - README.md
+- slug: docker-docs
+  name: docker-docs
+  category: devops-cloud
+  release_strategy: git_branch
+  upstream_repo: docker/docs
+  tag_prefix: null
+  upstream_url: https://github.com/docker/docs
+  official_docs:
+  - title: Docker Official Documentation
+    url: https://docs.docker.com/
+  standards:
+  - oci-runtime-image-spec
+  tracks:
+  - devOps-LifeCycle
+  current_version: main-5d9e0a17ab35
+  latest_version: null
+  latest_checked_at: null
+  local_path: .opensource/docker-docs/current
+  doc_paths:
+  - content/manuals
+  - content/reference
+  - README.md
+- slug: fluentpython-example-code-2e
+  name: fluentpython-example-code-2e
+  category: python-ai
+  release_strategy: git_branch
+  upstream_repo: fluentpython/example-code-2e
+  tag_prefix: null
+  upstream_url: https://github.com/fluentpython/example-code-2e
+  official_docs:
+  - title: Fluent Python 2e Official Examples
+    url: https://www.fluentpython.com/
+  standards:
+  - python-lang-ref
+  tracks:
+  - handcrafted-python
+  current_version: master-cf3161ca006b
+  latest_version: null
+  latest_checked_at: null
+  local_path: .opensource/fluentpython-example-code-2e/current
+  doc_paths:
+  - README.md
+- slug: gcc
+  name: GNU Compiler Collection (GCC / libstdc++)
+  category: cpp-linux
+  release_strategy: github_tag
+  upstream_repo: gcc-mirror/gcc
+  tag_prefix: releases/gcc-14
+  upstream_url: https://github.com/gcc-mirror/gcc
+  official_docs:
+  - title: GCC Online Documentation
+    url: https://gcc.gnu.org/onlinedocs/
+  - title: GNU C Library (glibc) Manual
+    url: https://www.gnu.org/software/libc/manual/
+  standards:
+  - iso-iec-9899-c
+  - iso-iec-14882-cpp
+  - ieee-1003-1-posix
+  tracks:
+  - handcrafted-cpp
+  current_version: null
+  latest_version: releases/gcc-14.4.0
+  latest_checked_at: 2026-12-10 16:05:38 UTC+09:00
+  local_path: .opensource/gcc/current
+  doc_paths: []
+- slug: git
+  name: git
+  category: devops-cloud
+  release_strategy: github_tag
+  upstream_repo: git/git
+  tag_prefix: v2.
+  upstream_url: https://github.com/git/git
+  official_docs:
+  - title: Git Official Documentation & Pro Git
+    url: https://git-scm.com/doc
+  - title: Pro Git 2nd Ed (Free Official Book)
+    url: https://git-scm.com/book/en/v2
+  standards:
+  - ieee-1003-1-posix
+  tracks:
+  - handcrafted-cpp
+  current_version: v2.48.1
+  latest_version: v2.56.1
+  latest_checked_at: 2026-12-10 16:09:53 UTC+09:00
+  local_path: .opensource/git/current
+  doc_paths:
+  - Documentation
+  - README.md
+- slug: googletest
+  name: googletest
+  category: software-testing
+  release_strategy: github_release
+  upstream_repo: google/googletest
+  tag_prefix: null
+  upstream_url: https://github.com/google/googletest
+  official_docs:
+  - title: GoogleTest User's Guide
+    url: https://google.github.io/googletest/
+  standards:
+  - iso-iec-14882-cpp
+  tracks:
+  - handcrafted-cpp
+  - coding-style-refactoring-principles
+  current_version: v1.15.2
+  latest_version: v1.18.0
+  latest_checked_at: 2026-12-10 16:05:38 UTC+09:00
+  local_path: .opensource/googletest/current
+  doc_paths:
+  - docs
+  - README.md
+- slug: graphql-spec
+  name: graphql-spec
+  category: software-testing
+  release_strategy: github_release
+  upstream_repo: graphql/graphql-spec
+  tag_prefix: null
+  upstream_url: https://github.com/graphql/graphql-spec
+  official_docs:
+  - title: GraphQL Specification
+    url: https://spec.graphql.org/
+  standards:
+  - graphql-spec
+  tracks:
+  - devOps-LifeCycle
+  current_version: October2021
+  latest_version: September2026
+  latest_checked_at: 2026-12-10 16:05:38 UTC+09:00
+  local_path: .opensource/graphql-spec/current
+  doc_paths:
+  - spec
+  - README.md
+- slug: hibernate-orm
+  name: hibernate-orm
+  category: java-spring
+  release_strategy: github_tag
+  upstream_repo: hibernate/hibernate-orm
+  tag_prefix: ''
+  upstream_url: https://github.com/hibernate/hibernate-orm
+  official_docs:
+  - title: Hibernate ORM Official Documentation
+    url: https://hibernate.org/orm/documentation/
+  standards:
+  - jakarta-ee-spec
+  - iso-iec-9075-sql
+  tracks:
+  - handcrafted-java
+  - coding-style-refactoring-principles
+  current_version: 6.6.4
+  latest_version: 7.4.18
+  latest_checked_at: 2026-12-10 16:09:53 UTC+09:00
+  local_path: .opensource/hibernate-orm/current
+  doc_paths:
+  - documentation
+  - README.adoc
+- slug: jmeter
+  name: jmeter
+  category: software-testing
+  release_strategy: github_release
+  upstream_repo: apache/jmeter
+  tag_prefix: null
+  upstream_url: https://github.com/apache/jmeter
+  official_docs:
+  - title: Apache JMeter User's Manual
+    url: https://jmeter.apache.org/usermanual/index.html
+  standards:
+  - rfc-9110-http
+  tracks:
+  - coding-style-refactoring-principles
+  current_version: v5.6.3
+  latest_version: rel/v5.6.3
+  latest_checked_at: 2026-12-10 16:09:53 UTC+09:00
+  local_path: .opensource/jmeter/current
+  doc_paths:
+  - xdocs
+  - README.md
+- slug: junit5
+  name: junit5
+  category: software-testing
+  release_strategy: github_release
+  upstream_repo: junit-team/junit5
+  tag_prefix: null
+  upstream_url: https://github.com/junit-team/junit5
+  official_docs:
+  - title: JUnit 5 User Guide
+    url: https://junit.org/junit5/docs/current/user-guide/
+  standards:
+  - jls-jvms-se
+  tracks:
+  - handcrafted-java
+  - coding-style-refactoring-principles
+  current_version: r5.11.4
+  latest_version: r6.1.3
+  latest_checked_at: 2026-12-10 16:05:38 UTC+09:00
+  local_path: .opensource/junit5/current
+  doc_paths:
+  - documentation
+  - README.md
+- slug: kafka
+  name: Apache Kafka (Distributed Event Streaming)
+  category: devops-cloud
+  release_strategy: manual_url
+  upstream_repo: apache/kafka
+  tag_prefix: null
+  upstream_url: https://github.com/apache/kafka
+  official_docs:
+  - title: Apache Kafka Official Documentation
+    url: https://kafka.apache.org/documentation/
+  standards:
+  - iso-iec-ieee-42010
+  tracks:
+  - devOps-LifeCycle
+  - databases
+  current_version: null
+  latest_version: null
+  latest_checked_at: null
+  local_path: .opensource/kafka/current
+  doc_paths: []
+- slug: kotlin
+  name: kotlin
+  category: java-spring
+  release_strategy: github_release
+  upstream_repo: JetBrains/kotlin
+  tag_prefix: null
+  upstream_url: https://github.com/JetBrains/kotlin
+  official_docs:
+  - title: Kotlin Official Documentation
+    url: https://kotlinlang.org/docs/home.html
+  standards:
+  - kotlin-lang-spec
+  tracks:
+  - handcrafted-java
+  current_version: v2.1.0
+  latest_version: v2.5.0
+  latest_checked_at: 2026-12-10 16:05:38 UTC+09:00
+  local_path: .opensource/kotlin/current
+  doc_paths:
+  - spec-docs
+  - docs
+  - ReadMe.md
+- slug: kubernetes
+  name: kubernetes
+  category: devops-cloud
+  release_strategy: github_release
+  upstream_repo: kubernetes/kubernetes
+  tag_prefix: null
+  upstream_url: https://github.com/kubernetes/kubernetes
+  official_docs:
+  - title: Kubernetes Official Documentation
+    url: https://kubernetes.io/docs/home/
+  standards:
+  - cncf-k8s-api
+  - oci-runtime-image-spec
+  tracks:
+  - devOps-LifeCycle
+  - research
+  current_version: v1.32.0
+  latest_version: v1.37.4
+  latest_checked_at: 2026-12-10 16:05:38 UTC+09:00
+  local_path: .opensource/kubernetes/current
+  doc_paths:
+  - api
+  - docs
+  - README.md
+- slug: kubernetes-website
+  name: kubernetes-website
+  category: devops-cloud
+  release_strategy: git_branch
+  upstream_repo: kubernetes/website
+  tag_prefix: null
+  upstream_url: https://github.com/kubernetes/website
+  official_docs:
+  - title: Kubernetes Docs Source (EN/KO)
+    url: https://kubernetes.io/ko/docs/home/
+  standards:
+  - cncf-k8s-api
+  tracks:
+  - devOps-LifeCycle
+  current_version: release-1.32-a6b9d383dfe5
+  latest_version: null
+  latest_checked_at: null
+  local_path: .opensource/kubernetes-website/current
+  doc_paths:
+  - content/en/docs
+  - content/ko/docs
+  - README.md
+- slug: libbpf
+  name: libbpf
+  category: cpp-linux
+  release_strategy: github_release
+  upstream_repo: libbpf/libbpf
+  tag_prefix: null
+  upstream_url: https://github.com/libbpf/libbpf
+  official_docs:
+  - title: libbpf API Documentation
+    url: https://libbpf.readthedocs.io/en/latest/
+  standards:
+  - ebpf-isa-rfc9669
+  tracks:
+  - handcrafted-cpp
+  current_version: v1.5.0
+  latest_version: v1.8.0
+  latest_checked_at: 2026-12-10 16:05:38 UTC+09:00
+  local_path: .opensource/libbpf/current
+  doc_paths:
+  - docs
+  - README.md
+- slug: linux
+  name: linux
+  category: cpp-linux
+  release_strategy: kernel_org
+  upstream_repo: null
+  tag_prefix: null
+  upstream_url: https://kernel.org/
+  official_docs:
+  - title: Linux Kernel Official Documentation
+    url: https://docs.kernel.org/
+  - title: Linux Kernel Releases
+    url: https://www.kernel.org/
+  standards:
+  - ieee-1003-1-posix
+  - ebpf-isa-rfc9669
+  tracks:
+  - handcrafted-cpp
+  - devOps-LifeCycle
+  - it-certifications
+  - research
+  current_version: v6.12.6
+  latest_version: v7.3.8
+  latest_checked_at: 2026-12-10 16:05:38 UTC+09:00
+  local_path: .opensource/linux/current
+  doc_paths:
+  - Documentation
+  - README
+- slug: LLMs-from-scratch
+  name: LLMs-from-scratch
+  category: ai-ml
+  release_strategy: github_tag
+  upstream_repo: rasbt/LLMs-from-scratch
+  tag_prefix: v
+  upstream_url: https://github.com/rasbt/LLMs-from-scratch
+  official_docs:
+  - title: Build a Large Language Model (Official Repo)
+    url: https://github.com/rasbt/LLMs-from-scratch
+  standards:
+  - pytorch-docs
+  tracks:
+  - handcrafted-python
+  - research
+  current_version: v1.0.20
+  latest_version: v1.0.20
+  latest_checked_at: 2026-12-10 16:09:53 UTC+09:00
+  local_path: .opensource/LLMs-from-scratch/current
+  doc_paths:
+  - README.md
+- slug: llvm-project
+  name: LLVM / Clang (C & C++ Compiler)
+  category: cpp-linux
+  release_strategy: github_release
+  upstream_repo: llvm/llvm-project
+  tag_prefix: null
+  upstream_url: https://github.com/llvm/llvm-project
+  official_docs:
+  - title: Clang Official Documentation
+    url: https://clang.llvm.org/docs/
+  - title: cppreference C/C++ Reference
+    url: https://en.cppreference.com/w/
+  standards:
+  - iso-iec-9899-c
+  - iso-iec-14882-cpp
+  tracks:
+  - handcrafted-cpp
+  current_version: null
+  latest_version: llvmorg-23.1.7
+  latest_checked_at: 2026-12-10 16:05:38 UTC+09:00
+  local_path: .opensource/llvm-project/current
+  doc_paths: []
+- slug: lucene
+  name: Apache Lucene (Full-Text IR & BM25 Engine)
+  category: ai-ml
+  release_strategy: github_release
+  upstream_repo: apache/lucene
+  tag_prefix: null
+  upstream_url: https://github.com/apache/lucene
+  official_docs:
+  - title: Apache Lucene Official Documentation
+    url: https://lucene.apache.org/core/documentation.html
+  standards:
+  - stanford-ir-book
+  tracks:
+  - handcrafted-java
+  - handcrafted-python
+  current_version: null
+  latest_version: releases/lucene/10.6.1
+  latest_checked_at: 2026-12-10 16:09:53 UTC+09:00
+  local_path: .opensource/lucene/current
+  doc_paths: []
+- slug: mamba
+  name: mamba
+  category: ai-ml
+  release_strategy: github_release
+  upstream_repo: state-spaces/mamba
+  tag_prefix: null
+  upstream_url: https://github.com/state-spaces/mamba
+  official_docs:
+  - title: Mamba Selective State Spaces Repo
+    url: https://github.com/state-spaces/mamba
+  standards:
+  - arxiv-cs-ai
+  tracks:
+  - research
+  current_version: v2.2.4
+  latest_version: v2.3.2.post1
+  latest_checked_at: 2026-12-10 16:05:38 UTC+09:00
+  local_path: .opensource/mamba/current
+  doc_paths:
+  - README.md
+- slug: man-pages
+  name: man-pages
+  category: cpp-linux
+  release_strategy: manual_url
+  upstream_repo: null
+  tag_prefix: null
+  upstream_url: https://www.kernel.org/doc/man-pages/
+  official_docs:
+  - title: Linux man-pages Online (man7.org)
+    url: https://man7.org/linux/man-pages/index.html
+  standards:
+  - ieee-1003-1-posix
+  tracks:
+  - handcrafted-cpp
+  - it-certifications
+  current_version: man-pages-6.9.1
+  latest_version: null
+  latest_checked_at: null
+  local_path: .opensource/man-pages/current
+  doc_paths:
+  - man
+  - README
+- slug: moby
+  name: moby
+  category: devops-cloud
+  release_strategy: github_release
+  upstream_repo: moby/moby
+  tag_prefix: null
+  upstream_url: https://github.com/moby/moby
+  official_docs:
+  - title: Moby / Docker Engine Architecture
+    url: https://docs.docker.com/engine/
+  standards:
+  - oci-runtime-image-spec
+  tracks:
+  - devOps-LifeCycle
+  current_version: v27.5.0
+  latest_version: docker-v29.10.1
+  latest_checked_at: 2026-12-10 16:05:38 UTC+09:00
+  local_path: .opensource/moby/current
+  doc_paths:
+  - docs
+  - man
+  - README.md
+- slug: mongo
+  name: mongo
+  category: databases
+  release_strategy: github_tag
+  upstream_repo: mongodb/mongo
+  tag_prefix: r8.
+  upstream_url: https://github.com/mongodb/mongo
+  official_docs:
+  - title: MongoDB Official Manual
+    url: https://www.mongodb.com/docs/manual/
+  standards:
+  - json-schema
+  tracks:
+  - databases
+  - research
+  current_version: r8.0.4
+  latest_version: r8.3.18
+  latest_checked_at: 2026-12-10 16:05:38 UTC+09:00
+  local_path: .opensource/mongo/current
+  doc_paths:
+  - docs
+  - README.md
+- slug: mysql-server
+  name: mysql-server
+  category: databases
+  release_strategy: github_tag
+  upstream_repo: mysql/mysql-server
+  tag_prefix: mysql-8.
+  upstream_url: https://github.com/mysql/mysql-server
+  official_docs:
+  - title: MySQL 8.4 / 8.0 Reference Manual
+    url: https://dev.mysql.com/doc/refman/8.4/en/
+  standards:
+  - iso-iec-9075-sql
+  tracks:
+  - databases
+  current_version: mysql-8.0.40
+  latest_version: null
+  latest_checked_at: null
+  local_path: .opensource/mysql-server/current
+  doc_paths:
+  - Docs
+  - man
+  - README
+- slug: neovim
+  name: Neovim Editor
+  category: devops-cloud
+  release_strategy: github_release
+  upstream_repo: neovim/neovim
+  tag_prefix: null
+  upstream_url: https://github.com/neovim/neovim
+  official_docs:
+  - title: Neovim Official Documentation
+    url: https://neovim.io/doc/user/
+  standards:
+  - ieee-1003-1-posix
+  tracks:
+  - devOps-LifeCycle
+  current_version: null
+  latest_version: v0.13.0
+  latest_checked_at: 2026-12-10 16:05:38 UTC+09:00
+  local_path: .opensource/neovim/current
+  doc_paths: []
+- slug: next.js
+  name: next.js
+  category: ts-web
+  release_strategy: github_release
+  upstream_repo: vercel/next.js
+  tag_prefix: null
+  upstream_url: https://github.com/vercel/next.js
+  official_docs:
+  - title: Next.js Official Documentation
+    url: https://nextjs.org/docs
+  standards:
+  - ecma-262
+  - w3c-html-web
+  tracks:
+  - handcrafted-ts
+  current_version: v15.1.3
+  latest_version: v16.5.0
+  latest_checked_at: 2026-12-10 16:05:38 UTC+09:00
+  local_path: .opensource/next.js/current
+  doc_paths:
+  - docs
+- slug: nginx
+  name: NGINX HTTP Server & Reverse Proxy
+  category: devops-cloud
+  release_strategy: github_tag
+  upstream_repo: nginx/nginx
+  tag_prefix: release-
+  upstream_url: https://github.com/nginx/nginx
+  official_docs:
+  - title: NGINX Official Documentation
+    url: https://nginx.org/en/docs/
+  standards:
+  - rfc-9110-http
+  - rfc-9113-http2
+  - rfc-8446-tls13
+  tracks:
+  - devOps-LifeCycle
+  current_version: null
+  latest_version: release-1.31.11
+  latest_checked_at: 2026-12-10 16:05:38 UTC+09:00
+  local_path: .opensource/nginx/current
+  doc_paths: []
+- slug: numpy
+  name: numpy
+  category: python-ai
+  release_strategy: github_release
+  upstream_repo: numpy/numpy
+  tag_prefix: null
+  upstream_url: https://github.com/numpy/numpy
+  official_docs:
+  - title: NumPy Official Documentation
+    url: https://numpy.org/doc/stable/
+  standards:
+  - ieee-754
+  tracks:
+  - handcrafted-python
+  - math
+  - research
+  current_version: v2.2.1
+  latest_version: v2.5.5
+  latest_checked_at: 2026-12-10 16:05:38 UTC+09:00
+  local_path: .opensource/numpy/current
+  doc_paths:
+  - doc
+  - doc/source
+  - README.md
+- slug: openjdk-jdk
+  name: OpenJDK (JDK / HotSpot JVM)
+  category: java-spring
+  release_strategy: github_tag
+  upstream_repo: openjdk/jdk
+  tag_prefix: jdk-25
+  upstream_url: https://github.com/openjdk/jdk
+  official_docs:
+  - title: Oracle Java SE Official Docs
+    url: https://docs.oracle.com/en/java/javase/
+  - title: OpenJDK JEPs Index
+    url: https://openjdk.org/jeps/0
+  standards:
+  - jls-jvms-se
+  tracks:
+  - handcrafted-java
+  current_version: null
+  latest_version: null
+  latest_checked_at: null
+  local_path: .opensource/openjdk-jdk/current
+  doc_paths: []
+- slug: openssl
+  name: openssl
+  category: security-crypto
+  release_strategy: github_release
+  upstream_repo: openssl/openssl
+  tag_prefix: null
+  upstream_url: https://github.com/openssl/openssl
+  official_docs:
+  - title: OpenSSL Official Documentation
+    url: https://docs.openssl.org/master/
+  standards:
+  - rfc-8446-tls13
+  - fips-197-aes
+  tracks:
+  - it-certifications
+  - research
+  current_version: openssl-3.4.0
+  latest_version: openssl-4.1.1
+  latest_checked_at: 2026-12-10 16:05:38 UTC+09:00
+  local_path: .opensource/openssl/current
+  doc_paths:
+  - doc
+  - README.md
+- slug: opentelemetry-specification
+  name: opentelemetry-specification
+  category: devops-cloud
+  release_strategy: github_release
+  upstream_repo: open-telemetry/opentelemetry-specification
+  tag_prefix: null
+  upstream_url: https://github.com/open-telemetry/opentelemetry-specification
+  official_docs:
+  - title: OpenTelemetry Official Docs
+    url: https://opentelemetry.io/docs/
+  standards:
+  - opentelemetry-spec
+  tracks:
+  - devOps-LifeCycle
+  current_version: v1.40.0
+  latest_version: v1.63.0
+  latest_checked_at: 2026-12-10 16:05:38 UTC+09:00
+  local_path: .opensource/opentelemetry-specification/current
+  doc_paths:
+  - specification
+  - README.md
+- slug: ostep-code
+  name: ostep-code
+  category: cpp-linux
+  release_strategy: git_branch
+  upstream_repo: remzi-arpacidusseau/ostep-code
+  tag_prefix: null
+  upstream_url: https://github.com/remzi-arpacidusseau/ostep-code
+  official_docs:
+  - title: OSTEP Official Free Book & Code
+    url: https://pages.cs.wisc.edu/~remzi/OSTEP/
+  standards:
+  - ieee-1003-1-posix
+  tracks:
+  - handcrafted-cpp
+  current_version: master-ba628e3dd929
+  latest_version: null
+  latest_checked_at: null
+  local_path: .opensource/ostep-code/current
+  doc_paths:
+  - README.md
+- slug: pandas
+  name: pandas
+  category: python-ai
+  release_strategy: github_release
+  upstream_repo: pandas-dev/pandas
+  tag_prefix: null
+  upstream_url: https://github.com/pandas-dev/pandas
+  official_docs:
+  - title: pandas Official Documentation
+    url: https://pandas.pydata.org/docs/
+  standards:
+  - python-lang-ref
+  tracks:
+  - handcrafted-python
+  - research
+  current_version: v2.2.3
+  latest_version: v3.1.2
+  latest_checked_at: 2026-12-10 16:05:38 UTC+09:00
+  local_path: .opensource/pandas/current
+  doc_paths:
+  - README.md
+- slug: pandas-docs
+  name: pandas-docs
+  category: python-ai
+  release_strategy: manual_url
+  upstream_repo: null
+  tag_prefix: null
+  upstream_url: https://pandas.pydata.org/docs/
+  official_docs:
+  - title: pandas API Reference
+    url: https://pandas.pydata.org/docs/reference/index.html
+  standards:
+  - python-lang-ref
+  tracks:
+  - handcrafted-python
+  current_version: 2.2.3
+  latest_version: null
+  latest_checked_at: null
+  local_path: .opensource/pandas-docs/current
+  doc_paths:
+  - user_guide
+  - reference
+  - getting_started
+  - index.html
+- slug: postgres
+  name: postgres
+  category: databases
+  release_strategy: github_tag
+  upstream_repo: postgres/postgres
+  tag_prefix: REL_
+  upstream_url: https://github.com/postgres/postgres
+  official_docs:
+  - title: PostgreSQL Current Official Documentation
+    url: https://www.postgresql.org/docs/current/
+  standards:
+  - iso-iec-9075-sql
+  tracks:
+  - databases
+  - devOps-LifeCycle
+  - research
+  current_version: REL_17_2
+  latest_version: REL_19_0
+  latest_checked_at: 2026-12-10 16:05:38 UTC+09:00
+  local_path: .opensource/postgres/current
+  doc_paths:
+  - doc/src/sgml
+  - doc
+  - doc/src
+  - README.md
+- slug: Pro-Spring-7
+  name: Pro-Spring-7
+  category: java-spring
+  release_strategy: git_branch
+  upstream_repo: Apress/Pro-Spring-7
+  tag_prefix: null
+  upstream_url: https://github.com/Apress/Pro-Spring-7
+  official_docs:
+  - title: Apress Pro Spring Official Source
+    url: https://github.com/Apress/Pro-Spring-7
+  standards:
+  - jls-jvms-se
+  tracks:
+  - handcrafted-java
+  current_version: main-e34aba3cda43
+  latest_version: null
+  latest_checked_at: null
+  local_path: .opensource/Pro-Spring-7/current
+  doc_paths:
+  - README.adoc
+- slug: prometheus
+  name: prometheus
+  category: devops-cloud
+  release_strategy: github_release
+  upstream_repo: prometheus/prometheus
+  tag_prefix: null
+  upstream_url: https://github.com/prometheus/prometheus
+  official_docs:
+  - title: Prometheus Official Documentation
+    url: https://prometheus.io/docs/introduction/overview/
+  standards:
+  - openmetrics-spec
+  tracks:
+  - devOps-LifeCycle
+  current_version: v3.1.0
+  latest_version: v3.16.0
+  latest_checked_at: 2026-12-10 16:05:38 UTC+09:00
+  local_path: .opensource/prometheus/current
+  doc_paths:
+  - docs
+  - documentation
+  - README.md
+- slug: pytorch
+  name: pytorch
+  category: ai-ml
+  release_strategy: github_release
+  upstream_repo: pytorch/pytorch
+  tag_prefix: null
+  upstream_url: https://github.com/pytorch/pytorch
+  official_docs:
+  - title: PyTorch Official Documentation
+    url: https://pytorch.org/docs/stable/index.html
+  standards:
+  - pytorch-docs
+  tracks:
+  - handcrafted-python
+  - research
+  current_version: v2.6.0
+  latest_version: v2.15.0
+  latest_checked_at: 2026-12-10 16:05:38 UTC+09:00
+  local_path: .opensource/pytorch/current
+  doc_paths:
+  - docs
+  - docs/source
+  - README.md
+- slug: react
+  name: react
+  category: ts-web
+  release_strategy: github_release
+  upstream_repo: facebook/react
+  tag_prefix: null
+  upstream_url: https://github.com/facebook/react
+  official_docs:
+  - title: React Official Documentation
+    url: https://react.dev/reference/react
+  standards:
+  - ecma-262
+  - w3c-html-web
+  tracks:
+  - handcrafted-ts
+  current_version: v19.0.0
+  latest_version: v19.3.1
+  latest_checked_at: 2026-12-10 16:05:38 UTC+09:00
+  local_path: .opensource/react/current
+  doc_paths:
+  - packages/react
+  - README.md
+- slug: react.dev
+  name: react.dev
+  category: ts-web
+  release_strategy: git_branch
+  upstream_repo: reactjs/react.dev
+  tag_prefix: null
+  upstream_url: https://github.com/reactjs/react.dev
+  official_docs:
+  - title: React Learn & Reference Site
+    url: https://react.dev/learn
+  standards:
+  - ecma-262
+  tracks:
+  - handcrafted-ts
+  current_version: main-3d9862bce961
+  latest_version: null
+  latest_checked_at: null
+  local_path: .opensource/react.dev/current
+  doc_paths:
+  - src/content
+  - README.md
+- slug: scikit-learn
+  name: scikit-learn
+  category: ai-ml
+  release_strategy: github_release
+  upstream_repo: scikit-learn/scikit-learn
+  tag_prefix: null
+  upstream_url: https://github.com/scikit-learn/scikit-learn
+  official_docs:
+  - title: scikit-learn User Guide & API
+    url: https://scikit-learn.org/stable/user_guide.html
+  standards:
+  - python-lang-ref
+  tracks:
+  - handcrafted-python
+  current_version: 1.6.1
+  latest_version: 1.9.1
+  latest_checked_at: 2026-12-10 16:05:38 UTC+09:00
+  local_path: .opensource/scikit-learn/current
+  doc_paths:
+  - doc
+  - README.rst
+- slug: scipy
+  name: scipy
+  category: math-scientific
+  release_strategy: github_release
+  upstream_repo: scipy/scipy
+  tag_prefix: null
+  upstream_url: https://github.com/scipy/scipy
+  official_docs:
+  - title: SciPy Official Documentation
+    url: https://docs.scipy.org/doc/scipy/
+  standards:
+  - ieee-754
+  - nist-dlmf
+  tracks:
+  - handcrafted-python
+  - math
+  - research
+  current_version: v1.15.0
+  latest_version: v1.18.1
+  latest_checked_at: 2026-12-10 16:05:38 UTC+09:00
+  local_path: .opensource/scipy/current
+  doc_paths:
+  - doc/source
+  - doc
+  - README.rst
+- slug: spring-boot
+  name: spring-boot
+  category: java-spring
+  release_strategy: github_release
+  upstream_repo: spring-projects/spring-boot
+  tag_prefix: null
+  upstream_url: https://github.com/spring-projects/spring-boot
+  official_docs:
+  - title: Spring Boot Official Reference
+    url: https://docs.spring.io/spring-boot/index.html
+  standards:
+  - jls-jvms-se
+  - jakarta-ee-spec
+  tracks:
+  - handcrafted-java
+  - coding-style-refactoring-principles
+  current_version: v3.4.1
+  latest_version: v4.2.0
+  latest_checked_at: 2026-12-10 16:05:38 UTC+09:00
+  local_path: .opensource/spring-boot/current
+  doc_paths:
+  - spring-boot-project/spring-boot-docs
+  - README.adoc
+- slug: spring-data-jpa
+  name: Spring Data JPA
+  category: java-spring
+  release_strategy: github_release
+  upstream_repo: spring-projects/spring-data-jpa
+  tag_prefix: null
+  upstream_url: https://github.com/spring-projects/spring-data-jpa
+  official_docs:
+  - title: Spring Data JPA Official Reference
+    url: https://docs.spring.io/spring-data/jpa/reference/
+  standards:
+  - jakarta-ee-spec
+  - iso-iec-9075-sql
+  tracks:
+  - handcrafted-java
+  current_version: null
+  latest_version: 4.2.0
+  latest_checked_at: 2026-12-10 16:05:38 UTC+09:00
+  local_path: .opensource/spring-data-jpa/current
+  doc_paths: []
+- slug: spring-framework
+  name: spring-framework
+  category: java-spring
+  release_strategy: github_release
+  upstream_repo: spring-projects/spring-framework
+  tag_prefix: null
+  upstream_url: https://github.com/spring-projects/spring-framework
+  official_docs:
+  - title: Spring Framework Official Reference
+    url: https://docs.spring.io/spring-framework/reference/
+  standards:
+  - jls-jvms-se
+  - jakarta-ee-spec
+  tracks:
+  - handcrafted-java
+  - coding-style-refactoring-principles
+  current_version: v6.2.1
+  latest_version: v7.0.11
+  latest_checked_at: 2026-12-10 16:05:38 UTC+09:00
+  local_path: .opensource/spring-framework/current
+  doc_paths:
+  - framework-docs
+  - README.md
+- slug: spring-security
+  name: spring-security
+  category: java-spring
+  release_strategy: github_release
+  upstream_repo: spring-projects/spring-security
+  tag_prefix: null
+  upstream_url: https://github.com/spring-projects/spring-security
+  official_docs:
+  - title: Spring Security Official Reference
+    url: https://docs.spring.io/spring-security/reference/
+  standards:
+  - rfc-6749-oauth2
+  - rfc-7519-jwt
+  - owasp-asvs-top10
+  tracks:
+  - handcrafted-java
+  current_version: 6.4.2
+  latest_version: 7.0.9
+  latest_checked_at: 2026-12-10 16:05:38 UTC+09:00
+  local_path: .opensource/spring-security/current
+  doc_paths:
+  - docs
+  - README.adoc
+- slug: sqlfluff
+  name: sqlfluff
+  category: databases
+  release_strategy: github_release
+  upstream_repo: sqlfluff/sqlfluff
+  tag_prefix: null
+  upstream_url: https://github.com/sqlfluff/sqlfluff
+  official_docs:
+  - title: SQLFluff Documentation
+    url: https://docs.sqlfluff.com/en/stable/
+  standards:
+  - iso-iec-9075-sql
+  tracks:
+  - databases
+  current_version: 3.3.0
+  latest_version: 4.6.0
+  latest_checked_at: 2026-12-10 16:05:38 UTC+09:00
+  local_path: .opensource/sqlfluff/current
+  doc_paths:
+  - docs
+  - docs/source
+  - README.md
+- slug: sqlite
+  name: sqlite
+  category: databases
+  release_strategy: github_tag
+  upstream_repo: sqlite/sqlite
+  tag_prefix: version-
+  upstream_url: https://github.com/sqlite/sqlite
+  official_docs:
+  - title: SQLite Official Documentation
+    url: https://www.sqlite.org/docs.html
+  standards:
+  - iso-iec-9075-sql
+  tracks:
+  - databases
+  current_version: version-3.48.0
+  latest_version: version-3.55.0
+  latest_checked_at: 2026-12-10 16:05:38 UTC+09:00
+  local_path: .opensource/sqlite/current
+  doc_paths:
+  - doc
+  - README.md
+- slug: sqlite-doc
+  name: sqlite-doc
+  category: databases
+  release_strategy: manual_url
+  upstream_repo: null
+  tag_prefix: null
+  upstream_url: https://www.sqlite.org/docs.html
+  official_docs:
+  - title: SQLite SQL Syntax & Query Planner
+    url: https://www.sqlite.org/queryplanner.html
+  standards:
+  - iso-iec-9075-sql
+  tracks:
+  - databases
+  current_version: 3.48.0
+  latest_version: null
+  latest_checked_at: null
+  local_path: .opensource/sqlite-doc/current
+  doc_paths:
+  - index.html
+  - lang.html
+  - queryplanner.html
+- slug: statsmodels
+  name: statsmodels
+  category: math-scientific
+  release_strategy: github_release
+  upstream_repo: statsmodels/statsmodels
+  tag_prefix: null
+  upstream_url: https://github.com/statsmodels/statsmodels
+  official_docs:
+  - title: statsmodels Official Documentation
+    url: https://www.statsmodels.org/stable/index.html
+  standards:
+  - nist-dlmf
+  tracks:
+  - handcrafted-python
+  - math
+  - research
+  current_version: v0.14.4
+  latest_version: v0.15.0
+  latest_checked_at: 2026-12-10 16:05:38 UTC+09:00
+  local_path: .opensource/statsmodels/current
+  doc_paths:
+  - docs/source
+  - docs
+  - README.rst
+- slug: sympy
+  name: sympy
+  category: math-scientific
+  release_strategy: github_release
+  upstream_repo: sympy/sympy
+  tag_prefix: null
+  upstream_url: https://github.com/sympy/sympy
+  official_docs:
+  - title: SymPy Official Documentation
+    url: https://docs.sympy.org/latest/index.html
+  standards:
+  - nist-dlmf
+  tracks:
+  - math
+  - research
+  current_version: sympy-1.13.3
+  latest_version: 1.14.0
+  latest_checked_at: 2026-12-10 16:05:38 UTC+09:00
+  local_path: .opensource/sympy/current
+  doc_paths:
+  - doc/src
+  - doc
+  - README.md
+- slug: terraform
+  name: terraform
+  category: devops-cloud
+  release_strategy: github_release
+  upstream_repo: hashicorp/terraform
+  tag_prefix: null
+  upstream_url: https://github.com/hashicorp/terraform
+  official_docs:
+  - title: Terraform Official Documentation
+    url: https://developer.hashicorp.com/terraform/docs
+  standards:
+  - aws-well-architected
+  tracks:
+  - devOps-LifeCycle
+  current_version: v1.10.3
+  latest_version: v1.17.3
+  latest_checked_at: 2026-12-10 16:05:38 UTC+09:00
+  local_path: .opensource/terraform/current
+  doc_paths:
+  - docs
+  - website
+  - README.md
+- slug: terraform-provider-aws
+  name: Terraform AWS Provider
+  category: devops-cloud
+  release_strategy: github_release
+  upstream_repo: hashicorp/terraform-provider-aws
+  tag_prefix: null
+  upstream_url: https://github.com/hashicorp/terraform-provider-aws
+  official_docs:
+  - title: Terraform AWS Provider Registry Docs
+    url: https://registry.terraform.io/providers/hashicorp/aws/latest/docs
+  - title: AWS Official Documentation
+    url: https://docs.aws.amazon.com/
+  standards:
+  - aws-well-architected
+  tracks:
+  - devOps-LifeCycle
+  current_version: null
+  latest_version: v6.75.0
+  latest_checked_at: 2026-12-10 16:05:38 UTC+09:00
+  local_path: .opensource/terraform-provider-aws/current
+  doc_paths: []
+- slug: tlpi-dist
+  name: tlpi-dist
+  category: cpp-linux
+  release_strategy: manual_url
+  upstream_repo: null
+  tag_prefix: null
+  upstream_url: https://man7.org/tlpi/code/
+  official_docs:
+  - title: TLPI Official Site & Code Distribution
+    url: https://man7.org/tlpi/
+  standards:
+  - ieee-1003-1-posix
+  tracks:
+  - handcrafted-cpp
+  current_version: '260523'
+  latest_version: null
+  latest_checked_at: null
+  local_path: .opensource/tlpi-dist/current
+  doc_paths:
+  - README
+- slug: tomcat
+  name: tomcat
+  category: java-spring
+  release_strategy: github_tag
+  upstream_repo: apache/tomcat
+  tag_prefix: '11.'
+  upstream_url: https://github.com/apache/tomcat
+  official_docs:
+  - title: Apache Tomcat 10.1 Official Documentation
+    url: https://tomcat.apache.org/tomcat-10.1-doc/index.html
+  standards:
+  - jakarta-ee-spec
+  - rfc-9110-http
+  tracks:
+  - handcrafted-java
+  current_version: 10.1.34
+  latest_version: 11.0.30
+  latest_checked_at: 2026-12-10 16:09:53 UTC+09:00
+  local_path: .opensource/tomcat/current
+  doc_paths:
+  - webapps/docs
+  - README.md
+- slug: transformers
+  name: transformers
+  category: ai-ml
+  release_strategy: github_release
+  upstream_repo: huggingface/transformers
+  tag_prefix: null
+  upstream_url: https://github.com/huggingface/transformers
+  official_docs:
+  - title: Hugging Face Transformers Docs
+    url: https://huggingface.co/docs/transformers/index
+  standards:
+  - huggingface-docs
+  - pytorch-docs
+  tracks:
+  - handcrafted-python
+  - research
+  current_version: v4.48.0
+  latest_version: v5.27.0
+  latest_checked_at: 2026-12-10 16:05:38 UTC+09:00
+  local_path: .opensource/transformers/current
+  doc_paths:
+  - docs/source/en
+  - docs/source/ko
+  - docs
+  - docs/source
+  - README.md
+- slug: TypeScript
+  name: TypeScript
+  category: ts-web
+  release_strategy: github_release
+  upstream_repo: microsoft/TypeScript
+  tag_prefix: null
+  upstream_url: https://github.com/microsoft/TypeScript
+  official_docs:
+  - title: TypeScript Official Documentation
+    url: https://www.typescriptlang.org/docs/
+  standards:
+  - ecma-262
+  - typescript-handbook
+  tracks:
+  - handcrafted-ts
+  current_version: v5.7.2
+  latest_version: v7.0.2
+  latest_checked_at: 2026-12-10 16:05:38 UTC+09:00
+  local_path: .opensource/TypeScript/current
+  doc_paths:
+  - lib
+  - src
+  - README.md
+- slug: TypeScript-Website
+  name: TypeScript-Website
+  category: ts-web
+  release_strategy: git_branch
+  upstream_repo: microsoft/TypeScript-Website
+  tag_prefix: null
+  upstream_url: https://github.com/microsoft/TypeScript-Website
+  official_docs:
+  - title: TypeScript Handbook & Reference
+    url: https://www.typescriptlang.org/docs/handbook/intro.html
+  standards:
+  - typescript-handbook
+  tracks:
+  - handcrafted-ts
+  current_version: v2-4d5141c3fdf9
+  latest_version: null
+  latest_checked_at: null
+  local_path: .opensource/TypeScript-Website/current
+  doc_paths:
+  - packages/documentation/copy/en
+  - README.md
+- slug: TypeScript-Website-Localizations
+  name: TypeScript-Website-Localizations
+  category: ts-web
+  release_strategy: git_branch
+  upstream_repo: microsoft/TypeScript-Website-Localizations
+  tag_prefix: null
+  upstream_url: https://github.com/microsoft/TypeScript-Website-Localizations
+  official_docs:
+  - title: TypeScript Docs Localization (KO)
+    url: https://www.typescriptlang.org/ko/docs/
+  standards:
+  - typescript-handbook
+  tracks:
+  - handcrafted-ts
+  current_version: main-40b00e0a2434
+  latest_version: null
+  latest_checked_at: null
+  local_path: .opensource/TypeScript-Website-Localizations/current
+  doc_paths:
+  - docs/documentation/ko
+  - docs
+  - README.md
+- slug: valkey
+  name: Valkey (Open-Source Redis-Compatible Store)
+  category: databases
+  release_strategy: github_release
+  upstream_repo: valkey-io/valkey
+  tag_prefix: null
+  upstream_url: https://github.com/valkey-io/valkey
+  official_docs:
+  - title: Valkey Official Documentation
+    url: https://valkey.io/docs/
+  - title: Redis Documentation Reference
+    url: https://redis.io/docs/latest/
+  standards:
+  - rfc-9293-tcp
+  tracks:
+  - databases
+  - devOps-LifeCycle
+  current_version: null
+  latest_version: 9.2.2
+  latest_checked_at: 2026-12-10 16:05:38 UTC+09:00
+  local_path: .opensource/valkey/current
+  doc_paths: []
+- slug: vim
+  name: Vim Text Editor
+  category: devops-cloud
+  release_strategy: github_tag
+  upstream_repo: vim/vim
+  tag_prefix: v9.
+  upstream_url: https://github.com/vim/vim
+  official_docs:
+  - title: Vim Official Help Manual
+    url: https://vimhelp.org/
+  standards:
+  - ieee-1003-1-posix
+  tracks:
+  - devOps-LifeCycle
+  current_version: null
+  latest_version: v9.2.1509
+  latest_checked_at: 2026-12-10 16:05:38 UTC+09:00
+  local_path: .opensource/vim/current
+  doc_paths: []
+standards:
+- id: ieee-1003-1-posix
+  title: IEEE Std 1003.1 (POSIX.1-2024)
+  issuer: IEEE / The Open Group
+  domain: CS·OS
+  url: https://pubs.opengroup.org/onlinepubs/9799919799/
+  summary: UNIX/Linux 시스템 콜·셸·유틸리티 국제 표준
+- id: ebpf-isa-rfc9669
+  title: RFC 9669 — BPF Instruction Set Architecture (ISA) v1.0
+  issuer: IETF
+  domain: CS·OS
+  url: https://www.rfc-editor.org/rfc/rfc9669
+  summary: eBPF 명령어 집합 공식 IETF 표준
+- id: rfc-9110-http
+  title: RFC 9110 — HTTP Semantics
+  issuer: IETF
+  domain: 네트워크·웹
+  url: https://www.rfc-editor.org/rfc/rfc9110
+  summary: HTTP 메서드·상태 코드·캐싱·콘텐츠 협상 핵심 표준
+- id: rfc-9113-http2
+  title: RFC 9113 — HTTP/2
+  issuer: IETF
+  domain: 네트워크·웹
+  url: https://www.rfc-editor.org/rfc/rfc9113
+  summary: HTTP/2 바이너리 프레이밍·멀티플렉싱 표준
+- id: rfc-9114-http3
+  title: RFC 9114 — HTTP/3 (QUIC)
+  issuer: IETF
+  domain: 네트워크·웹
+  url: https://www.rfc-editor.org/rfc/rfc9114
+  summary: QUIC 기반 HTTP/3 전송 프로토콜 표준
+- id: rfc-9293-tcp
+  title: RFC 9293 — Transmission Control Protocol (TCP)
+  issuer: IETF
+  domain: 네트워크·웹
+  url: https://www.rfc-editor.org/rfc/rfc9293
+  summary: TCP 상태 머신·흐름/혼잡 제어 현행 통합 표준
+- id: rfc-8446-tls13
+  title: RFC 8446 — Transport Layer Security (TLS) 1.3
+  issuer: IETF
+  domain: 보안·암호
+  url: https://www.rfc-editor.org/rfc/rfc8446
+  summary: TLS 1.3 암호화 핸드셰이크 및 레코드 프로토콜 표준
+- id: rfc-6749-oauth2
+  title: RFC 6749 — OAuth 2.0 Authorization Framework
+  issuer: IETF
+  domain: 보안·암호
+  url: https://www.rfc-editor.org/rfc/rfc6749
+  summary: OAuth 2.0 위임 인가 프레임워크 표준
+- id: rfc-7519-jwt
+  title: RFC 7519 — JSON Web Token (JWT)
+  issuer: IETF
+  domain: 보안·암호
+  url: https://www.rfc-editor.org/rfc/rfc7519
+  summary: 서명/암호화 기반 클레임 토큰 표준
+- id: w3c-html-web
+  title: WHATWG HTML & W3C Web Standards
+  issuer: WHATWG / W3C
+  domain: 네트워크·웹
+  url: https://html.spec.whatwg.org/multipage/
+  summary: HTML·DOM·Fetch·Web API 살아있는 표준
+- id: itu-t-multimedia
+  title: MPEG / H.264·H.265 & ITU-T Signal/Multimedia Standards
+  issuer: ISO/IEC MPEG · ITU-T
+  domain: 네트워크·웹
+  url: https://www.itu.int/rec/T-REC-H.264
+  summary: 디지털 멀티미디어 부호화·통신 이론 표준
+- id: jls-jvms-se
+  title: Java Language Specification (JLS) & JVM Specification (JVMS)
+  issuer: Oracle / JCP
+  domain: 프로그래밍 언어
+  url: https://docs.oracle.com/javase/specs/
+  summary: Java 언어 문법·메모리 모델(JMM)·바이트코드 공식 명세
+- id: kotlin-lang-spec
+  title: Kotlin Language Specification
+  issuer: JetBrains
+  domain: 프로그래밍 언어
+  url: https://kotlinlang.org/spec/introduction.html
+  summary: Kotlin 공식 언어 명세서
+- id: iso-iec-9899-c
+  title: ISO/IEC 9899 — C Programming Language Standard (WG14)
+  issuer: ISO/IEC JTC1/SC22/WG14
+  domain: 프로그래밍 언어
+  url: https://www.open-std.org/jtc1/sc22/wg14/
+  summary: C11/C17/C23 언어·표준 라이브러리 워킹그룹 공식 명세
+- id: iso-iec-14882-cpp
+  title: ISO/IEC 14882 — C++ Programming Language Standard (WG21)
+  issuer: ISO/IEC JTC1/SC22/WG21
+  domain: 프로그래밍 언어
+  url: https://isocpp.org/std/the-standard
+  summary: C++17/C++20/C++23 언어 및 STL 공식 표준
+- id: python-lang-ref
+  title: Python 3 Language Reference & PEPs
+  issuer: Python Software Foundation
+  domain: 프로그래밍 언어
+  url: https://docs.python.org/3/reference/index.html
+  summary: Python 문법·데이터 모델·실행 모델·PEP 공식 명세
+- id: ecma-262
+  title: ECMA-262 — ECMAScript Language Specification
+  issuer: Ecma TC39
+  domain: 프로그래밍 언어
+  url: https://tc39.es/ecma262/
+  summary: JavaScript 공식 언어·실행 컨텍스트·Promise 명세
+- id: typescript-handbook
+  title: TypeScript Official Specification & Handbook
+  issuer: Microsoft
+  domain: 프로그래밍 언어
+  url: https://www.typescriptlang.org/docs/handbook/intro.html
+  summary: TypeScript 타입 시스템·컴파일러 공식 문서
+- id: iso-iec-ieee-29148
+  title: ISO/IEC/IEEE 29148:2018 — Requirements Engineering
+  issuer: ISO/IEC/IEEE
+  domain: 소프트웨어 공학
+  url: https://www.iso.org/standard/72089.html
+  summary: 시스템·소프트웨어 요구사항 공학 국제 표준 (coralstay/requirements-engineering 연계)
+- id: iso-iec-ieee-42010
+  title: ISO/IEC/IEEE 42010 — Architecture Description
+  issuer: ISO/IEC/IEEE
+  domain: 소프트웨어 공학
+  url: https://www.iso.org/standard/74393.html
+  summary: 소프트웨어 아키텍처 뷰·이해관계자·결정 기록 표준
+- id: iso-iec-25010
+  title: ISO/IEC 25010 — Systems and Software Quality Models
+  issuer: ISO/IEC
+  domain: 소프트웨어 공학
+  url: https://iso25000.com/index.php/en/iso-25000-standards/iso-25010
+  summary: 소프트웨어 품질 특성(유지보수성·신뢰성·보안성·성능) 국제 모델
+- id: openapi-spec
+  title: OpenAPI Specification (OAS 3.1)
+  issuer: OpenAPI Initiative
+  domain: 소프트웨어 공학
+  url: https://spec.openapis.org/oas/latest.html
+  summary: RESTful HTTP API 계약 기술 표준
+- id: graphql-spec
+  title: GraphQL Specification
+  issuer: GraphQL Foundation
+  domain: 소프트웨어 공학
+  url: https://spec.graphql.org/
+  summary: GraphQL 타입 시스템·질의 실행·검증 공식 명세
+- id: json-schema
+  title: JSON Schema Specification (2020-12)
+  issuer: JSON Schema Org
+  domain: 소프트웨어 공학
+  url: https://json-schema.org/specification
+  summary: JSON 데이터 구조 검증 공식 스키마 표준
+- id: jakarta-ee-spec
+  title: Jakarta EE Specifications (Servlet · Persistence JPA · Validation)
+  issuer: Eclipse Foundation
+  domain: 웹·백엔드
+  url: https://jakarta.ee/specifications/
+  summary: Java 엔터프라이즈 웹(Servlet/JSP)·JPA 공식 명세
+- id: pmbok-pmi
+  title: PMI PMBOK Guide & Standard for Project Management
+  issuer: PMI
+  domain: 프로젝트 관리
+  url: https://www.pmi.org/standards/pmbok
+  summary: 프로젝트 관리 지식 체계 국제 표준
+- id: iso-iec-9075-sql
+  title: ISO/IEC 9075 — Database Language SQL Standard
+  issuer: ISO/IEC JTC1/SC32
+  domain: 데이터베이스
+  url: https://www.iso.org/standard/76583.html
+  summary: SQL:2023 관계형 질의·트랜잭션 격리·JSON/Property Graph 표준
+- id: oracle-db-docs
+  title: Oracle Database Official SQL & Performance Tuning Docs
+  issuer: Oracle
+  domain: 데이터베이스
+  url: https://docs.oracle.com/en/database/oracle/oracle-database/
+  summary: Oracle 옵티마이저·실행계획·인덱스·락 공식 매뉴얼
+- id: oci-runtime-image-spec
+  title: OCI Image & Runtime Specifications
+  issuer: Open Container Initiative
+  domain: 인프라·클라우드
+  url: https://opencontainers.org/
+  summary: 컨테이너 이미지·런타임 공식 개방 표준
+- id: cncf-k8s-api
+  title: Kubernetes API Reference & Conventions
+  issuer: CNCF
+  domain: 인프라·클라우드
+  url: https://kubernetes.io/docs/reference/kubernetes-api/
+  summary: Kubernetes 선언형 API 리소스 공식 명세
+- id: opentelemetry-spec
+  title: OpenTelemetry Specification (Traces · Metrics · Logs)
+  issuer: CNCF
+  domain: 인프라·클라우드
+  url: https://opentelemetry.io/docs/specs/otel/
+  summary: 분산 추적·메트릭·로그 관찰 가능성 통합 표준
+- id: openmetrics-spec
+  title: OpenMetrics Specification
+  issuer: CNCF
+  domain: 인프라·클라우드
+  url: https://openmetrics.io/
+  summary: Prometheus 호환 메트릭 노출 표준
+- id: aws-well-architected
+  title: AWS Well-Architected Framework
+  issuer: AWS
+  domain: 인프라·클라우드
+  url: https://docs.aws.amazon.com/wellarchitected/latest/framework/welcome.html
+  summary: 클라우드 비용 최적화·신뢰성·보안·운영 우수성 공식 아키텍처 기준
+- id: google-sre-book
+  title: Google Site Reliability Engineering (SRE) Official Books
+  issuer: Google
+  domain: 인프라·클라우드
+  url: https://sre.google/books/
+  summary: 신뢰성 공학·보안/신뢰 시스템 설계 공식 무료 온라인 서적
+- id: owasp-asvs-top10
+  title: OWASP Top 10 & Application Security Verification Standard (ASVS)
+  issuer: OWASP
+  domain: 보안·암호
+  url: https://owasp.org/www-project-application-security-verification-standard/
+  summary: 웹·API 보안 취약점 점검 및 검증 표준
+- id: nist-sp-800-53
+  title: NIST SP 800-53 & Cybersecurity Framework (CSF 2.0)
+  issuer: NIST
+  domain: 보안·암호
+  url: https://csrc.nist.gov/publications/sp800
+  summary: 정보보안 통제 및 위험 관리 국제 기준
+- id: fips-197-aes
+  title: NIST FIPS 197 (AES) & Cryptographic Standards
+  issuer: NIST
+  domain: 보안·암호
+  url: https://csrc.nist.gov/projects/cryptographic-standards-and-guidelines
+  summary: 대칭·공개키 암호·해시 공식 표준
+- id: kisa-isms-p
+  title: KISA 정보보호·개인정보보호 관리체계(ISMS-P) & 정보보안 기준
+  issuer: KISA / 개인정보보호위원회
+  domain: 보안·암호
+  url: https://isms.kisa.or.kr/
+  summary: 국내 정보보안·개인정보보호 법령·기술 기준
+- id: ieee-754
+  title: IEEE Std 754 — Floating-Point Arithmetic
+  issuer: IEEE
+  domain: 수학·수치
+  url: https://standards.ieee.org/ieee/754/6210/
+  summary: 부동소수점 수치 표현·반올림·오차 표준
+- id: nist-dlmf
+  title: NIST Digital Library of Mathematical Functions (DLMF)
+  issuer: NIST
+  domain: 수학·수치
+  url: https://dlmf.nist.gov/
+  summary: 응용수학·해석학·선형대수·특수함수·통계 공식 레퍼런스
+- id: stanford-ir-book
+  title: Introduction to Information Retrieval (Official Online Edition)
+  issuer: Stanford NLP Group
+  domain: AI·검색
+  url: https://nlp.stanford.edu/IR-book/
+  summary: 역색인·TF-IDF·BM25·평가 지표 표준 레퍼런스
+- id: pytorch-docs
+  title: PyTorch Official Docs & ONNX Open Neural Network Exchange
+  issuer: Linux Foundation AI
+  domain: AI·검색
+  url: https://pytorch.org/docs/stable/
+  summary: 딥러닝 텐서·자동미분·분산학습 공식 문서
+- id: huggingface-docs
+  title: Hugging Face Transformers & Model Hub Docs
+  issuer: Hugging Face
+  domain: AI·검색
+  url: https://huggingface.co/docs
+  summary: 트랜스포머 아키텍처·토크나이저·파인튜닝 공식 문서
+- id: anthropic-claude-code-docs
+  title: Anthropic Claude Code & Model Context Protocol (MCP) Docs
+  issuer: Anthropic
+  domain: AI·검색
+  url: https://docs.anthropic.com/en/docs/claude-code/overview
+  summary: Claude Code 하네스·훅·스킬·MCP 공식 문서
+- id: arxiv-cs-ai
+  title: arXiv.org & Crossref DOI Scholarly Resolver
+  issuer: Cornell University / Crossref
+  domain: 학술 논문
+  url: https://arxiv.org/list/cs.AI/recent
+  summary: 학술 논문 프리프린트 및 DOI 영구 식별자 레지스트리
+- id: korea-law-moleg
+  title: 대한민국 국가법령정보센터 (법제처)
+  issuer: 대한민국 법제처
+  domain: 법률·공법
+  url: https://www.law.go.kr/
+  summary: 도시개발법·토지보상법·감정평가법·정보공개법·민법·상법·보험업법·전자금융거래법·건축법 원문 SSOT
+- id: korea-appraisal-kab
+  title: 감정평가 실무기준 및 해설서
+  issuer: 국토교통부 / 한국감정평가사협회
+  domain: 부동산·감정평가
+  url: https://www.kapanet.or.kr/
+  summary: 감정평가에 관한 규칙 및 실무기준 공식 고시
+- id: kcs-kds-kcsc
+  title: 국가건설기준센터 (KDS 설계기준 · KCS 표준시방서 · NFPC 화재안전기준)
+  issuer: 국토교통부 / 소방청
+  domain: 건축·건설
+  url: https://www.kcsc.re.kr/
+  summary: 건축구조·시방서·품질/안전·화재안전기준 공식 포털
+- id: k-ifrs-kasb
+  title: 한국채택국제회계기준(K-IFRS) · 일반기업회계기준(K-GAAP) & 국세법령
+  issuer: 한국회계기준원 / 국세청
+  domain: 회계·금융
+  url: https://www.kasb.or.kr/
+  summary: 재무·원가·세무회계 공인 회계기준 공식 원문
+- id: k-ics-fss
+  title: 금융감독원 K-ICS(신지급여력제도) · 금융법령·핀테크 규제 포털
+  issuer: 금융위원회 / 금융감독원
+  domain: 회계·금융
+  url: https://better.fsc.go.kr/
+  summary: 보험계리·지급여력·전자금융·지급결제 규제 공식 원문
+- id: usali-ahla
+  title: USALI (Uniform System of Accounts for the Lodging Industry)
+  issuer: HFTP / AHLA
+  domain: 경영·산업
+  url: https://www.hftp.org/hospitality_resources/usali
+  summary: 호텔·호스피탈리티 표준 회계·운영 지표 체계
+- id: hl7-fhir
+  title: HL7 FHIR & WHO ICD-11 Health Informatics Standards
+  issuer: HL7 International / WHO
+  domain: 보건의료
+  url: https://hl7.org/fhir/
+  summary: 보건의료정보 상호운용성·임상 데이터 교환 국제 표준
+- id: google-tech-writing
+  title: Google Technical Writing Courses & Diátaxis Framework
+  issuer: Google / Diátaxis
+  domain: 글쓰기·문서화
+  url: https://developers.google.com/tech-writing
+  summary: 개발자 기술 문서 구조화·명확성 공식 가이드라인
+- id: oxford-ets-lexicon
+  title: Oxford Learner's Dictionaries & ETS Official Reference
+  issuer: Oxford / ETS
+  domain: 어학
+  url: https://www.oxfordlearnersdictionaries.com/
+  summary: 영문 어휘·정의·용례 공인 사전 레퍼런스
+domain_rules:
+- category: 컴퓨터 과학 기초
+  subcategory: 이론·고전
+  sources:
+  - gcc
+  - llvm-project
+  - cpython
+  standards:
+  - iso-iec-9899-c
+  - ieee-754
+- category: 컴퓨터 과학 기초
+  subcategory: 알고리즘·자료구조
+  sources:
+  - llvm-project
+  - gcc
+  - cpython
+  - openjdk-jdk
+  standards:
+  - iso-iec-14882-cpp
+  - python-lang-ref
+- category: 컴퓨터 과학 기초
+  subcategory: 운영체제·시스템 프로그래밍
+  sources:
+  - linux
+  - man-pages
+  - libbpf
+  - bcc
+  - bpftrace
+  - ostep-code
+  - tlpi-dist
+  standards:
+  - ieee-1003-1-posix
+  - ebpf-isa-rfc9669
+  - iso-iec-9899-c
+- category: 컴퓨터 과학 기초
+  subcategory: 네트워크·통신·멀티미디어
+  sources:
+  - curl
+  - nginx
+  - openssl
+  - linux
+  standards:
+  - rfc-9110-http
+  - rfc-9113-http2
+  - rfc-9114-http3
+  - rfc-9293-tcp
+  - rfc-8446-tls13
+  - itu-t-multimedia
+- category: 프로그래밍 언어
+  subcategory: Java·JVM
+  sources:
+  - openjdk-jdk
+  - junit5
+  standards:
+  - jls-jvms-se
+- category: 프로그래밍 언어
+  subcategory: Kotlin
+  sources:
+  - kotlin
+  - openjdk-jdk
+  standards:
+  - kotlin-lang-spec
+  - jls-jvms-se
+- category: 프로그래밍 언어
+  subcategory: C·C++
+  sources:
+  - llvm-project
+  - gcc
+  - googletest
+  - man-pages
+  standards:
+  - iso-iec-9899-c
+  - iso-iec-14882-cpp
+  - ieee-1003-1-posix
+- category: 프로그래밍 언어
+  subcategory: Python
+  sources:
+  - cpython
+  - fluentpython-example-code-2e
+  standards:
+  - python-lang-ref
+- category: 프로그래밍 언어
+  subcategory: JavaScript·TypeScript
+  sources:
+  - TypeScript
+  - TypeScript-Website
+  - TypeScript-Website-Localizations
+  - react
+  - react.dev
+  - next.js
+  standards:
+  - ecma-262
+  - typescript-handbook
+  - w3c-html-web
+- category: 소프트웨어 설계·품질
+  subcategory: 클린 코드·리팩터링
+  sources:
+  - openjdk-jdk
+  - junit5
+  - googletest
+  standards:
+  - iso-iec-25010
+  - iso-iec-ieee-29148
+- category: 소프트웨어 설계·품질
+  subcategory: 객체지향·디자인 패턴·DDD
+  sources:
+  - openjdk-jdk
+  - spring-framework
+  standards:
+  - iso-iec-ieee-42010
+  - iso-iec-25010
+- category: 소프트웨어 설계·품질
+  subcategory: 소프트웨어 아키텍처·대규모 시스템
+  sources:
+  - graphql-spec
+  - kafka
+  - valkey
+  - nginx
+  - kubernetes
+  standards:
+  - iso-iec-ieee-42010
+  - openapi-spec
+  - graphql-spec
+  - rfc-9110-http
+- category: 소프트웨어 설계·품질
+  subcategory: 테스트
+  sources:
+  - junit5
+  - jmeter
+  - googletest
+  standards:
+  - iso-iec-25010
+  - iso-iec-ieee-29148
+- category: 소프트웨어 설계·품질
+  subcategory: 프로젝트 관리
+  sources:
+  - git
+  standards:
+  - pmbok-pmi
+  - iso-iec-ieee-29148
+- category: 웹·백엔드 프레임워크
+  subcategory: Spring·JPA
+  sources:
+  - spring-boot
+  - spring-framework
+  - spring-security
+  - spring-data-jpa
+  - hibernate-orm
+  - Pro-Spring-7
+  standards:
+  - jakarta-ee-spec
+  - jls-jvms-se
+  - rfc-6749-oauth2
+- category: 웹·백엔드 프레임워크
+  subcategory: Java 웹(JSP/서블릿)
+  sources:
+  - tomcat
+  - openjdk-jdk
+  - spring-framework
+  standards:
+  - jakarta-ee-spec
+  - rfc-9110-http
+- category: 데이터베이스
+  subcategory: SQL 활용
+  sources:
+  - postgres
+  - sqlite
+  - sqlite-doc
+  - sqlfluff
+  standards:
+  - iso-iec-9075-sql
+- category: 데이터베이스
+  subcategory: SQL 튜닝·Oracle
+  sources:
+  - postgres
+  - mysql-server
+  - sqlfluff
+  standards:
+  - iso-iec-9075-sql
+  - oracle-db-docs
+- category: 데이터베이스
+  subcategory: MySQL·MongoDB
+  sources:
+  - mysql-server
+  - mongo
+  standards:
+  - iso-iec-9075-sql
+  - json-schema
+- category: 데이터베이스
+  subcategory: SQL 자격증(SQLP·SQLD)
+  sources:
+  - postgres
+  - mysql-server
+  - sqlite
+  - sqlfluff
+  standards:
+  - iso-iec-9075-sql
+  - oracle-db-docs
+- category: 인프라·DevOps·클라우드
+  subcategory: 컨테이너·클라우드
+  sources:
+  - kubernetes
+  - kubernetes-website
+  - moby
+  - containerd
+  - docker-docs
+  - terraform
+  - terraform-provider-aws
+  - aws-cli
+  standards:
+  - oci-runtime-image-spec
+  - cncf-k8s-api
+  - aws-well-architected
+- category: 인프라·DevOps·클라우드
+  subcategory: DevOps·관찰 가능성·신뢰성
+  sources:
+  - prometheus
+  - opentelemetry-specification
+  - terraform
+  - terraform-provider-aws
+  - libbpf
+  standards:
+  - opentelemetry-spec
+  - openmetrics-spec
+  - google-sre-book
+  - aws-well-architected
+- category: 인프라·DevOps·클라우드
+  subcategory: Linux·개발 도구(Vim·Git)
+  sources:
+  - git
+  - vim
+  - neovim
+  - man-pages
+  - linux
+  standards:
+  - ieee-1003-1-posix
+- category: AI·데이터 과학
+  subcategory: 머신러닝·딥러닝 이론
+  sources:
+  - pytorch
+  - numpy
+  - deep-learning-from-scratch
+  - deep-learning-from-scratch-3
+  standards:
+  - pytorch-docs
+  - ieee-754
+- category: AI·데이터 과학
+  subcategory: LLM·NLP·AI 도구
+  sources:
+  - transformers
+  - pytorch
+  - LLMs-from-scratch
+  - claude-code
+  standards:
+  - huggingface-docs
+  - pytorch-docs
+  - anthropic-claude-code-docs
+- category: AI·데이터 과학
+  subcategory: 데이터 분석·추천·검색
+  sources:
+  - scikit-learn
+  - pandas
+  - pandas-docs
+  - numpy
+  - scipy
+  - statsmodels
+  - lucene
+  standards:
+  - stanford-ir-book
+  - python-lang-ref
+- category: AI·데이터 과학
+  subcategory: 데이터 자격증(ADP·빅분기)
+  sources:
+  - pandas
+  - scikit-learn
+  - scipy
+  - statsmodels
+  - numpy
+  standards:
+  - python-lang-ref
+  - nist-dlmf
+- category: 수학
+  subcategory: 이산수학·논리·증명
+  sources:
+  - sympy
+  - cpython
+  standards:
+  - nist-dlmf
+- category: 수학
+  subcategory: 해석학·위상수학
+  sources:
+  - sympy
+  - scipy
+  standards:
+  - nist-dlmf
+- category: 수학
+  subcategory: 선형대수
+  sources:
+  - numpy
+  - scipy
+  - sympy
+  standards:
+  - nist-dlmf
+  - ieee-754
+- category: 수학
+  subcategory: 공업수학·수치해석
+  sources:
+  - scipy
+  - numpy
+  - sympy
+  standards:
+  - ieee-754
+  - nist-dlmf
+- category: 수학
+  subcategory: 통계학
+  sources:
+  - statsmodels
+  - scipy
+  - numpy
+  standards:
+  - nist-dlmf
+- category: 기술 면접·코딩 테스트
+  subcategory: 면접 문제집
+  sources:
+  - openjdk-jdk
+  - spring-boot
+  - hibernate-orm
+  - kafka
+  - valkey
+  standards:
+  - jls-jvms-se
+  - iso-iec-ieee-42010
+  - iso-iec-9075-sql
+- category: 기술 면접·코딩 테스트
+  subcategory: 코딩 테스트
+  sources:
+  - cpython
+  - openjdk-jdk
+  - llvm-project
+  standards:
+  - python-lang-ref
+  - jls-jvms-se
+  - iso-iec-14882-cpp
+- category: IT 자격증
+  subcategory: 정보보안기사
+  sources:
+  - openssl
+  - linux
+  - nginx
+  standards:
+  - owasp-asvs-top10
+  - nist-sp-800-53
+  - fips-197-aes
+  - kisa-isms-p
+  - rfc-8446-tls13
+- category: IT 자격증
+  subcategory: 리눅스마스터
+  sources:
+  - linux
+  - man-pages
+  - nginx
+  - openssl
+  standards:
+  - ieee-1003-1-posix
+  - rfc-9293-tcp
+- category: IT 자격증
+  subcategory: 컴퓨터일반·컴활
+  sources:
+  - sqlite
+  - cpython
+  - linux
+  standards:
+  - ieee-754
+  - iso-iec-9075-sql
+- category: 부동산·감정평가·법
+  subcategory: 감정평가사
+  sources:
+  - catala
+  standards:
+  - korea-appraisal-kab
+  - korea-law-moleg
+- category: 부동산·감정평가·법
+  subcategory: 부동산 개발·토지보상
+  sources:
+  - catala
+  standards:
+  - korea-law-moleg
+  - korea-appraisal-kab
+- category: 부동산·감정평가·법
+  subcategory: 법률·법문서
+  sources:
+  - catala
+  standards:
+  - korea-law-moleg
+- category: 건축·건설 관리
+  subcategory: 건축 자격증
+  sources: []
+  standards:
+  - kcs-kds-kcsc
+  - korea-law-moleg
+- category: 건축·건설 관리
+  subcategory: 건설 사업 관리
+  sources: []
+  standards:
+  - kcs-kds-kcsc
+  - pmbok-pmi
+  - korea-law-moleg
+- category: 경영·금융·회계
+  subcategory: 회계(재경관리사)
+  sources:
+  - catala
+  standards:
+  - k-ifrs-kasb
+  - korea-law-moleg
+- category: 경영·금융·회계
+  subcategory: 보험·금융·핀테크
+  sources:
+  - catala
+  - openssl
+  standards:
+  - k-ics-fss
+  - korea-law-moleg
+  - rfc-6749-oauth2
+- category: 경영·금융·회계
+  subcategory: 경영 관리·리스크
+  sources: []
+  standards:
+  - pmbok-pmi
+  - k-ifrs-kasb
+- category: 경영·금융·회계
+  subcategory: 호텔 경영
+  sources: []
+  standards:
+  - usali-ahla
+  - korea-law-moleg
+- category: 경영·금융·회계
+  subcategory: 보건의료
+  sources: []
+  standards:
+  - hl7-fhir
+  - kisa-isms-p
+- category: 학습·글쓰기·교양
+  subcategory: 학습법·지식 관리
+  sources:
+  - git
+  standards:
+  - google-tech-writing
+- category: 학습·글쓰기·교양
+  subcategory: 글쓰기·문서화
+  sources:
+  - git
+  standards:
+  - google-tech-writing
+- category: 학습·글쓰기·교양
+  subcategory: 교양 과학
+  sources:
+  - sympy
+  - scipy
+  standards:
+  - nist-dlmf
+- category: 어학
+  subcategory: 영어 어휘
+  sources: []
+  standards:
+  - oxford-ets-lexicon
+- category: 논문(Saved from Chrome)
+  subcategory: 분산 시스템·보안
+  sources:
+  - valkey
+  - kafka
+  - openssl
+  - gcc
+  standards:
+  - arxiv-cs-ai
+  - iso-iec-ieee-42010
+  - nist-sp-800-53
+- category: 논문(Saved from Chrome)
+  subcategory: AI·ML
+  sources:
+  - mamba
+  - pytorch
+  - transformers
+  - LLMs-from-scratch
+  standards:
+  - arxiv-cs-ai
+  - pytorch-docs
+  - huggingface-docs
+- category: 논문(Saved from Chrome)
+  subcategory: 수치 알고리즘
+  sources:
+  - scipy
+  - numpy
+  standards:
+  - arxiv-cs-ai
+  - ieee-754
+  - nist-dlmf
+- category: 논문(Saved from Chrome)
+  subcategory: 미확인 arXiv
+  sources:
+  - pytorch
+  - transformers
+  - scipy
+  standards:
+  - arxiv-cs-ai
+  - pytorch-docs

@@ -18,6 +18,9 @@ workspace:
     - "README.md"
     - "layout.yaml"
     - ".gitignore"
+    - "references/registry.yaml"
+    - "references/OFFICIAL_DOCS_AND_SOURCES.md"
+    - "references/index.json"
 
 # ==============================================================================
 # 1. 상위 freeride가 보유한 하위 컴포넌트 정의 (Components)

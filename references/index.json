@@ -1,0 +1,6506 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-12-10 16:10:15 UTC+09:00",
+  "store_root": ".opensource",
+  "catalog_source": "doctree/docs/VERIFIED_LIBRARY_CATALOG.md",
+  "counts": {
+    "books": 234,
+    "sources": 70,
+    "installed_sources": 56,
+    "standards": 54
+  },
+  "sources": [
+    {
+      "slug": "aws-cli",
+      "name": "AWS CLI v2",
+      "category": "devops-cloud",
+      "upstream_url": "https://github.com/aws/aws-cli",
+      "release_strategy": "github_tag",
+      "pinned_version": null,
+      "installed_version": null,
+      "latest_version": "2.43.6",
+      "latest_checked_at": "2026-12-10 16:05:38 UTC+09:00",
+      "status": "LINK_ONLY",
+      "symlink_ok": true,
+      "local_path": ".opensource/aws-cli/current",
+      "doc_paths": [],
+      "official_docs": [
+        {
+          "title": "AWS CLI Command Reference",
+          "url": "https://docs.aws.amazon.com/cli/latest/reference/"
+        }
+      ],
+      "standards": [
+        "aws-well-architected"
+      ],
+      "tracks": [
+        "devOps-LifeCycle"
+      ]
+    },
+    {
+      "slug": "bcc",
+      "name": "bcc",
+      "category": "cpp-linux",
+      "upstream_url": "https://github.com/iovisor/bcc",
+      "release_strategy": "github_release",
+      "pinned_version": "v0.31.0",
+      "installed_version": "v0.31.0",
+      "latest_version": "v0.37.0",
+      "latest_checked_at": "2026-12-10 16:05:38 UTC+09:00",
+      "status": "UPDATE_AVAILABLE",
+      "symlink_ok": true,
+      "local_path": ".opensource/bcc/current",
+      "doc_paths": [
+        "docs",
+        "man",
+        "README.md"
+      ],
+      "official_docs": [
+        {
+          "title": "BCC Reference Guide",
+          "url": "https://github.com/iovisor/bcc/blob/master/docs/reference_guide.md"
+        }
+      ],
+      "standards": [
+        "ebpf-isa-rfc9669"
+      ],
+      "tracks": [
+        "handcrafted-cpp"
+      ]
+    },
+    {
+      "slug": "bpftrace",
+      "name": "bpftrace",
+      "category": "cpp-linux",
+      "upstream_url": "https://github.com/bpftrace/bpftrace",
+      "release_strategy": "github_release",
+      "pinned_version": "v0.22.1",
+      "installed_version": "v0.22.1",
+      "latest_version": "v0.27.1",
+      "latest_checked_at": "2026-12-10 16:05:38 UTC+09:00",
+      "status": "UPDATE_AVAILABLE",
+      "symlink_ok": true,
+      "local_path": ".opensource/bpftrace/current",
+      "doc_paths": [
+        "docs",
+        "man",
+        "README.md"
+      ],
+      "official_docs": [
+        {
+          "title": "bpftrace Reference Guide",
+          "url": "https://bpftrace.org/docs/"
+        }
+      ],
+      "standards": [
+        "ebpf-isa-rfc9669"
+      ],
+      "tracks": [
+        "handcrafted-cpp"
+      ]
+    },
+    {
+      "slug": "catala",
+      "name": "catala",
+      "category": "research-code",
+      "upstream_url": "https://github.com/CatalaLang/catala",
+      "release_strategy": "github_release",
+      "pinned_version": "1.0.0",
+      "installed_version": "1.0.0",
+      "latest_version": "1.3.2",
+      "latest_checked_at": "2026-12-10 16:05:38 UTC+09:00",
+      "status": "UPDATE_AVAILABLE",
+      "symlink_ok": true,
+      "local_path": ".opensource/catala/current",
+      "doc_paths": [
+        "doc",
+        "README.md"
+      ],
+      "official_docs": [
+        {
+          "title": "Catala Formal Law Language Docs",
+          "url": "https://catala-lang.org/doc"
+        }
+      ],
+      "standards": [
+        "korea-law-moleg"
+      ],
+      "tracks": [
+        "research"
+      ]
+    },
+    {
+      "slug": "claude-code",
+      "name": "Anthropic Claude Code CLI",
+      "category": "ai-ml",
+      "upstream_url": "https://github.com/anthropics/claude-code",
+      "release_strategy": "github_release",
+      "pinned_version": null,
+      "installed_version": null,
+      "latest_version": "v2.1.341",
+      "latest_checked_at": "2026-12-10 16:05:38 UTC+09:00",
+      "status": "LINK_ONLY",
+      "symlink_ok": true,
+      "local_path": ".opensource/claude-code/current",
+      "doc_paths": [],
+      "official_docs": [
+        {
+          "title": "Anthropic Claude Code Official Docs",
+          "url": "https://docs.anthropic.com/en/docs/claude-code/overview"
+        },
+        {
+          "title": "Anthropic API Documentation",
+          "url": "https://docs.anthropic.com/"
+        }
+      ],
+      "standards": [
+        "anthropic-claude-code-docs"
+      ],
+      "tracks": [
+        "handcrafted-python",
+        "research"
+      ]
+    },
+    {
+      "slug": "containerd",
+      "name": "containerd",
+      "category": "devops-cloud",
+      "upstream_url": "https://github.com/containerd/containerd",
+      "release_strategy": "github_release",
+      "pinned_version": "v2.0.2",
+      "installed_version": "v2.0.2",
+      "latest_version": "v2.4.3",
+      "latest_checked_at": "2026-12-10 16:05:38 UTC+09:00",
+      "status": "UPDATE_AVAILABLE",
+      "symlink_ok": true,
+      "local_path": ".opensource/containerd/current",
+      "doc_paths": [
+        "docs",
+        "README.md"
+      ],
+      "official_docs": [
+        {
+          "title": "containerd Official Docs",
+          "url": "https://containerd.io/docs/"
+        }
+      ],
+      "standards": [
+        "oci-runtime-image-spec"
+      ],
+      "tracks": [
+        "devOps-LifeCycle"
+      ]
+    },
+    {
+      "slug": "cpython",
+      "name": "cpython",
+      "category": "python-ai",
+      "upstream_url": "https://github.com/python/cpython",
+      "release_strategy": "github_tag",
+      "pinned_version": "v3.12.13",
+      "installed_version": "v3.12.13",
+      "latest_version": "v3.15.3",
+      "latest_checked_at": "2026-12-10 16:09:53 UTC+09:00",
+      "status": "UPDATE_AVAILABLE",
+      "symlink_ok": true,
+      "local_path": ".opensource/cpython/current",
+      "doc_paths": [
+        "Doc",
+        "README.rst"
+      ],
+      "official_docs": [
+        {
+          "title": "Python 3 Official Documentation",
+          "url": "https://docs.python.org/3/"
+        },
+        {
+          "title": "Python PEPs Index",
+          "url": "https://peps.python.org/"
+        }
+      ],
+      "standards": [
+        "python-lang-ref"
+      ],
+      "tracks": [
+        "handcrafted-python",
+        "coding-style-refactoring-principles",
+        "research"
+      ]
+    },
+    {
+      "slug": "curl",
+      "name": "curl (HTTP/1.1 · HTTP/2 · HTTP/3 · TLS)",
+      "category": "cpp-linux",
+      "upstream_url": "https://github.com/curl/curl",
+      "release_strategy": "github_release",
+      "pinned_version": null,
+      "installed_version": null,
+      "latest_version": "curl-8_24_0",
+      "latest_checked_at": "2026-12-10 16:05:38 UTC+09:00",
+      "status": "LINK_ONLY",
+      "symlink_ok": true,
+      "local_path": ".opensource/curl/current",
+      "doc_paths": [],
+      "official_docs": [
+        {
+          "title": "Everything curl Official Book",
+          "url": "https://everything.curl.dev/"
+        },
+        {
+          "title": "curl Official Documentation",
+          "url": "https://curl.se/docs/"
+        }
+      ],
+      "standards": [
+        "rfc-9110-http",
+        "rfc-9113-http2",
+        "rfc-9114-http3",
+        "rfc-8446-tls13"
+      ],
+      "tracks": [
+        "handcrafted-cpp",
+        "devOps-LifeCycle"
+      ]
+    },
+    {
+      "slug": "deep-learning-from-scratch",
+      "name": "deep-learning-from-scratch",
+      "category": "ai-ml",
+      "upstream_url": "https://github.com/oreilly-japan/deep-learning-from-scratch",
+      "release_strategy": "git_branch",
+      "pinned_version": "master-07b11618cdb5",
+      "installed_version": "master-07b11618cdb5",
+      "latest_version": null,
+      "latest_checked_at": null,
+      "status": "PINNED_LOCAL",
+      "symlink_ok": true,
+      "local_path": ".opensource/deep-learning-from-scratch/current",
+      "doc_paths": [
+        "README.md"
+      ],
+      "official_docs": [
+        {
+          "title": "Deep Learning from Scratch 1 Official Code",
+          "url": "https://github.com/oreilly-japan/deep-learning-from-scratch"
+        }
+      ],
+      "standards": [
+        "pytorch-docs"
+      ],
+      "tracks": [
+        "handcrafted-python"
+      ]
+    },
+    {
+      "slug": "deep-learning-from-scratch-3",
+      "name": "deep-learning-from-scratch-3",
+      "category": "ai-ml",
+      "upstream_url": "https://github.com/oreilly-japan/deep-learning-from-scratch-3",
+      "release_strategy": "git_branch",
+      "pinned_version": "master-b5f3cf12a9e4",
+      "installed_version": "master-b5f3cf12a9e4",
+      "latest_version": null,
+      "latest_checked_at": null,
+      "status": "PINNED_LOCAL",
+      "symlink_ok": true,
+      "local_path": ".opensource/deep-learning-from-scratch-3/current",
+      "doc_paths": [
+        "README.md"
+      ],
+      "official_docs": [
+        {
+          "title": "Deep Learning from Scratch 3 (DeZero)",
+          "url": "https://github.com/oreilly-japan/deep-learning-from-scratch-3"
+        }
+      ],
+      "standards": [
+        "pytorch-docs"
+      ],
+      "tracks": [
+        "handcrafted-python"
+      ]
+    },
+    {
+      "slug": "docker-docs",
+      "name": "docker-docs",
+      "category": "devops-cloud",
+      "upstream_url": "https://github.com/docker/docs",
+      "release_strategy": "git_branch",
+      "pinned_version": "main-5d9e0a17ab35",
+      "installed_version": "main-5d9e0a17ab35",
+      "latest_version": null,
+      "latest_checked_at": null,
+      "status": "PINNED_LOCAL",
+      "symlink_ok": true,
+      "local_path": ".opensource/docker-docs/current",
+      "doc_paths": [
+        "content/manuals",
+        "content/reference",
+        "README.md"
+      ],
+      "official_docs": [
+        {
+          "title": "Docker Official Documentation",
+          "url": "https://docs.docker.com/"
+        }
+      ],
+      "standards": [
+        "oci-runtime-image-spec"
+      ],
+      "tracks": [
+        "devOps-LifeCycle"
+      ]
+    },
+    {
+      "slug": "fluentpython-example-code-2e",
+      "name": "fluentpython-example-code-2e",
+      "category": "python-ai",
+      "upstream_url": "https://github.com/fluentpython/example-code-2e",
+      "release_strategy": "git_branch",
+      "pinned_version": "master-cf3161ca006b",
+      "installed_version": "master-cf3161ca006b",
+      "latest_version": null,
+      "latest_checked_at": null,
+      "status": "PINNED_LOCAL",
+      "symlink_ok": true,
+      "local_path": ".opensource/fluentpython-example-code-2e/current",
+      "doc_paths": [
+        "README.md"
+      ],
+      "official_docs": [
+        {
+          "title": "Fluent Python 2e Official Examples",
+          "url": "https://www.fluentpython.com/"
+        }
+      ],
+      "standards": [
+        "python-lang-ref"
+      ],
+      "tracks": [
+        "handcrafted-python"
+      ]
+    },
+    {
+      "slug": "gcc",
+      "name": "GNU Compiler Collection (GCC / libstdc++)",
+      "category": "cpp-linux",
+      "upstream_url": "https://github.com/gcc-mirror/gcc",
+      "release_strategy": "github_tag",
+      "pinned_version": null,
+      "installed_version": null,
+      "latest_version": "releases/gcc-14.4.0",
+      "latest_checked_at": "2026-12-10 16:05:38 UTC+09:00",
+      "status": "LINK_ONLY",
+      "symlink_ok": true,
+      "local_path": ".opensource/gcc/current",
+      "doc_paths": [],
+      "official_docs": [
+        {
+          "title": "GCC Online Documentation",
+          "url": "https://gcc.gnu.org/onlinedocs/"
+        },
+        {
+          "title": "GNU C Library (glibc) Manual",
+          "url": "https://www.gnu.org/software/libc/manual/"
+        }
+      ],
+      "standards": [
+        "iso-iec-9899-c",
+        "iso-iec-14882-cpp",
+        "ieee-1003-1-posix"
+      ],
+      "tracks": [
+        "handcrafted-cpp"
+      ]
+    },
+    {
+      "slug": "git",
+      "name": "git",
+      "category": "devops-cloud",
+      "upstream_url": "https://github.com/git/git",
+      "release_strategy": "github_tag",
+      "pinned_version": "v2.48.1",
+      "installed_version": "v2.48.1",
+      "latest_version": "v2.56.1",
+      "latest_checked_at": "2026-12-10 16:09:53 UTC+09:00",
+      "status": "UPDATE_AVAILABLE",
+      "symlink_ok": true,
+      "local_path": ".opensource/git/current",
+      "doc_paths": [
+        "Documentation",
+        "README.md"
+      ],
+      "official_docs": [
+        {
+          "title": "Git Official Documentation & Pro Git",
+          "url": "https://git-scm.com/doc"
+        },
+        {
+          "title": "Pro Git 2nd Ed (Free Official Book)",
+          "url": "https://git-scm.com/book/en/v2"
+        }
+      ],
+      "standards": [
+        "ieee-1003-1-posix"
+      ],
+      "tracks": [
+        "handcrafted-cpp"
+      ]
+    },
+    {
+      "slug": "googletest",
+      "name": "googletest",
+      "category": "software-testing",
+      "upstream_url": "https://github.com/google/googletest",
+      "release_strategy": "github_release",
+      "pinned_version": "v1.15.2",
+      "installed_version": "v1.15.2",
+      "latest_version": "v1.18.0",
+      "latest_checked_at": "2026-12-10 16:05:38 UTC+09:00",
+      "status": "UPDATE_AVAILABLE",
+      "symlink_ok": true,
+      "local_path": ".opensource/googletest/current",
+      "doc_paths": [
+        "docs",
+        "README.md"
+      ],
+      "official_docs": [
+        {
+          "title": "GoogleTest User's Guide",
+          "url": "https://google.github.io/googletest/"
+        }
+      ],
+      "standards": [
+        "iso-iec-14882-cpp"
+      ],
+      "tracks": [
+        "handcrafted-cpp",
+        "coding-style-refactoring-principles"
+      ]
+    },
+    {
+      "slug": "graphql-spec",
+      "name": "graphql-spec",
+      "category": "software-testing",
+      "upstream_url": "https://github.com/graphql/graphql-spec",
+      "release_strategy": "github_release",
+      "pinned_version": "October2021",
+      "installed_version": "October2021",
+      "latest_version": "September2026",
+      "latest_checked_at": "2026-12-10 16:05:38 UTC+09:00",
+      "status": "UPDATE_AVAILABLE",
+      "symlink_ok": true,
+      "local_path": ".opensource/graphql-spec/current",
+      "doc_paths": [
+        "spec",
+        "README.md"
+      ],
+      "official_docs": [
+        {
+          "title": "GraphQL Specification",
+          "url": "https://spec.graphql.org/"
+        }
+      ],
+      "standards": [
+        "graphql-spec"
+      ],
+      "tracks": [
+        "devOps-LifeCycle"
+      ]
+    },
+    {
+      "slug": "hibernate-orm",
+      "name": "hibernate-orm",
+      "category": "java-spring",
+      "upstream_url": "https://github.com/hibernate/hibernate-orm",
+      "release_strategy": "github_tag",
+      "pinned_version": "6.6.4",
+      "installed_version": "6.6.4",
+      "latest_version": "7.4.18",
+      "latest_checked_at": "2026-12-10 16:09:53 UTC+09:00",
+      "status": "UPDATE_AVAILABLE",
+      "symlink_ok": true,
+      "local_path": ".opensource/hibernate-orm/current",
+      "doc_paths": [
+        "documentation",
+        "README.adoc"
+      ],
+      "official_docs": [
+        {
+          "title": "Hibernate ORM Official Documentation",
+          "url": "https://hibernate.org/orm/documentation/"
+        }
+      ],
+      "standards": [
+        "jakarta-ee-spec",
+        "iso-iec-9075-sql"
+      ],
+      "tracks": [
+        "handcrafted-java",
+        "coding-style-refactoring-principles"
+      ]
+    },
+    {
+      "slug": "jmeter",
+      "name": "jmeter",
+      "category": "software-testing",
+      "upstream_url": "https://github.com/apache/jmeter",
+      "release_strategy": "github_release",
+      "pinned_version": "v5.6.3",
+      "installed_version": "v5.6.3",
+      "latest_version": "rel/v5.6.3",
+      "latest_checked_at": "2026-12-10 16:09:53 UTC+09:00",
+      "status": "UPDATE_AVAILABLE",
+      "symlink_ok": true,
+      "local_path": ".opensource/jmeter/current",
+      "doc_paths": [
+        "xdocs",
+        "README.md"
+      ],
+      "official_docs": [
+        {
+          "title": "Apache JMeter User's Manual",
+          "url": "https://jmeter.apache.org/usermanual/index.html"
+        }
+      ],
+      "standards": [
+        "rfc-9110-http"
+      ],
+      "tracks": [
+        "coding-style-refactoring-principles"
+      ]
+    },
+    {
+      "slug": "junit5",
+      "name": "junit5",
+      "category": "software-testing",
+      "upstream_url": "https://github.com/junit-team/junit5",
+      "release_strategy": "github_release",
+      "pinned_version": "r5.11.4",
+      "installed_version": "r5.11.4",
+      "latest_version": "r6.1.3",
+      "latest_checked_at": "2026-12-10 16:05:38 UTC+09:00",
+      "status": "UPDATE_AVAILABLE",
+      "symlink_ok": true,
+      "local_path": ".opensource/junit5/current",
+      "doc_paths": [
+        "documentation",
+        "README.md"
+      ],
+      "official_docs": [
+        {
+          "title": "JUnit 5 User Guide",
+          "url": "https://junit.org/junit5/docs/current/user-guide/"
+        }
+      ],
+      "standards": [
+        "jls-jvms-se"
+      ],
+      "tracks": [
+        "handcrafted-java",
+        "coding-style-refactoring-principles"
+      ]
+    },
+    {
+      "slug": "kafka",
+      "name": "Apache Kafka (Distributed Event Streaming)",
+      "category": "devops-cloud",
+      "upstream_url": "https://github.com/apache/kafka",
+      "release_strategy": "manual_url",
+      "pinned_version": null,
+      "installed_version": null,
+      "latest_version": null,
+      "latest_checked_at": null,
+      "status": "LINK_ONLY",
+      "symlink_ok": true,
+      "local_path": ".opensource/kafka/current",
+      "doc_paths": [],
+      "official_docs": [
+        {
+          "title": "Apache Kafka Official Documentation",
+          "url": "https://kafka.apache.org/documentation/"
+        }
+      ],
+      "standards": [
+        "iso-iec-ieee-42010"
+      ],
+      "tracks": [
+        "devOps-LifeCycle",
+        "databases"
+      ]
+    },
+    {
+      "slug": "kotlin",
+      "name": "kotlin",
+      "category": "java-spring",
+      "upstream_url": "https://github.com/JetBrains/kotlin",
+      "release_strategy": "github_release",
+      "pinned_version": "v2.1.0",
+      "installed_version": "v2.1.0",
+      "latest_version": "v2.5.0",
+      "latest_checked_at": "2026-12-10 16:05:38 UTC+09:00",
+      "status": "UPDATE_AVAILABLE",
+      "symlink_ok": true,
+      "local_path": ".opensource/kotlin/current",
+      "doc_paths": [
+        "spec-docs",
+        "docs",
+        "ReadMe.md"
+      ],
+      "official_docs": [
+        {
+          "title": "Kotlin Official Documentation",
+          "url": "https://kotlinlang.org/docs/home.html"
+        }
+      ],
+      "standards": [
+        "kotlin-lang-spec"
+      ],
+      "tracks": [
+        "handcrafted-java"
+      ]
+    },
+    {
+      "slug": "kubernetes",
+      "name": "kubernetes",
+      "category": "devops-cloud",
+      "upstream_url": "https://github.com/kubernetes/kubernetes",
+      "release_strategy": "github_release",
+      "pinned_version": "v1.32.0",
+      "installed_version": "v1.32.0",
+      "latest_version": "v1.37.4",
+      "latest_checked_at": "2026-12-10 16:05:38 UTC+09:00",
+      "status": "UPDATE_AVAILABLE",
+      "symlink_ok": true,
+      "local_path": ".opensource/kubernetes/current",
+      "doc_paths": [
+        "api",
+        "docs",
+        "README.md"
+      ],
+      "official_docs": [
+        {
+          "title": "Kubernetes Official Documentation",
+          "url": "https://kubernetes.io/docs/home/"
+        }
+      ],
+      "standards": [
+        "cncf-k8s-api",
+        "oci-runtime-image-spec"
+      ],
+      "tracks": [
+        "devOps-LifeCycle",
+        "research"
+      ]
+    },
+    {
+      "slug": "kubernetes-website",
+      "name": "kubernetes-website",
+      "category": "devops-cloud",
+      "upstream_url": "https://github.com/kubernetes/website",
+      "release_strategy": "git_branch",
+      "pinned_version": "release-1.32-a6b9d383dfe5",
+      "installed_version": "release-1.32-a6b9d383dfe5",
+      "latest_version": null,
+      "latest_checked_at": null,
+      "status": "PINNED_LOCAL",
+      "symlink_ok": true,
+      "local_path": ".opensource/kubernetes-website/current",
+      "doc_paths": [
+        "content/en/docs",
+        "content/ko/docs",
+        "README.md"
+      ],
+      "official_docs": [
+        {
+          "title": "Kubernetes Docs Source (EN/KO)",
+          "url": "https://kubernetes.io/ko/docs/home/"
+        }
+      ],
+      "standards": [
+        "cncf-k8s-api"
+      ],
+      "tracks": [
+        "devOps-LifeCycle"
+      ]
+    },
+    {
+      "slug": "libbpf",
+      "name": "libbpf",
+      "category": "cpp-linux",
+      "upstream_url": "https://github.com/libbpf/libbpf",
+      "release_strategy": "github_release",
+      "pinned_version": "v1.5.0",
+      "installed_version": "v1.5.0",
+      "latest_version": "v1.8.0",
+      "latest_checked_at": "2026-12-10 16:05:38 UTC+09:00",
+      "status": "UPDATE_AVAILABLE",
+      "symlink_ok": true,
+      "local_path": ".opensource/libbpf/current",
+      "doc_paths": [
+        "docs",
+        "README.md"
+      ],
+      "official_docs": [
+        {
+          "title": "libbpf API Documentation",
+          "url": "https://libbpf.readthedocs.io/en/latest/"
+        }
+      ],
+      "standards": [
+        "ebpf-isa-rfc9669"
+      ],
+      "tracks": [
+        "handcrafted-cpp"
+      ]
+    },
+    {
+      "slug": "linux",
+      "name": "linux",
+      "category": "cpp-linux",
+      "upstream_url": "https://kernel.org/",
+      "release_strategy": "kernel_org",
+      "pinned_version": "v6.12.6",
+      "installed_version": "v6.12.6",
+      "latest_version": "v7.3.8",
+      "latest_checked_at": "2026-12-10 16:05:38 UTC+09:00",
+      "status": "UPDATE_AVAILABLE",
+      "symlink_ok": true,
+      "local_path": ".opensource/linux/current",
+      "doc_paths": [
+        "Documentation",
+        "README"
+      ],
+      "official_docs": [
+        {
+          "title": "Linux Kernel Official Documentation",
+          "url": "https://docs.kernel.org/"
+        },
+        {
+          "title": "Linux Kernel Releases",
+          "url": "https://www.kernel.org/"
+        }
+      ],
+      "standards": [
+        "ieee-1003-1-posix",
+        "ebpf-isa-rfc9669"
+      ],
+      "tracks": [
+        "handcrafted-cpp",
+        "devOps-LifeCycle",
+        "it-certifications",
+        "research"
+      ]
+    },
+    {
+      "slug": "LLMs-from-scratch",
+      "name": "LLMs-from-scratch",
+      "category": "ai-ml",
+      "upstream_url": "https://github.com/rasbt/LLMs-from-scratch",
+      "release_strategy": "github_tag",
+      "pinned_version": "v1.0.20",
+      "installed_version": "v1.0.20",
+      "latest_version": "v1.0.20",
+      "latest_checked_at": "2026-12-10 16:09:53 UTC+09:00",
+      "status": "PINNED_LOCAL",
+      "symlink_ok": true,
+      "local_path": ".opensource/LLMs-from-scratch/current",
+      "doc_paths": [
+        "README.md"
+      ],
+      "official_docs": [
+        {
+          "title": "Build a Large Language Model (Official Repo)",
+          "url": "https://github.com/rasbt/LLMs-from-scratch"
+        }
+      ],
+      "standards": [
+        "pytorch-docs"
+      ],
+      "tracks": [
+        "handcrafted-python",
+        "research"
+      ]
+    },
+    {
+      "slug": "llvm-project",
+      "name": "LLVM / Clang (C & C++ Compiler)",
+      "category": "cpp-linux",
+      "upstream_url": "https://github.com/llvm/llvm-project",
+      "release_strategy": "github_release",
+      "pinned_version": null,
+      "installed_version": null,
+      "latest_version": "llvmorg-23.1.7",
+      "latest_checked_at": "2026-12-10 16:05:38 UTC+09:00",
+      "status": "LINK_ONLY",
+      "symlink_ok": true,
+      "local_path": ".opensource/llvm-project/current",
+      "doc_paths": [],
+      "official_docs": [
+        {
+          "title": "Clang Official Documentation",
+          "url": "https://clang.llvm.org/docs/"
+        },
+        {
+          "title": "cppreference C/C++ Reference",
+          "url": "https://en.cppreference.com/w/"
+        }
+      ],
+      "standards": [
+        "iso-iec-9899-c",
+        "iso-iec-14882-cpp"
+      ],
+      "tracks": [
+        "handcrafted-cpp"
+      ]
+    },
+    {
+      "slug": "lucene",
+      "name": "Apache Lucene (Full-Text IR & BM25 Engine)",
+      "category": "ai-ml",
+      "upstream_url": "https://github.com/apache/lucene",
+      "release_strategy": "github_release",
+      "pinned_version": null,
+      "installed_version": null,
+      "latest_version": "releases/lucene/10.6.1",
+      "latest_checked_at": "2026-12-10 16:09:53 UTC+09:00",
+      "status": "LINK_ONLY",
+      "symlink_ok": true,
+      "local_path": ".opensource/lucene/current",
+      "doc_paths": [],
+      "official_docs": [
+        {
+          "title": "Apache Lucene Official Documentation",
+          "url": "https://lucene.apache.org/core/documentation.html"
+        }
+      ],
+      "standards": [
+        "stanford-ir-book"
+      ],
+      "tracks": [
+        "handcrafted-java",
+        "handcrafted-python"
+      ]
+    },
+    {
+      "slug": "mamba",
+      "name": "mamba",
+      "category": "ai-ml",
+      "upstream_url": "https://github.com/state-spaces/mamba",
+      "release_strategy": "github_release",
+      "pinned_version": "v2.2.4",
+      "installed_version": "v2.2.4",
+      "latest_version": "v2.3.2.post1",
+      "latest_checked_at": "2026-12-10 16:05:38 UTC+09:00",
+      "status": "UPDATE_AVAILABLE",
+      "symlink_ok": true,
+      "local_path": ".opensource/mamba/current",
+      "doc_paths": [
+        "README.md"
+      ],
+      "official_docs": [
+        {
+          "title": "Mamba Selective State Spaces Repo",
+          "url": "https://github.com/state-spaces/mamba"
+        }
+      ],
+      "standards": [
+        "arxiv-cs-ai"
+      ],
+      "tracks": [
+        "research"
+      ]
+    },
+    {
+      "slug": "man-pages",
+      "name": "man-pages",
+      "category": "cpp-linux",
+      "upstream_url": "https://www.kernel.org/doc/man-pages/",
+      "release_strategy": "manual_url",
+      "pinned_version": "man-pages-6.9.1",
+      "installed_version": "man-pages-6.9.1",
+      "latest_version": null,
+      "latest_checked_at": null,
+      "status": "PINNED_LOCAL",
+      "symlink_ok": true,
+      "local_path": ".opensource/man-pages/current",
+      "doc_paths": [
+        "man",
+        "README"
+      ],
+      "official_docs": [
+        {
+          "title": "Linux man-pages Online (man7.org)",
+          "url": "https://man7.org/linux/man-pages/index.html"
+        }
+      ],
+      "standards": [
+        "ieee-1003-1-posix"
+      ],
+      "tracks": [
+        "handcrafted-cpp",
+        "it-certifications"
+      ]
+    },
+    {
+      "slug": "moby",
+      "name": "moby",
+      "category": "devops-cloud",
+      "upstream_url": "https://github.com/moby/moby",
+      "release_strategy": "github_release",
+      "pinned_version": "v27.5.0",
+      "installed_version": "v27.5.0",
+      "latest_version": "docker-v29.10.1",
+      "latest_checked_at": "2026-12-10 16:05:38 UTC+09:00",
+      "status": "UPDATE_AVAILABLE",
+      "symlink_ok": true,
+      "local_path": ".opensource/moby/current",
+      "doc_paths": [
+        "docs",
+        "man",
+        "README.md"
+      ],
+      "official_docs": [
+        {
+          "title": "Moby / Docker Engine Architecture",
+          "url": "https://docs.docker.com/engine/"
+        }
+      ],
+      "standards": [
+        "oci-runtime-image-spec"
+      ],
+      "tracks": [
+        "devOps-LifeCycle"
+      ]
+    },
+    {
+      "slug": "mongo",
+      "name": "mongo",
+      "category": "databases",
+      "upstream_url": "https://github.com/mongodb/mongo",
+      "release_strategy": "github_tag",
+      "pinned_version": "r8.0.4",
+      "installed_version": "r8.0.4",
+      "latest_version": "r8.3.18",
+      "latest_checked_at": "2026-12-10 16:05:38 UTC+09:00",
+      "status": "UPDATE_AVAILABLE",
+      "symlink_ok": true,
+      "local_path": ".opensource/mongo/current",
+      "doc_paths": [
+        "docs",
+        "README.md"
+      ],
+      "official_docs": [
+        {
+          "title": "MongoDB Official Manual",
+          "url": "https://www.mongodb.com/docs/manual/"
+        }
+      ],
+      "standards": [
+        "json-schema"
+      ],
+      "tracks": [
+        "databases",
+        "research"
+      ]
+    },
+    {
+      "slug": "mysql-server",
+      "name": "mysql-server",
+      "category": "databases",
+      "upstream_url": "https://github.com/mysql/mysql-server",
+      "release_strategy": "github_tag",
+      "pinned_version": "mysql-8.0.40",
+      "installed_version": "mysql-8.0.40",
+      "latest_version": null,
+      "latest_checked_at": null,
+      "status": "PINNED_LOCAL",
+      "symlink_ok": true,
+      "local_path": ".opensource/mysql-server/current",
+      "doc_paths": [
+        "Docs",
+        "man",
+        "README"
+      ],
+      "official_docs": [
+        {
+          "title": "MySQL 8.4 / 8.0 Reference Manual",
+          "url": "https://dev.mysql.com/doc/refman/8.4/en/"
+        }
+      ],
+      "standards": [
+        "iso-iec-9075-sql"
+      ],
+      "tracks": [
+        "databases"
+      ]
+    },
+    {
+      "slug": "neovim",
+      "name": "Neovim Editor",
+      "category": "devops-cloud",
+      "upstream_url": "https://github.com/neovim/neovim",
+      "release_strategy": "github_release",
+      "pinned_version": null,
+      "installed_version": null,
+      "latest_version": "v0.13.0",
+      "latest_checked_at": "2026-12-10 16:05:38 UTC+09:00",
+      "status": "LINK_ONLY",
+      "symlink_ok": true,
+      "local_path": ".opensource/neovim/current",
+      "doc_paths": [],
+      "official_docs": [
+        {
+          "title": "Neovim Official Documentation",
+          "url": "https://neovim.io/doc/user/"
+        }
+      ],
+      "standards": [
+        "ieee-1003-1-posix"
+      ],
+      "tracks": [
+        "devOps-LifeCycle"
+      ]
+    },
+    {
+      "slug": "next.js",
+      "name": "next.js",
+      "category": "ts-web",
+      "upstream_url": "https://github.com/vercel/next.js",
+      "release_strategy": "github_release",
+      "pinned_version": "v15.1.3",
+      "installed_version": "v15.1.3",
+      "latest_version": "v16.5.0",
+      "latest_checked_at": "2026-12-10 16:05:38 UTC+09:00",
+      "status": "UPDATE_AVAILABLE",
+      "symlink_ok": true,
+      "local_path": ".opensource/next.js/current",
+      "doc_paths": [
+        "docs"
+      ],
+      "official_docs": [
+        {
+          "title": "Next.js Official Documentation",
+          "url": "https://nextjs.org/docs"
+        }
+      ],
+      "standards": [
+        "ecma-262",
+        "w3c-html-web"
+      ],
+      "tracks": [
+        "handcrafted-ts"
+      ]
+    },
+    {
+      "slug": "nginx",
+      "name": "NGINX HTTP Server & Reverse Proxy",
+      "category": "devops-cloud",
+      "upstream_url": "https://github.com/nginx/nginx",
+      "release_strategy": "github_tag",
+      "pinned_version": null,
+      "installed_version": null,
+      "latest_version": "release-1.31.11",
+      "latest_checked_at": "2026-12-10 16:05:38 UTC+09:00",
+      "status": "LINK_ONLY",
+      "symlink_ok": true,
+      "local_path": ".opensource/nginx/current",
+      "doc_paths": [],
+      "official_docs": [
+        {
+          "title": "NGINX Official Documentation",
+          "url": "https://nginx.org/en/docs/"
+        }
+      ],
+      "standards": [
+        "rfc-9110-http",
+        "rfc-9113-http2",
+        "rfc-8446-tls13"
+      ],
+      "tracks": [
+        "devOps-LifeCycle"
+      ]
+    },
+    {
+      "slug": "numpy",
+      "name": "numpy",
+      "category": "python-ai",
+      "upstream_url": "https://github.com/numpy/numpy",
+      "release_strategy": "github_release",
+      "pinned_version": "v2.2.1",
+      "installed_version": "v2.2.1",
+      "latest_version": "v2.5.5",
+      "latest_checked_at": "2026-12-10 16:05:38 UTC+09:00",
+      "status": "UPDATE_AVAILABLE",
+      "symlink_ok": true,
+      "local_path": ".opensource/numpy/current",
+      "doc_paths": [
+        "doc",
+        "doc/source",
+        "README.md"
+      ],
+      "official_docs": [
+        {
+          "title": "NumPy Official Documentation",
+          "url": "https://numpy.org/doc/stable/"
+        }
+      ],
+      "standards": [
+        "ieee-754"
+      ],
+      "tracks": [
+        "handcrafted-python",
+        "math",
+        "research"
+      ]
+    },
+    {
+      "slug": "openjdk-jdk",
+      "name": "OpenJDK (JDK / HotSpot JVM)",
+      "category": "java-spring",
+      "upstream_url": "https://github.com/openjdk/jdk",
+      "release_strategy": "github_tag",
+      "pinned_version": null,
+      "installed_version": null,
+      "latest_version": null,
+      "latest_checked_at": null,
+      "status": "LINK_ONLY",
+      "symlink_ok": true,
+      "local_path": ".opensource/openjdk-jdk/current",
+      "doc_paths": [],
+      "official_docs": [
+        {
+          "title": "Oracle Java SE Official Docs",
+          "url": "https://docs.oracle.com/en/java/javase/"
+        },
+        {
+          "title": "OpenJDK JEPs Index",
+          "url": "https://openjdk.org/jeps/0"
+        }
+      ],
+      "standards": [
+        "jls-jvms-se"
+      ],
+      "tracks": [
+        "handcrafted-java"
+      ]
+    },
+    {
+      "slug": "openssl",
+      "name": "openssl",
+      "category": "security-crypto",
+      "upstream_url": "https://github.com/openssl/openssl",
+      "release_strategy": "github_release",
+      "pinned_version": "openssl-3.4.0",
+      "installed_version": "openssl-3.4.0",
+      "latest_version": "openssl-4.1.1",
+      "latest_checked_at": "2026-12-10 16:05:38 UTC+09:00",
+      "status": "UPDATE_AVAILABLE",
+      "symlink_ok": true,
+      "local_path": ".opensource/openssl/current",
+      "doc_paths": [
+        "doc",
+        "README.md"
+      ],
+      "official_docs": [
+        {
+          "title": "OpenSSL Official Documentation",
+          "url": "https://docs.openssl.org/master/"
+        }
+      ],
+      "standards": [
+        "rfc-8446-tls13",
+        "fips-197-aes"
+      ],
+      "tracks": [
+        "it-certifications",
+        "research"
+      ]
+    },
+    {
+      "slug": "opentelemetry-specification",
+      "name": "opentelemetry-specification",
+      "category": "devops-cloud",
+      "upstream_url": "https://github.com/open-telemetry/opentelemetry-specification",
+      "release_strategy": "github_release",
+      "pinned_version": "v1.40.0",
+      "installed_version": "v1.40.0",
+      "latest_version": "v1.63.0",
+      "latest_checked_at": "2026-12-10 16:05:38 UTC+09:00",
+      "status": "UPDATE_AVAILABLE",
+      "symlink_ok": true,
+      "local_path": ".opensource/opentelemetry-specification/current",
+      "doc_paths": [
+        "specification",
+        "README.md"
+      ],
+      "official_docs": [
+        {
+          "title": "OpenTelemetry Official Docs",
+          "url": "https://opentelemetry.io/docs/"
+        }
+      ],
+      "standards": [
+        "opentelemetry-spec"
+      ],
+      "tracks": [
+        "devOps-LifeCycle"
+      ]
+    },
+    {
+      "slug": "ostep-code",
+      "name": "ostep-code",
+      "category": "cpp-linux",
+      "upstream_url": "https://github.com/remzi-arpacidusseau/ostep-code",
+      "release_strategy": "git_branch",
+      "pinned_version": "master-ba628e3dd929",
+      "installed_version": "master-ba628e3dd929",
+      "latest_version": null,
+      "latest_checked_at": null,
+      "status": "PINNED_LOCAL",
+      "symlink_ok": true,
+      "local_path": ".opensource/ostep-code/current",
+      "doc_paths": [
+        "README.md"
+      ],
+      "official_docs": [
+        {
+          "title": "OSTEP Official Free Book & Code",
+          "url": "https://pages.cs.wisc.edu/~remzi/OSTEP/"
+        }
+      ],
+      "standards": [
+        "ieee-1003-1-posix"
+      ],
+      "tracks": [
+        "handcrafted-cpp"
+      ]
+    },
+    {
+      "slug": "pandas",
+      "name": "pandas",
+      "category": "python-ai",
+      "upstream_url": "https://github.com/pandas-dev/pandas",
+      "release_strategy": "github_release",
+      "pinned_version": "v2.2.3",
+      "installed_version": "v2.2.3",
+      "latest_version": "v3.1.2",
+      "latest_checked_at": "2026-12-10 16:05:38 UTC+09:00",
+      "status": "UPDATE_AVAILABLE",
+      "symlink_ok": true,
+      "local_path": ".opensource/pandas/current",
+      "doc_paths": [
+        "README.md"
+      ],
+      "official_docs": [
+        {
+          "title": "pandas Official Documentation",
+          "url": "https://pandas.pydata.org/docs/"
+        }
+      ],
+      "standards": [
+        "python-lang-ref"
+      ],
+      "tracks": [
+        "handcrafted-python",
+        "research"
+      ]
+    },
+    {
+      "slug": "pandas-docs",
+      "name": "pandas-docs",
+      "category": "python-ai",
+      "upstream_url": "https://pandas.pydata.org/docs/",
+      "release_strategy": "manual_url",
+      "pinned_version": "2.2.3",
+      "installed_version": "2.2.3",
+      "latest_version": null,
+      "latest_checked_at": null,
+      "status": "PINNED_LOCAL",
+      "symlink_ok": true,
+      "local_path": ".opensource/pandas-docs/current",
+      "doc_paths": [
+        "user_guide",
+        "reference",
+        "getting_started",
+        "index.html"
+      ],
+      "official_docs": [
+        {
+          "title": "pandas API Reference",
+          "url": "https://pandas.pydata.org/docs/reference/index.html"
+        }
+      ],
+      "standards": [
+        "python-lang-ref"
+      ],
+      "tracks": [
+        "handcrafted-python"
+      ]
+    },
+    {
+      "slug": "postgres",
+      "name": "postgres",
+      "category": "databases",
+      "upstream_url": "https://github.com/postgres/postgres",
+      "release_strategy": "github_tag",
+      "pinned_version": "REL_17_2",
+      "installed_version": "REL_17_2",
+      "latest_version": "REL_19_0",
+      "latest_checked_at": "2026-12-10 16:05:38 UTC+09:00",
+      "status": "UPDATE_AVAILABLE",
+      "symlink_ok": true,
+      "local_path": ".opensource/postgres/current",
+      "doc_paths": [
+        "doc/src/sgml",
+        "doc",
+        "doc/src",
+        "README.md"
+      ],
+      "official_docs": [
+        {
+          "title": "PostgreSQL Current Official Documentation",
+          "url": "https://www.postgresql.org/docs/current/"
+        }
+      ],
+      "standards": [
+        "iso-iec-9075-sql"
+      ],
+      "tracks": [
+        "databases",
+        "devOps-LifeCycle",
+        "research"
+      ]
+    },
+    {
+      "slug": "Pro-Spring-7",
+      "name": "Pro-Spring-7",
+      "category": "java-spring",
+      "upstream_url": "https://github.com/Apress/Pro-Spring-7",
+      "release_strategy": "git_branch",
+      "pinned_version": "main-e34aba3cda43",
+      "installed_version": "main-e34aba3cda43",
+      "latest_version": null,
+      "latest_checked_at": null,
+      "status": "PINNED_LOCAL",
+      "symlink_ok": true,
+      "local_path": ".opensource/Pro-Spring-7/current",
+      "doc_paths": [
+        "README.adoc"
+      ],
+      "official_docs": [
+        {
+          "title": "Apress Pro Spring Official Source",
+          "url": "https://github.com/Apress/Pro-Spring-7"
+        }
+      ],
+      "standards": [
+        "jls-jvms-se"
+      ],
+      "tracks": [
+        "handcrafted-java"
+      ]
+    },
+    {
+      "slug": "prometheus",
+      "name": "prometheus",
+      "category": "devops-cloud",
+      "upstream_url": "https://github.com/prometheus/prometheus",
+      "release_strategy": "github_release",
+      "pinned_version": "v3.1.0",
+      "installed_version": "v3.1.0",
+      "latest_version": "v3.16.0",
+      "latest_checked_at": "2026-12-10 16:05:38 UTC+09:00",
+      "status": "UPDATE_AVAILABLE",
+      "symlink_ok": true,
+      "local_path": ".opensource/prometheus/current",
+      "doc_paths": [
+        "docs",
+        "documentation",
+        "README.md"
+      ],
+      "official_docs": [
+        {
+          "title": "Prometheus Official Documentation",
+          "url": "https://prometheus.io/docs/introduction/overview/"
+        }
+      ],
+      "standards": [
+        "openmetrics-spec"
+      ],
+      "tracks": [
+        "devOps-LifeCycle"
+      ]
+    },
+    {
+      "slug": "pytorch",
+      "name": "pytorch",
+      "category": "ai-ml",
+      "upstream_url": "https://github.com/pytorch/pytorch",
+      "release_strategy": "github_release",
+      "pinned_version": "v2.6.0",
+      "installed_version": "v2.6.0",
+      "latest_version": "v2.15.0",
+      "latest_checked_at": "2026-12-10 16:05:38 UTC+09:00",
+      "status": "UPDATE_AVAILABLE",
+      "symlink_ok": true,
+      "local_path": ".opensource/pytorch/current",
+      "doc_paths": [
+        "docs",
+        "docs/source",
+        "README.md"
+      ],
+      "official_docs": [
+        {
+          "title": "PyTorch Official Documentation",
+          "url": "https://pytorch.org/docs/stable/index.html"
+        }
+      ],
+      "standards": [
+        "pytorch-docs"
+      ],
+      "tracks": [
+        "handcrafted-python",
+        "research"
+      ]
+    },
+    {
+      "slug": "react",
+      "name": "react",
+      "category": "ts-web",
+      "upstream_url": "https://github.com/facebook/react",
+      "release_strategy": "github_release",
+      "pinned_version": "v19.0.0",
+      "installed_version": "v19.0.0",
+      "latest_version": "v19.3.1",
+      "latest_checked_at": "2026-12-10 16:05:38 UTC+09:00",
+      "status": "UPDATE_AVAILABLE",
+      "symlink_ok": true,
+      "local_path": ".opensource/react/current",
+      "doc_paths": [
+        "packages/react",
+        "README.md"
+      ],
+      "official_docs": [
+        {
+          "title": "React Official Documentation",
+          "url": "https://react.dev/reference/react"
+        }
+      ],
+      "standards": [
+        "ecma-262",
+        "w3c-html-web"
+      ],
+      "tracks": [
+        "handcrafted-ts"
+      ]
+    },
+    {
+      "slug": "react.dev",
+      "name": "react.dev",
+      "category": "ts-web",
+      "upstream_url": "https://github.com/reactjs/react.dev",
+      "release_strategy": "git_branch",
+      "pinned_version": "main-3d9862bce961",
+      "installed_version": "main-3d9862bce961",
+      "latest_version": null,
+      "latest_checked_at": null,
+      "status": "PINNED_LOCAL",
+      "symlink_ok": true,
+      "local_path": ".opensource/react.dev/current",
+      "doc_paths": [
+        "src/content",
+        "README.md"
+      ],
+      "official_docs": [
+        {
+          "title": "React Learn & Reference Site",
+          "url": "https://react.dev/learn"
+        }
+      ],
+      "standards": [
+        "ecma-262"
+      ],
+      "tracks": [
+        "handcrafted-ts"
+      ]
+    },
+    {
+      "slug": "scikit-learn",
+      "name": "scikit-learn",
+      "category": "ai-ml",
+      "upstream_url": "https://github.com/scikit-learn/scikit-learn",
+      "release_strategy": "github_release",
+      "pinned_version": "1.6.1",
+      "installed_version": "1.6.1",
+      "latest_version": "1.9.1",
+      "latest_checked_at": "2026-12-10 16:05:38 UTC+09:00",
+      "status": "UPDATE_AVAILABLE",
+      "symlink_ok": true,
+      "local_path": ".opensource/scikit-learn/current",
+      "doc_paths": [
+        "doc",
+        "README.rst"
+      ],
+      "official_docs": [
+        {
+          "title": "scikit-learn User Guide & API",
+          "url": "https://scikit-learn.org/stable/user_guide.html"
+        }
+      ],
+      "standards": [
+        "python-lang-ref"
+      ],
+      "tracks": [
+        "handcrafted-python"
+      ]
+    },
+    {
+      "slug": "scipy",
+      "name": "scipy",
+      "category": "math-scientific",
+      "upstream_url": "https://github.com/scipy/scipy",
+      "release_strategy": "github_release",
+      "pinned_version": "v1.15.0",
+      "installed_version": "v1.15.0",
+      "latest_version": "v1.18.1",
+      "latest_checked_at": "2026-12-10 16:05:38 UTC+09:00",
+      "status": "UPDATE_AVAILABLE",
+      "symlink_ok": true,
+      "local_path": ".opensource/scipy/current",
+      "doc_paths": [
+        "doc/source",
+        "doc",
+        "README.rst"
+      ],
+      "official_docs": [
+        {
+          "title": "SciPy Official Documentation",
+          "url": "https://docs.scipy.org/doc/scipy/"
+        }
+      ],
+      "standards": [
+        "ieee-754",
+        "nist-dlmf"
+      ],
+      "tracks": [
+        "handcrafted-python",
+        "math",
+        "research"
+      ]
+    },
+    {
+      "slug": "spring-boot",
+      "name": "spring-boot",
+      "category": "java-spring",
+      "upstream_url": "https://github.com/spring-projects/spring-boot",
+      "release_strategy": "github_release",
+      "pinned_version": "v3.4.1",
+      "installed_version": "v3.4.1",
+      "latest_version": "v4.2.0",
+      "latest_checked_at": "2026-12-10 16:05:38 UTC+09:00",
+      "status": "UPDATE_AVAILABLE",
+      "symlink_ok": true,
+      "local_path": ".opensource/spring-boot/current",
+      "doc_paths": [
+        "spring-boot-project/spring-boot-docs",
+        "README.adoc"
+      ],
+      "official_docs": [
+        {
+          "title": "Spring Boot Official Reference",
+          "url": "https://docs.spring.io/spring-boot/index.html"
+        }
+      ],
+      "standards": [
+        "jls-jvms-se",
+        "jakarta-ee-spec"
+      ],
+      "tracks": [
+        "handcrafted-java",
+        "coding-style-refactoring-principles"
+      ]
+    },
+    {
+      "slug": "spring-data-jpa",
+      "name": "Spring Data JPA",
+      "category": "java-spring",
+      "upstream_url": "https://github.com/spring-projects/spring-data-jpa",
+      "release_strategy": "github_release",
+      "pinned_version": null,
+      "installed_version": null,
+      "latest_version": "4.2.0",
+      "latest_checked_at": "2026-12-10 16:05:38 UTC+09:00",
+      "status": "LINK_ONLY",
+      "symlink_ok": true,
+      "local_path": ".opensource/spring-data-jpa/current",
+      "doc_paths": [],
+      "official_docs": [
+        {
+          "title": "Spring Data JPA Official Reference",
+          "url": "https://docs.spring.io/spring-data/jpa/reference/"
+        }
+      ],
+      "standards": [
+        "jakarta-ee-spec",
+        "iso-iec-9075-sql"
+      ],
+      "tracks": [
+        "handcrafted-java"
+      ]
+    },
+    {
+      "slug": "spring-framework",
+      "name": "spring-framework",
+      "category": "java-spring",
+      "upstream_url": "https://github.com/spring-projects/spring-framework",
+      "release_strategy": "github_release",
+      "pinned_version": "v6.2.1",
+      "installed_version": "v6.2.1",
+      "latest_version": "v7.0.11",
+      "latest_checked_at": "2026-12-10 16:05:38 UTC+09:00",
+      "status": "UPDATE_AVAILABLE",
+      "symlink_ok": true,
+      "local_path": ".opensource/spring-framework/current",
+      "doc_paths": [
+        "framework-docs",
+        "README.md"
+      ],
+      "official_docs": [
+        {
+          "title": "Spring Framework Official Reference",
+          "url": "https://docs.spring.io/spring-framework/reference/"
+        }
+      ],
+      "standards": [
+        "jls-jvms-se",
+        "jakarta-ee-spec"
+      ],
+      "tracks": [
+        "handcrafted-java",
+        "coding-style-refactoring-principles"
+      ]
+    },
+    {
+      "slug": "spring-security",
+      "name": "spring-security",
+      "category": "java-spring",
+      "upstream_url": "https://github.com/spring-projects/spring-security",
+      "release_strategy": "github_release",
+      "pinned_version": "6.4.2",
+      "installed_version": "6.4.2",
+      "latest_version": "7.0.9",
+      "latest_checked_at": "2026-12-10 16:05:38 UTC+09:00",
+      "status": "UPDATE_AVAILABLE",
+      "symlink_ok": true,
+      "local_path": ".opensource/spring-security/current",
+      "doc_paths": [
+        "docs",
+        "README.adoc"
+      ],
+      "official_docs": [
+        {
+          "title": "Spring Security Official Reference",
+          "url": "https://docs.spring.io/spring-security/reference/"
+        }
+      ],
+      "standards": [
+        "rfc-6749-oauth2",
+        "rfc-7519-jwt",
+        "owasp-asvs-top10"
+      ],
+      "tracks": [
+        "handcrafted-java"
+      ]
+    },
+    {
+      "slug": "sqlfluff",
+      "name": "sqlfluff",
+      "category": "databases",
+      "upstream_url": "https://github.com/sqlfluff/sqlfluff",
+      "release_strategy": "github_release",
+      "pinned_version": "3.3.0",
+      "installed_version": "3.3.0",
+      "latest_version": "4.6.0",
+      "latest_checked_at": "2026-12-10 16:05:38 UTC+09:00",
+      "status": "UPDATE_AVAILABLE",
+      "symlink_ok": true,
+      "local_path": ".opensource/sqlfluff/current",
+      "doc_paths": [
+        "docs",
+        "docs/source",
+        "README.md"
+      ],
+      "official_docs": [
+        {
+          "title": "SQLFluff Documentation",
+          "url": "https://docs.sqlfluff.com/en/stable/"
+        }
+      ],
+      "standards": [
+        "iso-iec-9075-sql"
+      ],
+      "tracks": [
+        "databases"
+      ]
+    },
+    {
+      "slug": "sqlite",
+      "name": "sqlite",
+      "category": "databases",
+      "upstream_url": "https://github.com/sqlite/sqlite",
+      "release_strategy": "github_tag",
+      "pinned_version": "version-3.48.0",
+      "installed_version": "version-3.48.0",
+      "latest_version": "version-3.55.0",
+      "latest_checked_at": "2026-12-10 16:05:38 UTC+09:00",
+      "status": "UPDATE_AVAILABLE",
+      "symlink_ok": true,
+      "local_path": ".opensource/sqlite/current",
+      "doc_paths": [
+        "doc",
+        "README.md"
+      ],
+      "official_docs": [
+        {
+          "title": "SQLite Official Documentation",
+          "url": "https://www.sqlite.org/docs.html"
+        }
+      ],
+      "standards": [
+        "iso-iec-9075-sql"
+      ],
+      "tracks": [
+        "databases"
+      ]
+    },
+    {
+      "slug": "sqlite-doc",
+      "name": "sqlite-doc",
+      "category": "databases",
+      "upstream_url": "https://www.sqlite.org/docs.html",
+      "release_strategy": "manual_url",
+      "pinned_version": "3.48.0",
+      "installed_version": "3.48.0",
+      "latest_version": null,
+      "latest_checked_at": null,
+      "status": "PINNED_LOCAL",
+      "symlink_ok": true,
+      "local_path": ".opensource/sqlite-doc/current",
+      "doc_paths": [
+        "index.html",
+        "lang.html",
+        "queryplanner.html"
+      ],
+      "official_docs": [
+        {
+          "title": "SQLite SQL Syntax & Query Planner",
+          "url": "https://www.sqlite.org/queryplanner.html"
+        }
+      ],
+      "standards": [
+        "iso-iec-9075-sql"
+      ],
+      "tracks": [
+        "databases"
+      ]
+    },
+    {
+      "slug": "statsmodels",
+      "name": "statsmodels",
+      "category": "math-scientific",
+      "upstream_url": "https://github.com/statsmodels/statsmodels",
+      "release_strategy": "github_release",
+      "pinned_version": "v0.14.4",
+      "installed_version": "v0.14.4",
+      "latest_version": "v0.15.0",
+      "latest_checked_at": "2026-12-10 16:05:38 UTC+09:00",
+      "status": "UPDATE_AVAILABLE",
+      "symlink_ok": true,
+      "local_path": ".opensource/statsmodels/current",
+      "doc_paths": [
+        "docs/source",
+        "docs",
+        "README.rst"
+      ],
+      "official_docs": [
+        {
+          "title": "statsmodels Official Documentation",
+          "url": "https://www.statsmodels.org/stable/index.html"
+        }
+      ],
+      "standards": [
+        "nist-dlmf"
+      ],
+      "tracks": [
+        "handcrafted-python",
+        "math",
+        "research"
+      ]
+    },
+    {
+      "slug": "sympy",
+      "name": "sympy",
+      "category": "math-scientific",
+      "upstream_url": "https://github.com/sympy/sympy",
+      "release_strategy": "github_release",
+      "pinned_version": "sympy-1.13.3",
+      "installed_version": "sympy-1.13.3",
+      "latest_version": "1.14.0",
+      "latest_checked_at": "2026-12-10 16:05:38 UTC+09:00",
+      "status": "UPDATE_AVAILABLE",
+      "symlink_ok": true,
+      "local_path": ".opensource/sympy/current",
+      "doc_paths": [
+        "doc/src",
+        "doc",
+        "README.md"
+      ],
+      "official_docs": [
+        {
+          "title": "SymPy Official Documentation",
+          "url": "https://docs.sympy.org/latest/index.html"
+        }
+      ],
+      "standards": [
+        "nist-dlmf"
+      ],
+      "tracks": [
+        "math",
+        "research"
+      ]
+    },
+    {
+      "slug": "terraform",
+      "name": "terraform",
+      "category": "devops-cloud",
+      "upstream_url": "https://github.com/hashicorp/terraform",
+      "release_strategy": "github_release",
+      "pinned_version": "v1.10.3",
+      "installed_version": "v1.10.3",
+      "latest_version": "v1.17.3",
+      "latest_checked_at": "2026-12-10 16:05:38 UTC+09:00",
+      "status": "UPDATE_AVAILABLE",
+      "symlink_ok": true,
+      "local_path": ".opensource/terraform/current",
+      "doc_paths": [
+        "docs",
+        "website",
+        "README.md"
+      ],
+      "official_docs": [
+        {
+          "title": "Terraform Official Documentation",
+          "url": "https://developer.hashicorp.com/terraform/docs"
+        }
+      ],
+      "standards": [
+        "aws-well-architected"
+      ],
+      "tracks": [
+        "devOps-LifeCycle"
+      ]
+    },
+    {
+      "slug": "terraform-provider-aws",
+      "name": "Terraform AWS Provider",
+      "category": "devops-cloud",
+      "upstream_url": "https://github.com/hashicorp/terraform-provider-aws",
+      "release_strategy": "github_release",
+      "pinned_version": null,
+      "installed_version": null,
+      "latest_version": "v6.75.0",
+      "latest_checked_at": "2026-12-10 16:05:38 UTC+09:00",
+      "status": "LINK_ONLY",
+      "symlink_ok": true,
+      "local_path": ".opensource/terraform-provider-aws/current",
+      "doc_paths": [],
+      "official_docs": [
+        {
+          "title": "Terraform AWS Provider Registry Docs",
+          "url": "https://registry.terraform.io/providers/hashicorp/aws/latest/docs"
+        },
+        {
+          "title": "AWS Official Documentation",
+          "url": "https://docs.aws.amazon.com/"
+        }
+      ],
+      "standards": [
+        "aws-well-architected"
+      ],
+      "tracks": [
+        "devOps-LifeCycle"
+      ]
+    },
+    {
+      "slug": "tlpi-dist",
+      "name": "tlpi-dist",
+      "category": "cpp-linux",
+      "upstream_url": "https://man7.org/tlpi/code/",
+      "release_strategy": "manual_url",
+      "pinned_version": "260523",
+      "installed_version": "260523",
+      "latest_version": null,
+      "latest_checked_at": null,
+      "status": "PINNED_LOCAL",
+      "symlink_ok": true,
+      "local_path": ".opensource/tlpi-dist/current",
+      "doc_paths": [
+        "README"
+      ],
+      "official_docs": [
+        {
+          "title": "TLPI Official Site & Code Distribution",
+          "url": "https://man7.org/tlpi/"
+        }
+      ],
+      "standards": [
+        "ieee-1003-1-posix"
+      ],
+      "tracks": [
+        "handcrafted-cpp"
+      ]
+    },
+    {
+      "slug": "tomcat",
+      "name": "tomcat",
+      "category": "java-spring",
+      "upstream_url": "https://github.com/apache/tomcat",
+      "release_strategy": "github_tag",
+      "pinned_version": "10.1.34",
+      "installed_version": "10.1.34",
+      "latest_version": "11.0.30",
+      "latest_checked_at": "2026-12-10 16:09:53 UTC+09:00",
+      "status": "UPDATE_AVAILABLE",
+      "symlink_ok": true,
+      "local_path": ".opensource/tomcat/current",
+      "doc_paths": [
+        "webapps/docs",
+        "README.md"
+      ],
+      "official_docs": [
+        {
+          "title": "Apache Tomcat 10.1 Official Documentation",
+          "url": "https://tomcat.apache.org/tomcat-10.1-doc/index.html"
+        }
+      ],
+      "standards": [
+        "jakarta-ee-spec",
+        "rfc-9110-http"
+      ],
+      "tracks": [
+        "handcrafted-java"
+      ]
+    },
+    {
+      "slug": "transformers",
+      "name": "transformers",
+      "category": "ai-ml",
+      "upstream_url": "https://github.com/huggingface/transformers",
+      "release_strategy": "github_release",
+      "pinned_version": "v4.48.0",
+      "installed_version": "v4.48.0",
+      "latest_version": "v5.27.0",
+      "latest_checked_at": "2026-12-10 16:05:38 UTC+09:00",
+      "status": "UPDATE_AVAILABLE",
+      "symlink_ok": true,
+      "local_path": ".opensource/transformers/current",
+      "doc_paths": [
+        "docs/source/en",
+        "docs/source/ko",
+        "docs",
+        "docs/source",
+        "README.md"
+      ],
+      "official_docs": [
+        {
+          "title": "Hugging Face Transformers Docs",
+          "url": "https://huggingface.co/docs/transformers/index"
+        }
+      ],
+      "standards": [
+        "huggingface-docs",
+        "pytorch-docs"
+      ],
+      "tracks": [
+        "handcrafted-python",
+        "research"
+      ]
+    },
+    {
+      "slug": "TypeScript",
+      "name": "TypeScript",
+      "category": "ts-web",
+      "upstream_url": "https://github.com/microsoft/TypeScript",
+      "release_strategy": "github_release",
+      "pinned_version": "v5.7.2",
+      "installed_version": "v5.7.2",
+      "latest_version": "v7.0.2",
+      "latest_checked_at": "2026-12-10 16:05:38 UTC+09:00",
+      "status": "UPDATE_AVAILABLE",
+      "symlink_ok": true,
+      "local_path": ".opensource/TypeScript/current",
+      "doc_paths": [
+        "lib",
+        "src",
+        "README.md"
+      ],
+      "official_docs": [
+        {
+          "title": "TypeScript Official Documentation",
+          "url": "https://www.typescriptlang.org/docs/"
+        }
+      ],
+      "standards": [
+        "ecma-262",
+        "typescript-handbook"
+      ],
+      "tracks": [
+        "handcrafted-ts"
+      ]
+    },
+    {
+      "slug": "TypeScript-Website",
+      "name": "TypeScript-Website",
+      "category": "ts-web",
+      "upstream_url": "https://github.com/microsoft/TypeScript-Website",
+      "release_strategy": "git_branch",
+      "pinned_version": "v2-4d5141c3fdf9",
+      "installed_version": "v2-4d5141c3fdf9",
+      "latest_version": null,
+      "latest_checked_at": null,
+      "status": "PINNED_LOCAL",
+      "symlink_ok": true,
+      "local_path": ".opensource/TypeScript-Website/current",
+      "doc_paths": [
+        "packages/documentation/copy/en",
+        "README.md"
+      ],
+      "official_docs": [
+        {
+          "title": "TypeScript Handbook & Reference",
+          "url": "https://www.typescriptlang.org/docs/handbook/intro.html"
+        }
+      ],
+      "standards": [
+        "typescript-handbook"
+      ],
+      "tracks": [
+        "handcrafted-ts"
+      ]
+    },
+    {
+      "slug": "TypeScript-Website-Localizations",
+      "name": "TypeScript-Website-Localizations",
+      "category": "ts-web",
+      "upstream_url": "https://github.com/microsoft/TypeScript-Website-Localizations",
+      "release_strategy": "git_branch",
+      "pinned_version": "main-40b00e0a2434",
+      "installed_version": "main-40b00e0a2434",
+      "latest_version": null,
+      "latest_checked_at": null,
+      "status": "PINNED_LOCAL",
+      "symlink_ok": true,
+      "local_path": ".opensource/TypeScript-Website-Localizations/current",
+      "doc_paths": [
+        "docs/documentation/ko",
+        "docs",
+        "README.md"
+      ],
+      "official_docs": [
+        {
+          "title": "TypeScript Docs Localization (KO)",
+          "url": "https://www.typescriptlang.org/ko/docs/"
+        }
+      ],
+      "standards": [
+        "typescript-handbook"
+      ],
+      "tracks": [
+        "handcrafted-ts"
+      ]
+    },
+    {
+      "slug": "valkey",
+      "name": "Valkey (Open-Source Redis-Compatible Store)",
+      "category": "databases",
+      "upstream_url": "https://github.com/valkey-io/valkey",
+      "release_strategy": "github_release",
+      "pinned_version": null,
+      "installed_version": null,
+      "latest_version": "9.2.2",
+      "latest_checked_at": "2026-12-10 16:05:38 UTC+09:00",
+      "status": "LINK_ONLY",
+      "symlink_ok": true,
+      "local_path": ".opensource/valkey/current",
+      "doc_paths": [],
+      "official_docs": [
+        {
+          "title": "Valkey Official Documentation",
+          "url": "https://valkey.io/docs/"
+        },
+        {
+          "title": "Redis Documentation Reference",
+          "url": "https://redis.io/docs/latest/"
+        }
+      ],
+      "standards": [
+        "rfc-9293-tcp"
+      ],
+      "tracks": [
+        "databases",
+        "devOps-LifeCycle"
+      ]
+    },
+    {
+      "slug": "vim",
+      "name": "Vim Text Editor",
+      "category": "devops-cloud",
+      "upstream_url": "https://github.com/vim/vim",
+      "release_strategy": "github_tag",
+      "pinned_version": null,
+      "installed_version": null,
+      "latest_version": "v9.2.1509",
+      "latest_checked_at": "2026-12-10 16:05:38 UTC+09:00",
+      "status": "LINK_ONLY",
+      "symlink_ok": true,
+      "local_path": ".opensource/vim/current",
+      "doc_paths": [],
+      "official_docs": [
+        {
+          "title": "Vim Official Help Manual",
+          "url": "https://vimhelp.org/"
+        }
+      ],
+      "standards": [
+        "ieee-1003-1-posix"
+      ],
+      "tracks": [
+        "devOps-LifeCycle"
+      ]
+    }
+  ],
+  "standards": [
+    {
+      "id": "ieee-1003-1-posix",
+      "title": "IEEE Std 1003.1 (POSIX.1-2024)",
+      "issuer": "IEEE / The Open Group",
+      "domain": "CS·OS",
+      "url": "https://pubs.opengroup.org/onlinepubs/9799919799/",
+      "summary": "UNIX/Linux 시스템 콜·셸·유틸리티 국제 표준"
+    },
+    {
+      "id": "ebpf-isa-rfc9669",
+      "title": "RFC 9669 — BPF Instruction Set Architecture (ISA) v1.0",
+      "issuer": "IETF",
+      "domain": "CS·OS",
+      "url": "https://www.rfc-editor.org/rfc/rfc9669",
+      "summary": "eBPF 명령어 집합 공식 IETF 표준"
+    },
+    {
+      "id": "rfc-9110-http",
+      "title": "RFC 9110 — HTTP Semantics",
+      "issuer": "IETF",
+      "domain": "네트워크·웹",
+      "url": "https://www.rfc-editor.org/rfc/rfc9110",
+      "summary": "HTTP 메서드·상태 코드·캐싱·콘텐츠 협상 핵심 표준"
+    },
+    {
+      "id": "rfc-9113-http2",
+      "title": "RFC 9113 — HTTP/2",
+      "issuer": "IETF",
+      "domain": "네트워크·웹",
+      "url": "https://www.rfc-editor.org/rfc/rfc9113",
+      "summary": "HTTP/2 바이너리 프레이밍·멀티플렉싱 표준"
+    },
+    {
+      "id": "rfc-9114-http3",
+      "title": "RFC 9114 — HTTP/3 (QUIC)",
+      "issuer": "IETF",
+      "domain": "네트워크·웹",
+      "url": "https://www.rfc-editor.org/rfc/rfc9114",
+      "summary": "QUIC 기반 HTTP/3 전송 프로토콜 표준"
+    },
+    {
+      "id": "rfc-9293-tcp",
+      "title": "RFC 9293 — Transmission Control Protocol (TCP)",
+      "issuer": "IETF",
+      "domain": "네트워크·웹",
+      "url": "https://www.rfc-editor.org/rfc/rfc9293",
+      "summary": "TCP 상태 머신·흐름/혼잡 제어 현행 통합 표준"
+    },
+    {
+      "id": "rfc-8446-tls13",
+      "title": "RFC 8446 — Transport Layer Security (TLS) 1.3",
+      "issuer": "IETF",
+      "domain": "보안·암호",
+      "url": "https://www.rfc-editor.org/rfc/rfc8446",
+      "summary": "TLS 1.3 암호화 핸드셰이크 및 레코드 프로토콜 표준"
+    },
+    {
+      "id": "rfc-6749-oauth2",
+      "title": "RFC 6749 — OAuth 2.0 Authorization Framework",
+      "issuer": "IETF",
+      "domain": "보안·암호",
+      "url": "https://www.rfc-editor.org/rfc/rfc6749",
+      "summary": "OAuth 2.0 위임 인가 프레임워크 표준"
+    },
+    {
+      "id": "rfc-7519-jwt",
+      "title": "RFC 7519 — JSON Web Token (JWT)",
+      "issuer": "IETF",
+      "domain": "보안·암호",
+      "url": "https://www.rfc-editor.org/rfc/rfc7519",
+      "summary": "서명/암호화 기반 클레임 토큰 표준"
+    },
+    {
+      "id": "w3c-html-web",
+      "title": "WHATWG HTML & W3C Web Standards",
+      "issuer": "WHATWG / W3C",
+      "domain": "네트워크·웹",
+      "url": "https://html.spec.whatwg.org/multipage/",
+      "summary": "HTML·DOM·Fetch·Web API 살아있는 표준"
+    },
+    {
+      "id": "itu-t-multimedia",
+      "title": "MPEG / H.264·H.265 & ITU-T Signal/Multimedia Standards",
+      "issuer": "ISO/IEC MPEG · ITU-T",
+      "domain": "네트워크·웹",
+      "url": "https://www.itu.int/rec/T-REC-H.264",
+      "summary": "디지털 멀티미디어 부호화·통신 이론 표준"
+    },
+    {
+      "id": "jls-jvms-se",
+      "title": "Java Language Specification (JLS) & JVM Specification (JVMS)",
+      "issuer": "Oracle / JCP",
+      "domain": "프로그래밍 언어",
+      "url": "https://docs.oracle.com/javase/specs/",
+      "summary": "Java 언어 문법·메모리 모델(JMM)·바이트코드 공식 명세"
+    },
+    {
+      "id": "kotlin-lang-spec",
+      "title": "Kotlin Language Specification",
+      "issuer": "JetBrains",
+      "domain": "프로그래밍 언어",
+      "url": "https://kotlinlang.org/spec/introduction.html",
+      "summary": "Kotlin 공식 언어 명세서"
+    },
+    {
+      "id": "iso-iec-9899-c",
+      "title": "ISO/IEC 9899 — C Programming Language Standard (WG14)",
+      "issuer": "ISO/IEC JTC1/SC22/WG14",
+      "domain": "프로그래밍 언어",
+      "url": "https://www.open-std.org/jtc1/sc22/wg14/",
+      "summary": "C11/C17/C23 언어·표준 라이브러리 워킹그룹 공식 명세"
+    },
+    {
+      "id": "iso-iec-14882-cpp",
+      "title": "ISO/IEC 14882 — C++ Programming Language Standard (WG21)",
+      "issuer": "ISO/IEC JTC1/SC22/WG21",
+      "domain": "프로그래밍 언어",
+      "url": "https://isocpp.org/std/the-standard",
+      "summary": "C++17/C++20/C++23 언어 및 STL 공식 표준"
+    },
+    {
+      "id": "python-lang-ref",
+      "title": "Python 3 Language Reference & PEPs",
+      "issuer": "Python Software Foundation",
+      "domain": "프로그래밍 언어",
+      "url": "https://docs.python.org/3/reference/index.html",
+      "summary": "Python 문법·데이터 모델·실행 모델·PEP 공식 명세"
+    },
+    {
+      "id": "ecma-262",
+      "title": "ECMA-262 — ECMAScript Language Specification",
+      "issuer": "Ecma TC39",
+      "domain": "프로그래밍 언어",
+      "url": "https://tc39.es/ecma262/",
+      "summary": "JavaScript 공식 언어·실행 컨텍스트·Promise 명세"
+    },
+    {
+      "id": "typescript-handbook",
+      "title": "TypeScript Official Specification & Handbook",
+      "issuer": "Microsoft",
+      "domain": "프로그래밍 언어",
+      "url": "https://www.typescriptlang.org/docs/handbook/intro.html",
+      "summary": "TypeScript 타입 시스템·컴파일러 공식 문서"
+    },
+    {
+      "id": "iso-iec-ieee-29148",
+      "title": "ISO/IEC/IEEE 29148:2018 — Requirements Engineering",
+      "issuer": "ISO/IEC/IEEE",
+      "domain": "소프트웨어 공학",
+      "url": "https://www.iso.org/standard/72089.html",
+      "summary": "시스템·소프트웨어 요구사항 공학 국제 표준 (coralstay/requirements-engineering 연계)"
+    },
+    {
+      "id": "iso-iec-ieee-42010",
+      "title": "ISO/IEC/IEEE 42010 — Architecture Description",
+      "issuer": "ISO/IEC/IEEE",
+      "domain": "소프트웨어 공학",
+      "url": "https://www.iso.org/standard/74393.html",
+      "summary": "소프트웨어 아키텍처 뷰·이해관계자·결정 기록 표준"
+    },
+    {
+      "id": "iso-iec-25010",
+      "title": "ISO/IEC 25010 — Systems and Software Quality Models",
+      "issuer": "ISO/IEC",
+      "domain": "소프트웨어 공학",
+      "url": "https://iso25000.com/index.php/en/iso-25000-standards/iso-25010",
+      "summary": "소프트웨어 품질 특성(유지보수성·신뢰성·보안성·성능) 국제 모델"
+    },
+    {
+      "id": "openapi-spec",
+      "title": "OpenAPI Specification (OAS 3.1)",
+      "issuer": "OpenAPI Initiative",
+      "domain": "소프트웨어 공학",
+      "url": "https://spec.openapis.org/oas/latest.html",
+      "summary": "RESTful HTTP API 계약 기술 표준"
+    },
+    {
+      "id": "graphql-spec",
+      "title": "GraphQL Specification",
+      "issuer": "GraphQL Foundation",
+      "domain": "소프트웨어 공학",
+      "url": "https://spec.graphql.org/",
+      "summary": "GraphQL 타입 시스템·질의 실행·검증 공식 명세"
+    },
+    {
+      "id": "json-schema",
+      "title": "JSON Schema Specification (2020-12)",
+      "issuer": "JSON Schema Org",
+      "domain": "소프트웨어 공학",
+      "url": "https://json-schema.org/specification",
+      "summary": "JSON 데이터 구조 검증 공식 스키마 표준"
+    },
+    {
+      "id": "jakarta-ee-spec",
+      "title": "Jakarta EE Specifications (Servlet · Persistence JPA · Validation)",
+      "issuer": "Eclipse Foundation",
+      "domain": "웹·백엔드",
+      "url": "https://jakarta.ee/specifications/",
+      "summary": "Java 엔터프라이즈 웹(Servlet/JSP)·JPA 공식 명세"
+    },
+    {
+      "id": "pmbok-pmi",
+      "title": "PMI PMBOK Guide & Standard for Project Management",
+      "issuer": "PMI",
+      "domain": "프로젝트 관리",
+      "url": "https://www.pmi.org/standards/pmbok",
+      "summary": "프로젝트 관리 지식 체계 국제 표준"
+    },
+    {
+      "id": "iso-iec-9075-sql",
+      "title": "ISO/IEC 9075 — Database Language SQL Standard",
+      "issuer": "ISO/IEC JTC1/SC32",
+      "domain": "데이터베이스",
+      "url": "https://www.iso.org/standard/76583.html",
+      "summary": "SQL:2023 관계형 질의·트랜잭션 격리·JSON/Property Graph 표준"
+    },
+    {
+      "id": "oracle-db-docs",
+      "title": "Oracle Database Official SQL & Performance Tuning Docs",
+      "issuer": "Oracle",
+      "domain": "데이터베이스",
+      "url": "https://docs.oracle.com/en/database/oracle/oracle-database/",
+      "summary": "Oracle 옵티마이저·실행계획·인덱스·락 공식 매뉴얼"
+    },
+    {
+      "id": "oci-runtime-image-spec",
+      "title": "OCI Image & Runtime Specifications",
+      "issuer": "Open Container Initiative",
+      "domain": "인프라·클라우드",
+      "url": "https://opencontainers.org/",
+      "summary": "컨테이너 이미지·런타임 공식 개방 표준"
+    },
+    {
+      "id": "cncf-k8s-api",
+      "title": "Kubernetes API Reference & Conventions",
+      "issuer": "CNCF",
+      "domain": "인프라·클라우드",
+      "url": "https://kubernetes.io/docs/reference/kubernetes-api/",
+      "summary": "Kubernetes 선언형 API 리소스 공식 명세"
+    },
+    {
+      "id": "opentelemetry-spec",
+      "title": "OpenTelemetry Specification (Traces · Metrics · Logs)",
+      "issuer": "CNCF",
+      "domain": "인프라·클라우드",
+      "url": "https://opentelemetry.io/docs/specs/otel/",
+      "summary": "분산 추적·메트릭·로그 관찰 가능성 통합 표준"
+    },
+    {
+      "id": "openmetrics-spec",
+      "title": "OpenMetrics Specification",
+      "issuer": "CNCF",
+      "domain": "인프라·클라우드",
+      "url": "https://openmetrics.io/",
+      "summary": "Prometheus 호환 메트릭 노출 표준"
+    },
+    {
+      "id": "aws-well-architected",
+      "title": "AWS Well-Architected Framework",
+      "issuer": "AWS",
+      "domain": "인프라·클라우드",
+      "url": "https://docs.aws.amazon.com/wellarchitected/latest/framework/welcome.html",
+      "summary": "클라우드 비용 최적화·신뢰성·보안·운영 우수성 공식 아키텍처 기준"
+    },
+    {
+      "id": "google-sre-book",
+      "title": "Google Site Reliability Engineering (SRE) Official Books",
+      "issuer": "Google",
+      "domain": "인프라·클라우드",
+      "url": "https://sre.google/books/",
+      "summary": "신뢰성 공학·보안/신뢰 시스템 설계 공식 무료 온라인 서적"
+    },
+    {
+      "id": "owasp-asvs-top10",
+      "title": "OWASP Top 10 & Application Security Verification Standard (ASVS)",
+      "issuer": "OWASP",
+      "domain": "보안·암호",
+      "url": "https://owasp.org/www-project-application-security-verification-standard/",
+      "summary": "웹·API 보안 취약점 점검 및 검증 표준"
+    },
+    {
+      "id": "nist-sp-800-53",
+      "title": "NIST SP 800-53 & Cybersecurity Framework (CSF 2.0)",
+      "issuer": "NIST",
+      "domain": "보안·암호",
+      "url": "https://csrc.nist.gov/publications/sp800",
+      "summary": "정보보안 통제 및 위험 관리 국제 기준"
+    },
+    {
+      "id": "fips-197-aes",
+      "title": "NIST FIPS 197 (AES) & Cryptographic Standards",
+      "issuer": "NIST",
+      "domain": "보안·암호",
+      "url": "https://csrc.nist.gov/projects/cryptographic-standards-and-guidelines",
+      "summary": "대칭·공개키 암호·해시 공식 표준"
+    },
+    {
+      "id": "kisa-isms-p",
+      "title": "KISA 정보보호·개인정보보호 관리체계(ISMS-P) & 정보보안 기준",
+      "issuer": "KISA / 개인정보보호위원회",
+      "domain": "보안·암호",
+      "url": "https://isms.kisa.or.kr/",
+      "summary": "국내 정보보안·개인정보보호 법령·기술 기준"
+    },
+    {
+      "id": "ieee-754",
+      "title": "IEEE Std 754 — Floating-Point Arithmetic",
+      "issuer": "IEEE",
+      "domain": "수학·수치",
+      "url": "https://standards.ieee.org/ieee/754/6210/",
+      "summary": "부동소수점 수치 표현·반올림·오차 표준"
+    },
+    {
+      "id": "nist-dlmf",
+      "title": "NIST Digital Library of Mathematical Functions (DLMF)",
+      "issuer": "NIST",
+      "domain": "수학·수치",
+      "url": "https://dlmf.nist.gov/",
+      "summary": "응용수학·해석학·선형대수·특수함수·통계 공식 레퍼런스"
+    },
+    {
+      "id": "stanford-ir-book",
+      "title": "Introduction to Information Retrieval (Official Online Edition)",
+      "issuer": "Stanford NLP Group",
+      "domain": "AI·검색",
+      "url": "https://nlp.stanford.edu/IR-book/",
+      "summary": "역색인·TF-IDF·BM25·평가 지표 표준 레퍼런스"
+    },
+    {
+      "id": "pytorch-docs",
+      "title": "PyTorch Official Docs & ONNX Open Neural Network Exchange",
+      "issuer": "Linux Foundation AI",
+      "domain": "AI·검색",
+      "url": "https://pytorch.org/docs/stable/",
+      "summary": "딥러닝 텐서·자동미분·분산학습 공식 문서"
+    },
+    {
+      "id": "huggingface-docs",
+      "title": "Hugging Face Transformers & Model Hub Docs",
+      "issuer": "Hugging Face",
+      "domain": "AI·검색",
+      "url": "https://huggingface.co/docs",
+      "summary": "트랜스포머 아키텍처·토크나이저·파인튜닝 공식 문서"
+    },
+    {
+      "id": "anthropic-claude-code-docs",
+      "title": "Anthropic Claude Code & Model Context Protocol (MCP) Docs",
+      "issuer": "Anthropic",
+      "domain": "AI·검색",
+      "url": "https://docs.anthropic.com/en/docs/claude-code/overview",
+      "summary": "Claude Code 하네스·훅·스킬·MCP 공식 문서"
+    },
+    {
+      "id": "arxiv-cs-ai",
+      "title": "arXiv.org & Crossref DOI Scholarly Resolver",
+      "issuer": "Cornell University / Crossref",
+      "domain": "학술 논문",
+      "url": "https://arxiv.org/list/cs.AI/recent",
+      "summary": "학술 논문 프리프린트 및 DOI 영구 식별자 레지스트리"
+    },
+    {
+      "id": "korea-law-moleg",
+      "title": "대한민국 국가법령정보센터 (법제처)",
+      "issuer": "대한민국 법제처",
+      "domain": "법률·공법",
+      "url": "https://www.law.go.kr/",
+      "summary": "도시개발법·토지보상법·감정평가법·정보공개법·민법·상법·보험업법·전자금융거래법·건축법 원문 SSOT"
+    },
+    {
+      "id": "korea-appraisal-kab",
+      "title": "감정평가 실무기준 및 해설서",
+      "issuer": "국토교통부 / 한국감정평가사협회",
+      "domain": "부동산·감정평가",
+      "url": "https://www.kapanet.or.kr/",
+      "summary": "감정평가에 관한 규칙 및 실무기준 공식 고시"
+    },
+    {
+      "id": "kcs-kds-kcsc",
+      "title": "국가건설기준센터 (KDS 설계기준 · KCS 표준시방서 · NFPC 화재안전기준)",
+      "issuer": "국토교통부 / 소방청",
+      "domain": "건축·건설",
+      "url": "https://www.kcsc.re.kr/",
+      "summary": "건축구조·시방서·품질/안전·화재안전기준 공식 포털"
+    },
+    {
+      "id": "k-ifrs-kasb",
+      "title": "한국채택국제회계기준(K-IFRS) · 일반기업회계기준(K-GAAP) & 국세법령",
+      "issuer": "한국회계기준원 / 국세청",
+      "domain": "회계·금융",
+      "url": "https://www.kasb.or.kr/",
+      "summary": "재무·원가·세무회계 공인 회계기준 공식 원문"
+    },
+    {
+      "id": "k-ics-fss",
+      "title": "금융감독원 K-ICS(신지급여력제도) · 금융법령·핀테크 규제 포털",
+      "issuer": "금융위원회 / 금융감독원",
+      "domain": "회계·금융",
+      "url": "https://better.fsc.go.kr/",
+      "summary": "보험계리·지급여력·전자금융·지급결제 규제 공식 원문"
+    },
+    {
+      "id": "usali-ahla",
+      "title": "USALI (Uniform System of Accounts for the Lodging Industry)",
+      "issuer": "HFTP / AHLA",
+      "domain": "경영·산업",
+      "url": "https://www.hftp.org/hospitality_resources/usali",
+      "summary": "호텔·호스피탈리티 표준 회계·운영 지표 체계"
+    },
+    {
+      "id": "hl7-fhir",
+      "title": "HL7 FHIR & WHO ICD-11 Health Informatics Standards",
+      "issuer": "HL7 International / WHO",
+      "domain": "보건의료",
+      "url": "https://hl7.org/fhir/",
+      "summary": "보건의료정보 상호운용성·임상 데이터 교환 국제 표준"
+    },
+    {
+      "id": "google-tech-writing",
+      "title": "Google Technical Writing Courses & Diátaxis Framework",
+      "issuer": "Google / Diátaxis",
+      "domain": "글쓰기·문서화",
+      "url": "https://developers.google.com/tech-writing",
+      "summary": "개발자 기술 문서 구조화·명확성 공식 가이드라인"
+    },
+    {
+      "id": "oxford-ets-lexicon",
+      "title": "Oxford Learner's Dictionaries & ETS Official Reference",
+      "issuer": "Oxford / ETS",
+      "domain": "어학",
+      "url": "https://www.oxfordlearnersdictionaries.com/",
+      "summary": "영문 어휘·정의·용례 공인 사전 레퍼런스"
+    }
+  ],
+  "books": [
+    {
+      "number": "001",
+      "category": "컴퓨터 과학 기초",
+      "subcategory": "이론·고전",
+      "title": "C.O.D.E",
+      "identifier": "9780137909100",
+      "sources": [
+        "gcc",
+        "llvm-project",
+        "cpython"
+      ],
+      "standards": [
+        "iso-iec-9899-c",
+        "ieee-754"
+      ]
+    },
+    {
+      "number": "002",
+      "category": "컴퓨터 과학 기초",
+      "subcategory": "이론·고전",
+      "title": "SICP",
+      "identifier": "9788966261703",
+      "sources": [
+        "gcc",
+        "llvm-project",
+        "cpython"
+      ],
+      "standards": [
+        "iso-iec-9899-c",
+        "ieee-754"
+      ]
+    },
+    {
+      "number": "003",
+      "category": "컴퓨터 과학 기초",
+      "subcategory": "이론·고전",
+      "title": "the art of programming 4a",
+      "identifier": "9788968480287 *(원서 9780201038040)*",
+      "sources": [
+        "gcc",
+        "llvm-project",
+        "cpython"
+      ],
+      "standards": [
+        "iso-iec-9899-c",
+        "ieee-754"
+      ]
+    },
+    {
+      "number": "004",
+      "category": "컴퓨터 과학 기초",
+      "subcategory": "이론·고전",
+      "title": "알고리즘 산책 수학에서 제네릭 프로그래밍까지",
+      "identifier": "9791160504880 *(원서 9780321942043)*",
+      "sources": [
+        "gcc",
+        "llvm-project",
+        "cpython"
+      ],
+      "standards": [
+        "iso-iec-9899-c",
+        "ieee-754"
+      ]
+    },
+    {
+      "number": "005",
+      "category": "컴퓨터 과학 기초",
+      "subcategory": "알고리즘·자료구조",
+      "title": "쓰면서 익히는 알고리즘과 자료구조",
+      "identifier": "9791162247044 *(종이/세트 9791162244104)*",
+      "sources": [
+        "llvm-project",
+        "gcc",
+        "cpython",
+        "openjdk-jdk"
+      ],
+      "standards": [
+        "iso-iec-14882-cpp",
+        "python-lang-ref"
+      ]
+    },
+    {
+      "number": "006",
+      "category": "컴퓨터 과학 기초",
+      "subcategory": "알고리즘·자료구조",
+      "title": "종만북 1권",
+      "identifier": "9788966260546",
+      "sources": [
+        "llvm-project",
+        "gcc",
+        "cpython",
+        "openjdk-jdk"
+      ],
+      "standards": [
+        "iso-iec-14882-cpp",
+        "python-lang-ref"
+      ]
+    },
+    {
+      "number": "007",
+      "category": "컴퓨터 과학 기초",
+      "subcategory": "알고리즘·자료구조",
+      "title": "종만북 2권",
+      "identifier": "9788966260546",
+      "sources": [
+        "llvm-project",
+        "gcc",
+        "cpython",
+        "openjdk-jdk"
+      ],
+      "standards": [
+        "iso-iec-14882-cpp",
+        "python-lang-ref"
+      ]
+    },
+    {
+      "number": "008",
+      "category": "컴퓨터 과학 기초",
+      "subcategory": "운영체제·시스템 프로그래밍",
+      "title": "BPF 성능 분석 도구",
+      "identifier": "9788966263226 *(종이/세트 9788966263127)*",
+      "sources": [
+        "linux",
+        "man-pages",
+        "libbpf",
+        "bcc",
+        "bpftrace",
+        "ostep-code",
+        "tlpi-dist"
+      ],
+      "standards": [
+        "ieee-1003-1-posix",
+        "ebpf-isa-rfc9669",
+        "iso-iec-9899-c"
+      ]
+    },
+    {
+      "number": "009",
+      "category": "컴퓨터 과학 기초",
+      "subcategory": "운영체제·시스템 프로그래밍",
+      "title": "Operating Systems Three Easy Pieces",
+      "identifier": "9781985086593",
+      "sources": [
+        "linux",
+        "man-pages",
+        "libbpf",
+        "bcc",
+        "bpftrace",
+        "ostep-code",
+        "tlpi-dist"
+      ],
+      "standards": [
+        "ieee-1003-1-posix",
+        "ebpf-isa-rfc9669",
+        "iso-iec-9899-c"
+      ]
+    },
+    {
+      "number": "010",
+      "category": "컴퓨터 과학 기초",
+      "subcategory": "운영체제·시스템 프로그래밍",
+      "title": "TLPI 1",
+      "identifier": "9788960773196 *(원서 9781593272203)*",
+      "sources": [
+        "linux",
+        "man-pages",
+        "libbpf",
+        "bcc",
+        "bpftrace",
+        "ostep-code",
+        "tlpi-dist"
+      ],
+      "standards": [
+        "ieee-1003-1-posix",
+        "ebpf-isa-rfc9669",
+        "iso-iec-9899-c"
+      ]
+    },
+    {
+      "number": "011",
+      "category": "컴퓨터 과학 기초",
+      "subcategory": "운영체제·시스템 프로그래밍",
+      "title": "TLPI 2",
+      "identifier": "9788960773202 *(원서 9781593272203)*",
+      "sources": [
+        "linux",
+        "man-pages",
+        "libbpf",
+        "bcc",
+        "bpftrace",
+        "ostep-code",
+        "tlpi-dist"
+      ],
+      "standards": [
+        "ieee-1003-1-posix",
+        "ebpf-isa-rfc9669",
+        "iso-iec-9899-c"
+      ]
+    },
+    {
+      "number": "012",
+      "category": "컴퓨터 과학 기초",
+      "subcategory": "운영체제·시스템 프로그래밍",
+      "title": "임베디드 레시피",
+      "identifier": "9791197497100",
+      "sources": [
+        "linux",
+        "man-pages",
+        "libbpf",
+        "bcc",
+        "bpftrace",
+        "ostep-code",
+        "tlpi-dist"
+      ],
+      "standards": [
+        "ieee-1003-1-posix",
+        "ebpf-isa-rfc9669",
+        "iso-iec-9899-c"
+      ]
+    },
+    {
+      "number": "013",
+      "category": "컴퓨터 과학 기초",
+      "subcategory": "운영체제·시스템 프로그래밍",
+      "title": "코드로 알아보는 ARM 리눅스 커널",
+      "identifier": "9791188621965",
+      "sources": [
+        "linux",
+        "man-pages",
+        "libbpf",
+        "bcc",
+        "bpftrace",
+        "ostep-code",
+        "tlpi-dist"
+      ],
+      "standards": [
+        "ieee-1003-1-posix",
+        "ebpf-isa-rfc9669",
+        "iso-iec-9899-c"
+      ]
+    },
+    {
+      "number": "014",
+      "category": "컴퓨터 과학 기초",
+      "subcategory": "네트워크·통신·멀티미디어",
+      "title": "HTTP 완벽 가이드",
+      "identifier": "9788966261208 *(원서 9781565925090)*",
+      "sources": [
+        "curl",
+        "nginx",
+        "openssl",
+        "linux"
+      ],
+      "standards": [
+        "rfc-9110-http",
+        "rfc-9113-http2",
+        "rfc-9114-http3",
+        "rfc-9293-tcp",
+        "rfc-8446-tls13",
+        "itu-t-multimedia"
+      ]
+    },
+    {
+      "number": "015",
+      "category": "컴퓨터 과학 기초",
+      "subcategory": "네트워크·통신·멀티미디어",
+      "title": "데이터통신과 네트워킹",
+      "identifier": "9788960550186 *(원서 9780072967753)*",
+      "sources": [
+        "curl",
+        "nginx",
+        "openssl",
+        "linux"
+      ],
+      "standards": [
+        "rfc-9110-http",
+        "rfc-9113-http2",
+        "rfc-9114-http3",
+        "rfc-9293-tcp",
+        "rfc-8446-tls13",
+        "itu-t-multimedia"
+      ]
+    },
+    {
+      "number": "016",
+      "category": "컴퓨터 과학 기초",
+      "subcategory": "네트워크·통신·멀티미디어",
+      "title": "디지털 멀티미디어",
+      "identifier": "9780470512166",
+      "sources": [
+        "curl",
+        "nginx",
+        "openssl",
+        "linux"
+      ],
+      "standards": [
+        "rfc-9110-http",
+        "rfc-9113-http2",
+        "rfc-9114-http3",
+        "rfc-9293-tcp",
+        "rfc-8446-tls13",
+        "itu-t-multimedia"
+      ]
+    },
+    {
+      "number": "017",
+      "category": "컴퓨터 과학 기초",
+      "subcategory": "네트워크·통신·멀티미디어",
+      "title": "통신이론",
+      "identifier": "9788993995862",
+      "sources": [
+        "curl",
+        "nginx",
+        "openssl",
+        "linux"
+      ],
+      "standards": [
+        "rfc-9110-http",
+        "rfc-9113-http2",
+        "rfc-9114-http3",
+        "rfc-9293-tcp",
+        "rfc-8446-tls13",
+        "itu-t-multimedia"
+      ]
+    },
+    {
+      "number": "018",
+      "category": "프로그래밍 언어",
+      "subcategory": "Java·JVM",
+      "title": "JAVA CONCURRENCY IN PRACTICE",
+      "identifier": "9780321349606",
+      "sources": [
+        "openjdk-jdk",
+        "junit5"
+      ],
+      "standards": [
+        "jls-jvms-se"
+      ]
+    },
+    {
+      "number": "019",
+      "category": "프로그래밍 언어",
+      "subcategory": "Java·JVM",
+      "title": "JVM 밑바닥까지 파헤치기",
+      "identifier": "9788966264476 *(종이/세트 9788966264414)*",
+      "sources": [
+        "openjdk-jdk",
+        "junit5"
+      ],
+      "standards": [
+        "jls-jvms-se"
+      ]
+    },
+    {
+      "number": "020",
+      "category": "프로그래밍 언어",
+      "subcategory": "Java·JVM",
+      "title": "Trouble shooting java",
+      "identifier": "9791193926376",
+      "sources": [
+        "openjdk-jdk",
+        "junit5"
+      ],
+      "standards": [
+        "jls-jvms-se"
+      ]
+    },
+    {
+      "number": "021",
+      "category": "프로그래밍 언어",
+      "subcategory": "Java·JVM",
+      "title": "모던 자바 동시성 프로그래밍",
+      "identifier": "9791124309049 *(종이/세트 9791124309025 · 원서 9781098165413)*",
+      "sources": [
+        "openjdk-jdk",
+        "junit5"
+      ],
+      "standards": [
+        "jls-jvms-se"
+      ]
+    },
+    {
+      "number": "022",
+      "category": "프로그래밍 언어",
+      "subcategory": "Java·JVM",
+      "title": "모던 자바 인 액션",
+      "identifier": "9791162242025",
+      "sources": [
+        "openjdk-jdk",
+        "junit5"
+      ],
+      "standards": [
+        "jls-jvms-se"
+      ]
+    },
+    {
+      "number": "023",
+      "category": "프로그래밍 언어",
+      "subcategory": "Java·JVM",
+      "title": "이펙티브 자바 3편",
+      "identifier": "9788966262281",
+      "sources": [
+        "openjdk-jdk",
+        "junit5"
+      ],
+      "standards": [
+        "jls-jvms-se"
+      ]
+    },
+    {
+      "number": "024",
+      "category": "프로그래밍 언어",
+      "subcategory": "Kotlin",
+      "title": "Atomic Kotlin",
+      "identifier": "9780981872551",
+      "sources": [
+        "kotlin",
+        "openjdk-jdk"
+      ],
+      "standards": [
+        "kotlin-lang-spec",
+        "jls-jvms-se"
+      ]
+    },
+    {
+      "number": "025",
+      "category": "프로그래밍 언어",
+      "subcategory": "Kotlin",
+      "title": "이펙티브 코틀린",
+      "identifier": "9788966263370",
+      "sources": [
+        "kotlin",
+        "openjdk-jdk"
+      ],
+      "standards": [
+        "kotlin-lang-spec",
+        "jls-jvms-se"
+      ]
+    },
+    {
+      "number": "026",
+      "category": "프로그래밍 언어",
+      "subcategory": "C·C++",
+      "title": "A Tour of C++",
+      "identifier": "9791161752679 *(원서 9780134997834)*",
+      "sources": [
+        "llvm-project",
+        "gcc",
+        "googletest",
+        "man-pages"
+      ],
+      "standards": [
+        "iso-iec-9899-c",
+        "iso-iec-14882-cpp",
+        "ieee-1003-1-posix"
+      ]
+    },
+    {
+      "number": "027",
+      "category": "프로그래밍 언어",
+      "subcategory": "C·C++",
+      "title": "C++ STL 프로그래밍",
+      "identifier": "9791161753119 *(원서 9781787120495)*",
+      "sources": [
+        "llvm-project",
+        "gcc",
+        "googletest",
+        "man-pages"
+      ],
+      "standards": [
+        "iso-iec-9899-c",
+        "iso-iec-14882-cpp",
+        "ieee-1003-1-posix"
+      ]
+    },
+    {
+      "number": "028",
+      "category": "프로그래밍 언어",
+      "subcategory": "C·C++",
+      "title": "고성능을위한씨피피",
+      "identifier": "9791161753911 *(원서 9781787120952)*",
+      "sources": [
+        "llvm-project",
+        "gcc",
+        "googletest",
+        "man-pages"
+      ],
+      "standards": [
+        "iso-iec-9899-c",
+        "iso-iec-14882-cpp",
+        "ieee-1003-1-posix"
+      ]
+    },
+    {
+      "number": "029",
+      "category": "프로그래밍 언어",
+      "subcategory": "C·C++",
+      "title": "실무자를 위한 C언어 100제",
+      "identifier": "9788956749242",
+      "sources": [
+        "llvm-project",
+        "gcc",
+        "googletest",
+        "man-pages"
+      ],
+      "standards": [
+        "iso-iec-9899-c",
+        "iso-iec-14882-cpp",
+        "ieee-1003-1-posix"
+      ]
+    },
+    {
+      "number": "030",
+      "category": "프로그래밍 언어",
+      "subcategory": "C·C++",
+      "title": "전문가를 위한 C",
+      "identifier": "9791169210348 *(원서 9781789343625)*",
+      "sources": [
+        "llvm-project",
+        "gcc",
+        "googletest",
+        "man-pages"
+      ],
+      "standards": [
+        "iso-iec-9899-c",
+        "iso-iec-14882-cpp",
+        "ieee-1003-1-posix"
+      ]
+    },
+    {
+      "number": "031",
+      "category": "프로그래밍 언어",
+      "subcategory": "C·C++",
+      "title": "전문가를 위한 C++",
+      "identifier": "9791162242087",
+      "sources": [
+        "llvm-project",
+        "gcc",
+        "googletest",
+        "man-pages"
+      ],
+      "standards": [
+        "iso-iec-9899-c",
+        "iso-iec-14882-cpp",
+        "ieee-1003-1-posix"
+      ]
+    },
+    {
+      "number": "032",
+      "category": "프로그래밍 언어",
+      "subcategory": "C·C++",
+      "title": "초보자를 위한 C언어 300제",
+      "identifier": "9788956747330",
+      "sources": [
+        "llvm-project",
+        "gcc",
+        "googletest",
+        "man-pages"
+      ],
+      "standards": [
+        "iso-iec-9899-c",
+        "iso-iec-14882-cpp",
+        "ieee-1003-1-posix"
+      ]
+    },
+    {
+      "number": "033",
+      "category": "프로그래밍 언어",
+      "subcategory": "Python",
+      "title": "flunt python",
+      "identifier": "9791169211772 *(원서 9781492056355)*",
+      "sources": [
+        "cpython",
+        "fluentpython-example-code-2e"
+      ],
+      "standards": [
+        "python-lang-ref"
+      ]
+    },
+    {
+      "number": "034",
+      "category": "프로그래밍 언어",
+      "subcategory": "Python",
+      "title": "초보자를 위한 파이썬 200제",
+      "identifier": "9788956747347",
+      "sources": [
+        "cpython",
+        "fluentpython-example-code-2e"
+      ],
+      "standards": [
+        "python-lang-ref"
+      ]
+    },
+    {
+      "number": "035",
+      "category": "프로그래밍 언어",
+      "subcategory": "JavaScript·TypeScript",
+      "title": "모던 자바 스크립트",
+      "identifier": "9791158392239",
+      "sources": [
+        "TypeScript",
+        "TypeScript-Website",
+        "TypeScript-Website-Localizations",
+        "react",
+        "react.dev",
+        "next.js"
+      ],
+      "standards": [
+        "ecma-262",
+        "typescript-handbook",
+        "w3c-html-web"
+      ]
+    },
+    {
+      "number": "036",
+      "category": "프로그래밍 언어",
+      "subcategory": "JavaScript·TypeScript",
+      "title": "이펙티브 타입스크립트",
+      "identifier": "9788966263134 *(원서 9781492053743)*",
+      "sources": [
+        "TypeScript",
+        "TypeScript-Website",
+        "TypeScript-Website-Localizations",
+        "react",
+        "react.dev",
+        "next.js"
+      ],
+      "standards": [
+        "ecma-262",
+        "typescript-handbook",
+        "w3c-html-web"
+      ]
+    },
+    {
+      "number": "037",
+      "category": "프로그래밍 언어",
+      "subcategory": "JavaScript·TypeScript",
+      "title": "코어 자바스크립트",
+      "identifier": "9791158391720",
+      "sources": [
+        "TypeScript",
+        "TypeScript-Website",
+        "TypeScript-Website-Localizations",
+        "react",
+        "react.dev",
+        "next.js"
+      ],
+      "standards": [
+        "ecma-262",
+        "typescript-handbook",
+        "w3c-html-web"
+      ]
+    },
+    {
+      "number": "038",
+      "category": "프로그래밍 언어",
+      "subcategory": "JavaScript·TypeScript",
+      "title": "타입스크립트 React Nextjs 로 배우는 실전 웹 애플리케이션 개발",
+      "identifier": "9791158394738 *(종이/세트 9791158394332)*",
+      "sources": [
+        "TypeScript",
+        "TypeScript-Website",
+        "TypeScript-Website-Localizations",
+        "react",
+        "react.dev",
+        "next.js"
+      ],
+      "standards": [
+        "ecma-262",
+        "typescript-handbook",
+        "w3c-html-web"
+      ]
+    },
+    {
+      "number": "039",
+      "category": "소프트웨어 설계·품질",
+      "subcategory": "클린 코드·리팩터링",
+      "title": "Code Complete 2",
+      "identifier": "9791158394035 *(종이/세트 9791158390600)*",
+      "sources": [
+        "openjdk-jdk",
+        "junit5",
+        "googletest"
+      ],
+      "standards": [
+        "iso-iec-25010",
+        "iso-iec-ieee-29148"
+      ]
+    },
+    {
+      "number": "040",
+      "category": "소프트웨어 설계·품질",
+      "subcategory": "클린 코드·리팩터링",
+      "title": "굳코드 배드코드",
+      "identifier": "9791191600896",
+      "sources": [
+        "openjdk-jdk",
+        "junit5",
+        "googletest"
+      ],
+      "standards": [
+        "iso-iec-25010",
+        "iso-iec-ieee-29148"
+      ]
+    },
+    {
+      "number": "041",
+      "category": "소프트웨어 설계·품질",
+      "subcategory": "클린 코드·리팩터링",
+      "title": "더 나은 프로그래머 되는법",
+      "identifier": "9791169212335",
+      "sources": [
+        "openjdk-jdk",
+        "junit5",
+        "googletest"
+      ],
+      "standards": [
+        "iso-iec-25010",
+        "iso-iec-ieee-29148"
+      ]
+    },
+    {
+      "number": "042",
+      "category": "소프트웨어 설계·품질",
+      "subcategory": "클린 코드·리팩터링",
+      "title": "레거시코드활용전략",
+      "identifier": "9791161752075",
+      "sources": [
+        "openjdk-jdk",
+        "junit5",
+        "googletest"
+      ],
+      "standards": [
+        "iso-iec-25010",
+        "iso-iec-ieee-29148"
+      ]
+    },
+    {
+      "number": "043",
+      "category": "소프트웨어 설계·품질",
+      "subcategory": "클린 코드·리팩터링",
+      "title": "리팩터링 2판",
+      "identifier": "9791162242742",
+      "sources": [
+        "openjdk-jdk",
+        "junit5",
+        "googletest"
+      ],
+      "standards": [
+        "iso-iec-25010",
+        "iso-iec-ieee-29148"
+      ]
+    },
+    {
+      "number": "044",
+      "category": "소프트웨어 설계·품질",
+      "subcategory": "클린 코드·리팩터링",
+      "title": "실용주의 프로그래머",
+      "identifier": "9788966263363",
+      "sources": [
+        "openjdk-jdk",
+        "junit5",
+        "googletest"
+      ],
+      "standards": [
+        "iso-iec-25010",
+        "iso-iec-ieee-29148"
+      ]
+    },
+    {
+      "number": "045",
+      "category": "소프트웨어 설계·품질",
+      "subcategory": "클린 코드·리팩터링",
+      "title": "읽기 쉬운 코드",
+      "identifier": "9791140709274 *(종이/세트 9791140708963)*",
+      "sources": [
+        "openjdk-jdk",
+        "junit5",
+        "googletest"
+      ],
+      "standards": [
+        "iso-iec-25010",
+        "iso-iec-ieee-29148"
+      ]
+    },
+    {
+      "number": "046",
+      "category": "소프트웨어 설계·품질",
+      "subcategory": "클린 코드·리팩터링",
+      "title": "자바로 배우는 리팩토링 입문",
+      "identifier": "9791160502855",
+      "sources": [
+        "openjdk-jdk",
+        "junit5",
+        "googletest"
+      ],
+      "standards": [
+        "iso-iec-25010",
+        "iso-iec-ieee-29148"
+      ]
+    },
+    {
+      "number": "047",
+      "category": "소프트웨어 설계·품질",
+      "subcategory": "클린 코드·리팩터링",
+      "title": "켄트 벡의 Tidy First",
+      "identifier": "9791169218139 *(종이/세트 9791169212427 · 원서 9781098151249)*",
+      "sources": [
+        "openjdk-jdk",
+        "junit5",
+        "googletest"
+      ],
+      "standards": [
+        "iso-iec-25010",
+        "iso-iec-ieee-29148"
+      ]
+    },
+    {
+      "number": "048",
+      "category": "소프트웨어 설계·품질",
+      "subcategory": "클린 코드·리팩터링",
+      "title": "클린 소프트웨어",
+      "identifier": "9791185890852",
+      "sources": [
+        "openjdk-jdk",
+        "junit5",
+        "googletest"
+      ],
+      "standards": [
+        "iso-iec-25010",
+        "iso-iec-ieee-29148"
+      ]
+    },
+    {
+      "number": "049",
+      "category": "소프트웨어 설계·품질",
+      "subcategory": "클린 코드·리팩터링",
+      "title": "패턴을 활용한 리팩토링",
+      "identifier": "9788991268920 *(원서 9780321213358)*",
+      "sources": [
+        "openjdk-jdk",
+        "junit5",
+        "googletest"
+      ],
+      "standards": [
+        "iso-iec-25010",
+        "iso-iec-ieee-29148"
+      ]
+    },
+    {
+      "number": "050",
+      "category": "소프트웨어 설계·품질",
+      "subcategory": "객체지향·디자인 패턴·DDD",
+      "title": "Design Patterns in Java",
+      "identifier": "Leanpub / KDP Digital Series",
+      "sources": [
+        "openjdk-jdk",
+        "spring-framework"
+      ],
+      "standards": [
+        "iso-iec-ieee-42010",
+        "iso-iec-25010"
+      ]
+    },
+    {
+      "number": "051",
+      "category": "소프트웨어 설계·품질",
+      "subcategory": "객체지향·디자인 패턴·DDD",
+      "title": "도메인 주도 개발 시작하기",
+      "identifier": "9791162245385",
+      "sources": [
+        "openjdk-jdk",
+        "spring-framework"
+      ],
+      "standards": [
+        "iso-iec-ieee-42010",
+        "iso-iec-25010"
+      ]
+    },
+    {
+      "number": "052",
+      "category": "소프트웨어 설계·품질",
+      "subcategory": "객체지향·디자인 패턴·DDD",
+      "title": "디자인 패턴의 아름다움",
+      "identifier": "9791192987521 *(종이/세트 9791192987101 · 원서 9787115584748)*",
+      "sources": [
+        "openjdk-jdk",
+        "spring-framework"
+      ],
+      "standards": [
+        "iso-iec-ieee-42010",
+        "iso-iec-25010"
+      ]
+    },
+    {
+      "number": "053",
+      "category": "소프트웨어 설계·품질",
+      "subcategory": "객체지향·디자인 패턴·DDD",
+      "title": "만들면서 배우는 클린아키텍처",
+      "identifier": "9791158392758",
+      "sources": [
+        "openjdk-jdk",
+        "spring-framework"
+      ],
+      "standards": [
+        "iso-iec-ieee-42010",
+        "iso-iec-25010"
+      ]
+    },
+    {
+      "number": "054",
+      "category": "소프트웨어 설계·품질",
+      "subcategory": "객체지향·디자인 패턴·DDD",
+      "title": "서비스 디자인 패턴",
+      "identifier": "9788960774797",
+      "sources": [
+        "openjdk-jdk",
+        "spring-framework"
+      ],
+      "standards": [
+        "iso-iec-ieee-42010",
+        "iso-iec-25010"
+      ]
+    },
+    {
+      "number": "055",
+      "category": "소프트웨어 설계·품질",
+      "subcategory": "객체지향·디자인 패턴·DDD",
+      "title": "엔터프라이즈 애플리케이션 아키텍처 패턴",
+      "identifier": "9791158390174",
+      "sources": [
+        "openjdk-jdk",
+        "spring-framework"
+      ],
+      "standards": [
+        "iso-iec-ieee-42010",
+        "iso-iec-25010"
+      ]
+    },
+    {
+      "number": "056",
+      "category": "소프트웨어 설계·품질",
+      "subcategory": "객체지향·디자인 패턴·DDD",
+      "title": "오브젝트",
+      "identifier": "9791158391409",
+      "sources": [
+        "openjdk-jdk",
+        "spring-framework"
+      ],
+      "standards": [
+        "iso-iec-ieee-42010",
+        "iso-iec-25010"
+      ]
+    },
+    {
+      "number": "057",
+      "category": "소프트웨어 설계·품질",
+      "subcategory": "객체지향·디자인 패턴·DDD",
+      "title": "자바 언어로 배우는 디자앤패턴",
+      "identifier": "9788931467505",
+      "sources": [
+        "openjdk-jdk",
+        "spring-framework"
+      ],
+      "standards": [
+        "iso-iec-ieee-42010",
+        "iso-iec-25010"
+      ]
+    },
+    {
+      "number": "058",
+      "category": "소프트웨어 설계·품질",
+      "subcategory": "소프트웨어 아키텍처·대규모 시스템",
+      "title": "Design Patterns for Cloud Native Application",
+      "identifier": "9791169216029 *(종이/세트 9791162245675 · 원서 9781492090717)*",
+      "sources": [
+        "graphql-spec",
+        "kafka",
+        "valkey",
+        "nginx",
+        "kubernetes"
+      ],
+      "standards": [
+        "iso-iec-ieee-42010",
+        "openapi-spec",
+        "graphql-spec",
+        "rfc-9110-http"
+      ]
+    },
+    {
+      "number": "059",
+      "category": "소프트웨어 설계·품질",
+      "subcategory": "소프트웨어 아키텍처·대규모 시스템",
+      "title": "Fundermentals of Software Architecture",
+      "identifier": "9791162246450 *(원서 9781492043454)*",
+      "sources": [
+        "graphql-spec",
+        "kafka",
+        "valkey",
+        "nginx",
+        "kubernetes"
+      ],
+      "standards": [
+        "iso-iec-ieee-42010",
+        "openapi-spec",
+        "graphql-spec",
+        "rfc-9110-http"
+      ]
+    },
+    {
+      "number": "060",
+      "category": "소프트웨어 설계·품질",
+      "subcategory": "소프트웨어 아키텍처·대규모 시스템",
+      "title": "The Art Of Scalability",
+      "identifier": "9780134032801",
+      "sources": [
+        "graphql-spec",
+        "kafka",
+        "valkey",
+        "nginx",
+        "kubernetes"
+      ],
+      "standards": [
+        "iso-iec-ieee-42010",
+        "openapi-spec",
+        "graphql-spec",
+        "rfc-9110-http"
+      ]
+    },
+    {
+      "number": "061",
+      "category": "소프트웨어 설계·품질",
+      "subcategory": "소프트웨어 아키텍처·대규모 시스템",
+      "title": "restful api",
+      "identifier": "9788966261635 *(원서 9781449358068)*",
+      "sources": [
+        "graphql-spec",
+        "kafka",
+        "valkey",
+        "nginx",
+        "kubernetes"
+      ],
+      "standards": [
+        "iso-iec-ieee-42010",
+        "openapi-spec",
+        "graphql-spec",
+        "rfc-9110-http"
+      ]
+    },
+    {
+      "number": "062",
+      "category": "소프트웨어 설계·품질",
+      "subcategory": "소프트웨어 아키텍처·대규모 시스템",
+      "title": "데이터 중심 어플리케이션 설계",
+      "identifier": "9791158390983 *(원서 9781449373320)*",
+      "sources": [
+        "graphql-spec",
+        "kafka",
+        "valkey",
+        "nginx",
+        "kubernetes"
+      ],
+      "standards": [
+        "iso-iec-ieee-42010",
+        "openapi-spec",
+        "graphql-spec",
+        "rfc-9110-http"
+      ]
+    },
+    {
+      "number": "063",
+      "category": "소프트웨어 설계·품질",
+      "subcategory": "소프트웨어 아키텍처·대규모 시스템",
+      "title": "모던 API 아키텍처 설계 전략",
+      "identifier": "9791124309001 *(종이/세트 9791189909994 · 원서 9781492090632)*",
+      "sources": [
+        "graphql-spec",
+        "kafka",
+        "valkey",
+        "nginx",
+        "kubernetes"
+      ],
+      "standards": [
+        "iso-iec-ieee-42010",
+        "openapi-spec",
+        "graphql-spec",
+        "rfc-9110-http"
+      ]
+    },
+    {
+      "number": "064",
+      "category": "소프트웨어 설계·품질",
+      "subcategory": "소프트웨어 아키텍처·대규모 시스템",
+      "title": "소프트웨어 아키텍처 The Hard Parts",
+      "identifier": "9791169216203 *(종이/세트 9791169210294 · 원서 9781492086895)*",
+      "sources": [
+        "graphql-spec",
+        "kafka",
+        "valkey",
+        "nginx",
+        "kubernetes"
+      ],
+      "standards": [
+        "iso-iec-ieee-42010",
+        "openapi-spec",
+        "graphql-spec",
+        "rfc-9110-http"
+      ]
+    },
+    {
+      "number": "065",
+      "category": "소프트웨어 설계·품질",
+      "subcategory": "소프트웨어 아키텍처·대규모 시스템",
+      "title": "웹 개발자를 위한 대규모 서비스를 지탱하는 기술",
+      "identifier": "9788994506128",
+      "sources": [
+        "graphql-spec",
+        "kafka",
+        "valkey",
+        "nginx",
+        "kubernetes"
+      ],
+      "standards": [
+        "iso-iec-ieee-42010",
+        "openapi-spec",
+        "graphql-spec",
+        "rfc-9110-http"
+      ]
+    },
+    {
+      "number": "066",
+      "category": "소프트웨어 설계·품질",
+      "subcategory": "소프트웨어 아키텍처·대규모 시스템",
+      "title": "웹 앱 api 개발을 위한 그래프큐엘",
+      "identifier": "9788966262533",
+      "sources": [
+        "graphql-spec",
+        "kafka",
+        "valkey",
+        "nginx",
+        "kubernetes"
+      ],
+      "standards": [
+        "iso-iec-ieee-42010",
+        "openapi-spec",
+        "graphql-spec",
+        "rfc-9110-http"
+      ]
+    },
+    {
+      "number": "067",
+      "category": "소프트웨어 설계·품질",
+      "subcategory": "테스트",
+      "title": "Apache Jmenter 오픈소스로 대용량 웹 서비스 성능 테스트하기",
+      "identifier": "9788968487231",
+      "sources": [
+        "junit5",
+        "jmeter",
+        "googletest"
+      ],
+      "standards": [
+        "iso-iec-25010",
+        "iso-iec-ieee-29148"
+      ]
+    },
+    {
+      "number": "068",
+      "category": "소프트웨어 설계·품질",
+      "subcategory": "테스트",
+      "title": "Junit In Action 3th",
+      "identifier": "9788966264483 *(종이/세트 9788966264407)*",
+      "sources": [
+        "junit5",
+        "jmeter",
+        "googletest"
+      ],
+      "standards": [
+        "iso-iec-25010",
+        "iso-iec-ieee-29148"
+      ]
+    },
+    {
+      "number": "069",
+      "category": "소프트웨어 설계·품질",
+      "subcategory": "테스트",
+      "title": "유닛 테스팅 단위 테스트",
+      "identifier": "9791161755748",
+      "sources": [
+        "junit5",
+        "jmeter",
+        "googletest"
+      ],
+      "standards": [
+        "iso-iec-25010",
+        "iso-iec-ieee-29148"
+      ]
+    },
+    {
+      "number": "070",
+      "category": "소프트웨어 설계·품질",
+      "subcategory": "테스트",
+      "title": "자바와 Junit을 활용한 실용주의 단위 테스트",
+      "identifier": "9791160508383",
+      "sources": [
+        "junit5",
+        "jmeter",
+        "googletest"
+      ],
+      "standards": [
+        "iso-iec-25010",
+        "iso-iec-ieee-29148"
+      ]
+    },
+    {
+      "number": "071",
+      "category": "소프트웨어 설계·품질",
+      "subcategory": "테스트",
+      "title": "테스트 주도 개발",
+      "identifier": "9788966261024 *(원서 9780321146533)*",
+      "sources": [
+        "junit5",
+        "jmeter",
+        "googletest"
+      ],
+      "standards": [
+        "iso-iec-25010",
+        "iso-iec-ieee-29148"
+      ]
+    },
+    {
+      "number": "072",
+      "category": "소프트웨어 설계·품질",
+      "subcategory": "프로젝트 관리",
+      "title": "PMBOK 8th",
+      "identifier": "9781628258295 *(종이/세트 9781628258301)*",
+      "sources": [
+        "git"
+      ],
+      "standards": [
+        "pmbok-pmi",
+        "iso-iec-ieee-29148"
+      ]
+    },
+    {
+      "number": "073",
+      "category": "소프트웨어 설계·품질",
+      "subcategory": "프로젝트 관리",
+      "title": "맨먼스미신",
+      "identifier": "9788966261321",
+      "sources": [
+        "git"
+      ],
+      "standards": [
+        "pmbok-pmi",
+        "iso-iec-ieee-29148"
+      ]
+    },
+    {
+      "number": "074",
+      "category": "웹·백엔드 프레임워크",
+      "subcategory": "Spring·JPA",
+      "title": "Java Persistence with Spring Data and Hibernate",
+      "identifier": "9781617299186",
+      "sources": [
+        "spring-boot",
+        "spring-framework",
+        "spring-security",
+        "spring-data-jpa",
+        "hibernate-orm",
+        "Pro-Spring-7"
+      ],
+      "standards": [
+        "jakarta-ee-spec",
+        "jls-jvms-se",
+        "rfc-6749-oauth2"
+      ]
+    },
+    {
+      "number": "075",
+      "category": "웹·백엔드 프레임워크",
+      "subcategory": "Spring·JPA",
+      "title": "Persistence Best Practice for Java Application",
+      "identifier": "9781837631278",
+      "sources": [
+        "spring-boot",
+        "spring-framework",
+        "spring-security",
+        "spring-data-jpa",
+        "hibernate-orm",
+        "Pro-Spring-7"
+      ],
+      "standards": [
+        "jakarta-ee-spec",
+        "jls-jvms-se",
+        "rfc-6749-oauth2"
+      ]
+    },
+    {
+      "number": "076",
+      "category": "웹·백엔드 프레임워크",
+      "subcategory": "Spring·JPA",
+      "title": "스프링 5 레시피 2",
+      "identifier": "9791162241035",
+      "sources": [
+        "spring-boot",
+        "spring-framework",
+        "spring-security",
+        "spring-data-jpa",
+        "hibernate-orm",
+        "Pro-Spring-7"
+      ],
+      "standards": [
+        "jakarta-ee-spec",
+        "jls-jvms-se",
+        "rfc-6749-oauth2"
+      ]
+    },
+    {
+      "number": "077",
+      "category": "웹·백엔드 프레임워크",
+      "subcategory": "Spring·JPA",
+      "title": "스프링 5레시피 1",
+      "identifier": "9791162241035",
+      "sources": [
+        "spring-boot",
+        "spring-framework",
+        "spring-security",
+        "spring-data-jpa",
+        "hibernate-orm",
+        "Pro-Spring-7"
+      ],
+      "standards": [
+        "jakarta-ee-spec",
+        "jls-jvms-se",
+        "rfc-6749-oauth2"
+      ]
+    },
+    {
+      "number": "078",
+      "category": "웹·백엔드 프레임워크",
+      "subcategory": "Spring·JPA",
+      "title": "스프링으로 하는 마이크로서비스 구축",
+      "identifier": "9791161754673 *(원서 9781789613476)*",
+      "sources": [
+        "spring-boot",
+        "spring-framework",
+        "spring-security",
+        "spring-data-jpa",
+        "hibernate-orm",
+        "Pro-Spring-7"
+      ],
+      "standards": [
+        "jakarta-ee-spec",
+        "jls-jvms-se",
+        "rfc-6749-oauth2"
+      ]
+    },
+    {
+      "number": "079",
+      "category": "웹·백엔드 프레임워크",
+      "subcategory": "Spring·JPA",
+      "title": "전문가를위한 스프링 5",
+      "identifier": "9791160508864",
+      "sources": [
+        "spring-boot",
+        "spring-framework",
+        "spring-security",
+        "spring-data-jpa",
+        "hibernate-orm",
+        "Pro-Spring-7"
+      ],
+      "standards": [
+        "jakarta-ee-spec",
+        "jls-jvms-se",
+        "rfc-6749-oauth2"
+      ]
+    },
+    {
+      "number": "080",
+      "category": "웹·백엔드 프레임워크",
+      "subcategory": "Spring·JPA",
+      "title": "짧고 굵게 배우는 JSP 웹 프로그래밍과 스프링 프레임워크",
+      "identifier": "9791156648024 *(종이/세트 9791156645573)*",
+      "sources": [
+        "spring-boot",
+        "spring-framework",
+        "spring-security",
+        "spring-data-jpa",
+        "hibernate-orm",
+        "Pro-Spring-7"
+      ],
+      "standards": [
+        "jakarta-ee-spec",
+        "jls-jvms-se",
+        "rfc-6749-oauth2"
+      ]
+    },
+    {
+      "number": "081",
+      "category": "웹·백엔드 프레임워크",
+      "subcategory": "Spring·JPA",
+      "title": "토비의 스프링 1",
+      "identifier": "9788960773417",
+      "sources": [
+        "spring-boot",
+        "spring-framework",
+        "spring-security",
+        "spring-data-jpa",
+        "hibernate-orm",
+        "Pro-Spring-7"
+      ],
+      "standards": [
+        "jakarta-ee-spec",
+        "jls-jvms-se",
+        "rfc-6749-oauth2"
+      ]
+    },
+    {
+      "number": "082",
+      "category": "웹·백엔드 프레임워크",
+      "subcategory": "Spring·JPA",
+      "title": "토비의 스프링 2",
+      "identifier": "9788960773424",
+      "sources": [
+        "spring-boot",
+        "spring-framework",
+        "spring-security",
+        "spring-data-jpa",
+        "hibernate-orm",
+        "Pro-Spring-7"
+      ],
+      "standards": [
+        "jakarta-ee-spec",
+        "jls-jvms-se",
+        "rfc-6749-oauth2"
+      ]
+    },
+    {
+      "number": "083",
+      "category": "웹·백엔드 프레임워크",
+      "subcategory": "Java 웹(JSP/서블릿)",
+      "title": "성낙현의 JSP 자바 웹 프로그래밍 2판",
+      "identifier": "9791191905328 *(종이/세트 9791191905311)*",
+      "sources": [
+        "tomcat",
+        "openjdk-jdk",
+        "spring-framework"
+      ],
+      "standards": [
+        "jakarta-ee-spec",
+        "rfc-9110-http"
+      ]
+    },
+    {
+      "number": "084",
+      "category": "웹·백엔드 프레임워크",
+      "subcategory": "Java 웹(JSP/서블릿)",
+      "title": "자바 웹 개발 워크북",
+      "identifier": "9788965403340",
+      "sources": [
+        "tomcat",
+        "openjdk-jdk",
+        "spring-framework"
+      ],
+      "standards": [
+        "jakarta-ee-spec",
+        "rfc-9110-http"
+      ]
+    },
+    {
+      "number": "085",
+      "category": "웹·백엔드 프레임워크",
+      "subcategory": "Java 웹(JSP/서블릿)",
+      "title": "자바 웹 프로그래밍 Next Step",
+      "identifier": "9788997924240",
+      "sources": [
+        "tomcat",
+        "openjdk-jdk",
+        "spring-framework"
+      ],
+      "standards": [
+        "jakarta-ee-spec",
+        "rfc-9110-http"
+      ]
+    },
+    {
+      "number": "086",
+      "category": "데이터베이스",
+      "subcategory": "SQL 활용",
+      "title": "sql cookbook",
+      "identifier": "9791162245125 *(원서 9781492077442)*",
+      "sources": [
+        "postgres",
+        "sqlite",
+        "sqlite-doc",
+        "sqlfluff"
+      ],
+      "standards": [
+        "iso-iec-9075-sql"
+      ]
+    },
+    {
+      "number": "087",
+      "category": "데이터베이스",
+      "subcategory": "SQL 활용",
+      "title": "sql안티패턴",
+      "identifier": "9788966260041",
+      "sources": [
+        "postgres",
+        "sqlite",
+        "sqlite-doc",
+        "sqlfluff"
+      ],
+      "standards": [
+        "iso-iec-9075-sql"
+      ]
+    },
+    {
+      "number": "088",
+      "category": "데이터베이스",
+      "subcategory": "SQL 활용",
+      "title": "데이터 분석을 위한 SQL 레시피",
+      "identifier": "9791162249673 *(종이/세트 9791162240601)*",
+      "sources": [
+        "postgres",
+        "sqlite",
+        "sqlite-doc",
+        "sqlfluff"
+      ],
+      "standards": [
+        "iso-iec-9075-sql"
+      ]
+    },
+    {
+      "number": "089",
+      "category": "데이터베이스",
+      "subcategory": "SQL 활용",
+      "title": "러닝sql",
+      "identifier": "9791162244074 *(원서 9781492057611)*",
+      "sources": [
+        "postgres",
+        "sqlite",
+        "sqlite-doc",
+        "sqlfluff"
+      ],
+      "standards": [
+        "iso-iec-9075-sql"
+      ]
+    },
+    {
+      "number": "090",
+      "category": "데이터베이스",
+      "subcategory": "SQL 활용",
+      "title": "실용 SQL",
+      "identifier": "9788931465952 *(원서 9781718501065)*",
+      "sources": [
+        "postgres",
+        "sqlite",
+        "sqlite-doc",
+        "sqlfluff"
+      ],
+      "standards": [
+        "iso-iec-9075-sql"
+      ]
+    },
+    {
+      "number": "091",
+      "category": "데이터베이스",
+      "subcategory": "SQL 튜닝·Oracle",
+      "title": "오라클 성능 고도화 원리와 해법 1 0",
+      "identifier": "9791191941043",
+      "sources": [
+        "postgres",
+        "mysql-server",
+        "sqlfluff"
+      ],
+      "standards": [
+        "iso-iec-9075-sql",
+        "oracle-db-docs"
+      ]
+    },
+    {
+      "number": "092",
+      "category": "데이터베이스",
+      "subcategory": "SQL 튜닝·Oracle",
+      "title": "오라클 성능 고도화 원리와 해법 1 1",
+      "identifier": "9791191941043",
+      "sources": [
+        "postgres",
+        "mysql-server",
+        "sqlfluff"
+      ],
+      "standards": [
+        "iso-iec-9075-sql",
+        "oracle-db-docs"
+      ]
+    },
+    {
+      "number": "093",
+      "category": "데이터베이스",
+      "subcategory": "SQL 튜닝·Oracle",
+      "title": "오라클 성능 고도화 원리와 해법 2 0",
+      "identifier": "9791191941050",
+      "sources": [
+        "postgres",
+        "mysql-server",
+        "sqlfluff"
+      ],
+      "standards": [
+        "iso-iec-9075-sql",
+        "oracle-db-docs"
+      ]
+    },
+    {
+      "number": "094",
+      "category": "데이터베이스",
+      "subcategory": "SQL 튜닝·Oracle",
+      "title": "오라클 성능 고도화 원리와 해법 2 1",
+      "identifier": "9791191941050",
+      "sources": [
+        "postgres",
+        "mysql-server",
+        "sqlfluff"
+      ],
+      "standards": [
+        "iso-iec-9075-sql",
+        "oracle-db-docs"
+      ]
+    },
+    {
+      "number": "095",
+      "category": "데이터베이스",
+      "subcategory": "SQL 튜닝·Oracle",
+      "title": "오라클 성능 고도화 원리와 해법 2 2",
+      "identifier": "9791191941050",
+      "sources": [
+        "postgres",
+        "mysql-server",
+        "sqlfluff"
+      ],
+      "standards": [
+        "iso-iec-9075-sql",
+        "oracle-db-docs"
+      ]
+    },
+    {
+      "number": "096",
+      "category": "데이터베이스",
+      "subcategory": "SQL 튜닝·Oracle",
+      "title": "친절한 SQL 튜닝",
+      "identifier": "9791196395704",
+      "sources": [
+        "postgres",
+        "mysql-server",
+        "sqlfluff"
+      ],
+      "standards": [
+        "iso-iec-9075-sql",
+        "oracle-db-docs"
+      ]
+    },
+    {
+      "number": "097",
+      "category": "데이터베이스",
+      "subcategory": "MySQL·MongoDB",
+      "title": "mysql8.0 1",
+      "identifier": "9791158392703",
+      "sources": [
+        "mysql-server",
+        "mongo"
+      ],
+      "standards": [
+        "iso-iec-9075-sql",
+        "json-schema"
+      ]
+    },
+    {
+      "number": "098",
+      "category": "데이터베이스",
+      "subcategory": "MySQL·MongoDB",
+      "title": "mysql8.0 2",
+      "identifier": "9791158392727",
+      "sources": [
+        "mysql-server",
+        "mongo"
+      ],
+      "standards": [
+        "iso-iec-9075-sql",
+        "json-schema"
+      ]
+    },
+    {
+      "number": "099",
+      "category": "데이터베이스",
+      "subcategory": "MySQL·MongoDB",
+      "title": "real mongoDB",
+      "identifier": "9791158390921",
+      "sources": [
+        "mysql-server",
+        "mongo"
+      ],
+      "standards": [
+        "iso-iec-9075-sql",
+        "json-schema"
+      ]
+    },
+    {
+      "number": "100",
+      "category": "데이터베이스",
+      "subcategory": "SQL 자격증(SQLP·SQLD)",
+      "title": "SQL 개발자 기출문제 핵심 500제",
+      "identifier": "9788931469165",
+      "sources": [
+        "postgres",
+        "mysql-server",
+        "sqlite",
+        "sqlfluff"
+      ],
+      "standards": [
+        "iso-iec-9075-sql",
+        "oracle-db-docs"
+      ]
+    },
+    {
+      "number": "101",
+      "category": "데이터베이스",
+      "subcategory": "SQL 자격증(SQLP·SQLD)",
+      "title": "sqlp1",
+      "identifier": "9791191941005",
+      "sources": [
+        "postgres",
+        "mysql-server",
+        "sqlite",
+        "sqlfluff"
+      ],
+      "standards": [
+        "iso-iec-9075-sql",
+        "oracle-db-docs"
+      ]
+    },
+    {
+      "number": "102",
+      "category": "데이터베이스",
+      "subcategory": "SQL 자격증(SQLP·SQLD)",
+      "title": "sqlp2",
+      "identifier": "9791191941012",
+      "sources": [
+        "postgres",
+        "mysql-server",
+        "sqlite",
+        "sqlfluff"
+      ],
+      "standards": [
+        "iso-iec-9075-sql",
+        "oracle-db-docs"
+      ]
+    },
+    {
+      "number": "103",
+      "category": "데이터베이스",
+      "subcategory": "SQL 자격증(SQLP·SQLD)",
+      "title": "sql전문가가이드",
+      "identifier": "9788988474860",
+      "sources": [
+        "postgres",
+        "mysql-server",
+        "sqlite",
+        "sqlfluff"
+      ],
+      "standards": [
+        "iso-iec-9075-sql",
+        "oracle-db-docs"
+      ]
+    },
+    {
+      "number": "104",
+      "category": "인프라·DevOps·클라우드",
+      "subcategory": "컨테이너·클라우드",
+      "title": "Cloud Native",
+      "identifier": "9791162247846 *(종이/세트 9791162243183 · 원서 9781492053828)*",
+      "sources": [
+        "kubernetes",
+        "kubernetes-website",
+        "moby",
+        "containerd",
+        "docker-docs",
+        "terraform",
+        "terraform-provider-aws",
+        "aws-cli"
+      ],
+      "standards": [
+        "oci-runtime-image-spec",
+        "cncf-k8s-api",
+        "aws-well-architected"
+      ]
+    },
+    {
+      "number": "105",
+      "category": "인프라·DevOps·클라우드",
+      "subcategory": "컨테이너·클라우드",
+      "title": "Docker Deep Dive",
+      "identifier": "9781916585256",
+      "sources": [
+        "kubernetes",
+        "kubernetes-website",
+        "moby",
+        "containerd",
+        "docker-docs",
+        "terraform",
+        "terraform-provider-aws",
+        "aws-cli"
+      ],
+      "standards": [
+        "oci-runtime-image-spec",
+        "cncf-k8s-api",
+        "aws-well-architected"
+      ]
+    },
+    {
+      "number": "106",
+      "category": "인프라·DevOps·클라우드",
+      "subcategory": "컨테이너·클라우드",
+      "title": "The Kubernetes book 2023 Edition",
+      "identifier": "9781916585003",
+      "sources": [
+        "kubernetes",
+        "kubernetes-website",
+        "moby",
+        "containerd",
+        "docker-docs",
+        "terraform",
+        "terraform-provider-aws",
+        "aws-cli"
+      ],
+      "standards": [
+        "oci-runtime-image-spec",
+        "cncf-k8s-api",
+        "aws-well-architected"
+      ]
+    },
+    {
+      "number": "107",
+      "category": "인프라·DevOps·클라우드",
+      "subcategory": "컨테이너·클라우드",
+      "title": "aws 비용 최적화",
+      "identifier": "9791169210058",
+      "sources": [
+        "kubernetes",
+        "kubernetes-website",
+        "moby",
+        "containerd",
+        "docker-docs",
+        "terraform",
+        "terraform-provider-aws",
+        "aws-cli"
+      ],
+      "standards": [
+        "oci-runtime-image-spec",
+        "cncf-k8s-api",
+        "aws-well-architected"
+      ]
+    },
+    {
+      "number": "108",
+      "category": "인프라·DevOps·클라우드",
+      "subcategory": "컨테이너·클라우드",
+      "title": "배워서 바로 쓰는 aws 14가지 패턴",
+      "identifier": "9791162242841",
+      "sources": [
+        "kubernetes",
+        "kubernetes-website",
+        "moby",
+        "containerd",
+        "docker-docs",
+        "terraform",
+        "terraform-provider-aws",
+        "aws-cli"
+      ],
+      "standards": [
+        "oci-runtime-image-spec",
+        "cncf-k8s-api",
+        "aws-well-architected"
+      ]
+    },
+    {
+      "number": "109",
+      "category": "인프라·DevOps·클라우드",
+      "subcategory": "DevOps·관찰 가능성·신뢰성",
+      "title": "Building Secuire And Reliable System",
+      "identifier": "9791162246337 *(종이/세트 9791162245033 · 원서 9781492083122)*",
+      "sources": [
+        "prometheus",
+        "opentelemetry-specification",
+        "terraform",
+        "terraform-provider-aws",
+        "libbpf"
+      ],
+      "standards": [
+        "opentelemetry-spec",
+        "openmetrics-spec",
+        "google-sre-book",
+        "aws-well-architected"
+      ]
+    },
+    {
+      "number": "110",
+      "category": "인프라·DevOps·클라우드",
+      "subcategory": "DevOps·관찰 가능성·신뢰성",
+      "title": "데브옵스 엔지니어를 위한 실전 관찰 가능성 엔지니어링",
+      "identifier": "9791169218245 *(종이/세트 9791169212519 · 원서 9781492076445)*",
+      "sources": [
+        "prometheus",
+        "opentelemetry-specification",
+        "terraform",
+        "terraform-provider-aws",
+        "libbpf"
+      ],
+      "standards": [
+        "opentelemetry-spec",
+        "openmetrics-spec",
+        "google-sre-book",
+        "aws-well-architected"
+      ]
+    },
+    {
+      "number": "111",
+      "category": "인프라·DevOps·클라우드",
+      "subcategory": "DevOps·관찰 가능성·신뢰성",
+      "title": "이펙티브 데브옵스 2nd",
+      "identifier": "9791161754536 *(원서 9781789539974)*",
+      "sources": [
+        "prometheus",
+        "opentelemetry-specification",
+        "terraform",
+        "terraform-provider-aws",
+        "libbpf"
+      ],
+      "standards": [
+        "opentelemetry-spec",
+        "openmetrics-spec",
+        "google-sre-book",
+        "aws-well-architected"
+      ]
+    },
+    {
+      "number": "112",
+      "category": "인프라·DevOps·클라우드",
+      "subcategory": "DevOps·관찰 가능성·신뢰성",
+      "title": "프로메테우스 오픈소스 모니터링 시스템",
+      "identifier": "9791189909086 *(종이/세트 9791189909079 · 원서 9781492034148)*",
+      "sources": [
+        "prometheus",
+        "opentelemetry-specification",
+        "terraform",
+        "terraform-provider-aws",
+        "libbpf"
+      ],
+      "standards": [
+        "opentelemetry-spec",
+        "openmetrics-spec",
+        "google-sre-book",
+        "aws-well-architected"
+      ]
+    },
+    {
+      "number": "113",
+      "category": "인프라·DevOps·클라우드",
+      "subcategory": "Linux·개발 도구(Vim·Git)",
+      "title": "Adventures with the Linux Command Line",
+      "identifier": "CC BY-NC-ND 3.0 US (First Internet Edition)",
+      "sources": [
+        "git",
+        "vim",
+        "neovim",
+        "man-pages",
+        "linux"
+      ],
+      "standards": [
+        "ieee-1003-1-posix"
+      ]
+    },
+    {
+      "number": "114",
+      "category": "인프라·DevOps·클라우드",
+      "subcategory": "Linux·개발 도구(Vim·Git)",
+      "title": "Efficient Linux at the Command Line",
+      "identifier": "9791140707454 *(원서 9781098113407)*",
+      "sources": [
+        "git",
+        "vim",
+        "neovim",
+        "man-pages",
+        "linux"
+      ],
+      "standards": [
+        "ieee-1003-1-posix"
+      ]
+    },
+    {
+      "number": "115",
+      "category": "인프라·DevOps·클라우드",
+      "subcategory": "Linux·개발 도구(Vim·Git)",
+      "title": "Git Ry",
+      "identifier": "RyPress Digital eBook (ASIN B009F7M8TC)",
+      "sources": [
+        "git",
+        "vim",
+        "neovim",
+        "man-pages",
+        "linux"
+      ],
+      "standards": [
+        "ieee-1003-1-posix"
+      ]
+    },
+    {
+      "number": "116",
+      "category": "인프라·DevOps·클라우드",
+      "subcategory": "Linux·개발 도구(Vim·Git)",
+      "title": "Practical Vim Second Edition",
+      "identifier": "9781680501278",
+      "sources": [
+        "git",
+        "vim",
+        "neovim",
+        "man-pages",
+        "linux"
+      ],
+      "standards": [
+        "ieee-1003-1-posix"
+      ]
+    },
+    {
+      "number": "117",
+      "category": "인프라·DevOps·클라우드",
+      "subcategory": "Linux·개발 도구(Vim·Git)",
+      "title": "Pro GIt 공식문서Pdf로 대체할것",
+      "identifier": "9781484200773 *(종이/세트 9781484200766)*",
+      "sources": [
+        "git",
+        "vim",
+        "neovim",
+        "man-pages",
+        "linux"
+      ],
+      "standards": [
+        "ieee-1003-1-posix"
+      ]
+    },
+    {
+      "number": "118",
+      "category": "AI·데이터 과학",
+      "subcategory": "머신러닝·딥러닝 이론",
+      "title": "Deep Learning from Scratch 3",
+      "identifier": "9791162243596",
+      "sources": [
+        "pytorch",
+        "numpy",
+        "deep-learning-from-scratch",
+        "deep-learning-from-scratch-3"
+      ],
+      "standards": [
+        "pytorch-docs",
+        "ieee-754"
+      ]
+    },
+    {
+      "number": "119",
+      "category": "AI·데이터 과학",
+      "subcategory": "머신러닝·딥러닝 이론",
+      "title": "Deep Learning from scratch",
+      "identifier": "9788968484636",
+      "sources": [
+        "pytorch",
+        "numpy",
+        "deep-learning-from-scratch",
+        "deep-learning-from-scratch-3"
+      ],
+      "standards": [
+        "pytorch-docs",
+        "ieee-754"
+      ]
+    },
+    {
+      "number": "120",
+      "category": "AI·데이터 과학",
+      "subcategory": "머신러닝·딥러닝 이론",
+      "title": "기계 학습을 다시 묻다",
+      "identifier": "9788966263356 *(종이/세트 9788966263264)*",
+      "sources": [
+        "pytorch",
+        "numpy",
+        "deep-learning-from-scratch",
+        "deep-learning-from-scratch-3"
+      ],
+      "standards": [
+        "pytorch-docs",
+        "ieee-754"
+      ]
+    },
+    {
+      "number": "121",
+      "category": "AI·데이터 과학",
+      "subcategory": "머신러닝·딥러닝 이론",
+      "title": "심층학습",
+      "identifier": "9791188621422",
+      "sources": [
+        "pytorch",
+        "numpy",
+        "deep-learning-from-scratch",
+        "deep-learning-from-scratch-3"
+      ],
+      "standards": [
+        "pytorch-docs",
+        "ieee-754"
+      ]
+    },
+    {
+      "number": "122",
+      "category": "AI·데이터 과학",
+      "subcategory": "머신러닝·딥러닝 이론",
+      "title": "인공지능 개론",
+      "identifier": "9788998756451",
+      "sources": [
+        "pytorch",
+        "numpy",
+        "deep-learning-from-scratch",
+        "deep-learning-from-scratch-3"
+      ],
+      "standards": [
+        "pytorch-docs",
+        "ieee-754"
+      ]
+    },
+    {
+      "number": "123",
+      "category": "AI·데이터 과학",
+      "subcategory": "머신러닝·딥러닝 이론",
+      "title": "지능에 관하여",
+      "identifier": "9791190314015 *(종이/세트 9791190314008)*",
+      "sources": [
+        "pytorch",
+        "numpy",
+        "deep-learning-from-scratch",
+        "deep-learning-from-scratch-3"
+      ],
+      "standards": [
+        "pytorch-docs",
+        "ieee-754"
+      ]
+    },
+    {
+      "number": "124",
+      "category": "AI·데이터 과학",
+      "subcategory": "LLM·NLP·AI 도구",
+      "title": "10가지 프로젝트로 완료하는 트랜스포머",
+      "identifier": "9791193083277",
+      "sources": [
+        "transformers",
+        "pytorch",
+        "LLMs-from-scratch",
+        "claude-code"
+      ],
+      "standards": [
+        "huggingface-docs",
+        "pytorch-docs",
+        "anthropic-claude-code-docs"
+      ]
+    },
+    {
+      "number": "125",
+      "category": "AI·데이터 과학",
+      "subcategory": "LLM·NLP·AI 도구",
+      "title": "Build a Large Language Model",
+      "identifier": "9781633437166",
+      "sources": [
+        "transformers",
+        "pytorch",
+        "LLMs-from-scratch",
+        "claude-code"
+      ],
+      "standards": [
+        "huggingface-docs",
+        "pytorch-docs",
+        "anthropic-claude-code-docs"
+      ]
+    },
+    {
+      "number": "126",
+      "category": "AI·데이터 과학",
+      "subcategory": "LLM·NLP·AI 도구",
+      "title": "LLM을 활용한 실전 AI 애플리케이션 개발",
+      "identifier": "9791189909703",
+      "sources": [
+        "transformers",
+        "pytorch",
+        "LLMs-from-scratch",
+        "claude-code"
+      ],
+      "standards": [
+        "huggingface-docs",
+        "pytorch-docs",
+        "anthropic-claude-code-docs"
+      ]
+    },
+    {
+      "number": "127",
+      "category": "AI·데이터 과학",
+      "subcategory": "LLM·NLP·AI 도구",
+      "title": "클로드 코드 제대로 시작하기",
+      "identifier": "9791140720309 *(종이/세트 9791140719914)*",
+      "sources": [
+        "transformers",
+        "pytorch",
+        "LLMs-from-scratch",
+        "claude-code"
+      ],
+      "standards": [
+        "huggingface-docs",
+        "pytorch-docs",
+        "anthropic-claude-code-docs"
+      ]
+    },
+    {
+      "number": "128",
+      "category": "AI·데이터 과학",
+      "subcategory": "LLM·NLP·AI 도구",
+      "title": "트랜스포머를 활용한 자연어 처리",
+      "identifier": "9791169216517 *(종이/세트 9791169210508 · 원서 9781098103248)*",
+      "sources": [
+        "transformers",
+        "pytorch",
+        "LLMs-from-scratch",
+        "claude-code"
+      ],
+      "standards": [
+        "huggingface-docs",
+        "pytorch-docs",
+        "anthropic-claude-code-docs"
+      ]
+    },
+    {
+      "number": "129",
+      "category": "AI·데이터 과학",
+      "subcategory": "데이터 분석·추천·검색",
+      "title": "A/B 테스트",
+      "identifier": "9791161755700",
+      "sources": [
+        "scikit-learn",
+        "pandas",
+        "pandas-docs",
+        "numpy",
+        "scipy",
+        "statsmodels",
+        "lucene"
+      ],
+      "standards": [
+        "stanford-ir-book",
+        "python-lang-ref"
+      ]
+    },
+    {
+      "number": "130",
+      "category": "AI·데이터 과학",
+      "subcategory": "데이터 분석·추천·검색",
+      "title": "An Introduction to Information Retrieval",
+      "identifier": "9780521865715 *(종이/세트 9780511410802)*",
+      "sources": [
+        "scikit-learn",
+        "pandas",
+        "pandas-docs",
+        "numpy",
+        "scipy",
+        "statsmodels",
+        "lucene"
+      ],
+      "standards": [
+        "stanford-ir-book",
+        "python-lang-ref"
+      ]
+    },
+    {
+      "number": "131",
+      "category": "AI·데이터 과학",
+      "subcategory": "데이터 분석·추천·검색",
+      "title": "Doing Data Science",
+      "identifier": "9788968481352 *(원서 9781449358655)*",
+      "sources": [
+        "scikit-learn",
+        "pandas",
+        "pandas-docs",
+        "numpy",
+        "scipy",
+        "statsmodels",
+        "lucene"
+      ],
+      "standards": [
+        "stanford-ir-book",
+        "python-lang-ref"
+      ]
+    },
+    {
+      "number": "132",
+      "category": "AI·데이터 과학",
+      "subcategory": "데이터 분석·추천·검색",
+      "title": "추천 시스템 입문",
+      "identifier": "9791169216760 *(종이/세트 9791169210980)*",
+      "sources": [
+        "scikit-learn",
+        "pandas",
+        "pandas-docs",
+        "numpy",
+        "scipy",
+        "statsmodels",
+        "lucene"
+      ],
+      "standards": [
+        "stanford-ir-book",
+        "python-lang-ref"
+      ]
+    },
+    {
+      "number": "133",
+      "category": "AI·데이터 과학",
+      "subcategory": "데이터 분석·추천·검색",
+      "title": "통계와 머신러닝 파이썬 코드북",
+      "identifier": "9791198276315 *(종이/세트 9791198276308)*",
+      "sources": [
+        "scikit-learn",
+        "pandas",
+        "pandas-docs",
+        "numpy",
+        "scipy",
+        "statsmodels",
+        "lucene"
+      ],
+      "standards": [
+        "stanford-ir-book",
+        "python-lang-ref"
+      ]
+    },
+    {
+      "number": "134",
+      "category": "AI·데이터 과학",
+      "subcategory": "데이터 분석·추천·검색",
+      "title": "파이썬 머신러닝 완벽가이드",
+      "identifier": "9791158391928",
+      "sources": [
+        "scikit-learn",
+        "pandas",
+        "pandas-docs",
+        "numpy",
+        "scipy",
+        "statsmodels",
+        "lucene"
+      ],
+      "standards": [
+        "stanford-ir-book",
+        "python-lang-ref"
+      ]
+    },
+    {
+      "number": "135",
+      "category": "AI·데이터 과학",
+      "subcategory": "데이터 자격증(ADP·빅분기)",
+      "title": "ADP 필기 데이터 분석 전문가",
+      "identifier": "9791193672297",
+      "sources": [
+        "pandas",
+        "scikit-learn",
+        "scipy",
+        "statsmodels",
+        "numpy"
+      ],
+      "standards": [
+        "python-lang-ref",
+        "nist-dlmf"
+      ]
+    },
+    {
+      "number": "136",
+      "category": "AI·데이터 과학",
+      "subcategory": "데이터 자격증(ADP·빅분기)",
+      "title": "빅데이터분석기사 실기 파이썬",
+      "identifier": "9788931467680",
+      "sources": [
+        "pandas",
+        "scikit-learn",
+        "scipy",
+        "statsmodels",
+        "numpy"
+      ],
+      "standards": [
+        "python-lang-ref",
+        "nist-dlmf"
+      ]
+    },
+    {
+      "number": "137",
+      "category": "AI·데이터 과학",
+      "subcategory": "데이터 자격증(ADP·빅분기)",
+      "title": "파이썬 한권으로 끝내기 ADP 빅분기 실기대비",
+      "identifier": "9791138349185",
+      "sources": [
+        "pandas",
+        "scikit-learn",
+        "scipy",
+        "statsmodels",
+        "numpy"
+      ],
+      "standards": [
+        "python-lang-ref",
+        "nist-dlmf"
+      ]
+    },
+    {
+      "number": "138",
+      "category": "수학",
+      "subcategory": "이산수학·논리·증명",
+      "title": "How to prove it",
+      "identifier": "9781108439534 *(종이/세트 9781108424189)*",
+      "sources": [
+        "sympy",
+        "cpython"
+      ],
+      "standards": [
+        "nist-dlmf"
+      ]
+    },
+    {
+      "number": "139",
+      "category": "수학",
+      "subcategory": "이산수학·논리·증명",
+      "title": "Proof",
+      "identifier": "9798595265973",
+      "sources": [
+        "sympy",
+        "cpython"
+      ],
+      "standards": [
+        "nist-dlmf"
+      ]
+    },
+    {
+      "number": "140",
+      "category": "수학",
+      "subcategory": "이산수학·논리·증명",
+      "title": "수리 논리학 입문",
+      "identifier": "9791196120375",
+      "sources": [
+        "sympy",
+        "cpython"
+      ],
+      "standards": [
+        "nist-dlmf"
+      ]
+    },
+    {
+      "number": "141",
+      "category": "수학",
+      "subcategory": "이산수학·논리·증명",
+      "title": "이산수학",
+      "identifier": "9781260091991",
+      "sources": [
+        "sympy",
+        "cpython"
+      ],
+      "standards": [
+        "nist-dlmf"
+      ]
+    },
+    {
+      "number": "142",
+      "category": "수학",
+      "subcategory": "해석학·위상수학",
+      "title": "Principle of Topology",
+      "identifier": "9791156647218 *(원서 9780030128134)*",
+      "sources": [
+        "sympy",
+        "scipy"
+      ],
+      "standards": [
+        "nist-dlmf"
+      ]
+    },
+    {
+      "number": "143",
+      "category": "수학",
+      "subcategory": "해석학·위상수학",
+      "title": "real analysis",
+      "identifier": "9781077254541",
+      "sources": [
+        "sympy",
+        "scipy"
+      ],
+      "standards": [
+        "nist-dlmf"
+      ]
+    },
+    {
+      "number": "144",
+      "category": "수학",
+      "subcategory": "선형대수",
+      "title": "개발자를 위한 실전 선형대수학",
+      "identifier": "9791169217286 *(종이/세트 9791169211451 · 원서 9781098120610)*",
+      "sources": [
+        "numpy",
+        "scipy",
+        "sympy"
+      ],
+      "standards": [
+        "nist-dlmf",
+        "ieee-754"
+      ]
+    },
+    {
+      "number": "145",
+      "category": "수학",
+      "subcategory": "선형대수",
+      "title": "프리드버그 선형대수학",
+      "identifier": "9791156647737 *(종이/세트 9791156644910)*",
+      "sources": [
+        "numpy",
+        "scipy",
+        "sympy"
+      ],
+      "standards": [
+        "nist-dlmf",
+        "ieee-754"
+      ]
+    },
+    {
+      "number": "146",
+      "category": "수학",
+      "subcategory": "공업수학·수치해석",
+      "title": "공업수학 1",
+      "identifier": "9788971292440 *(종이/세트 9788971292457)*",
+      "sources": [
+        "scipy",
+        "numpy",
+        "sympy"
+      ],
+      "standards": [
+        "ieee-754",
+        "nist-dlmf"
+      ]
+    },
+    {
+      "number": "147",
+      "category": "수학",
+      "subcategory": "공업수학·수치해석",
+      "title": "공업수학 2",
+      "identifier": "9788971292488 *(종이/세트 9788971292457)*",
+      "sources": [
+        "scipy",
+        "numpy",
+        "sympy"
+      ],
+      "standards": [
+        "ieee-754",
+        "nist-dlmf"
+      ]
+    },
+    {
+      "number": "148",
+      "category": "수학",
+      "subcategory": "공업수학·수치해석",
+      "title": "공업수학 해설",
+      "identifier": "9788971292433",
+      "sources": [
+        "scipy",
+        "numpy",
+        "sympy"
+      ],
+      "standards": [
+        "ieee-754",
+        "nist-dlmf"
+      ]
+    },
+    {
+      "number": "149",
+      "category": "수학",
+      "subcategory": "공업수학·수치해석",
+      "title": "수치해석",
+      "identifier": "9788956671581",
+      "sources": [
+        "scipy",
+        "numpy",
+        "sympy"
+      ],
+      "standards": [
+        "ieee-754",
+        "nist-dlmf"
+      ]
+    },
+    {
+      "number": "150",
+      "category": "수학",
+      "subcategory": "통계학",
+      "title": "수리통계학",
+      "identifier": "9791186378366",
+      "sources": [
+        "statsmodels",
+        "scipy",
+        "numpy"
+      ],
+      "standards": [
+        "nist-dlmf"
+      ]
+    },
+    {
+      "number": "151",
+      "category": "기술 면접·코딩 테스트",
+      "subcategory": "면접 문제집",
+      "title": "100 Interview Questions Data Structures and Algorithms",
+      "identifier": "Leanpub / KDP Digital Series",
+      "sources": [
+        "openjdk-jdk",
+        "spring-boot",
+        "hibernate-orm",
+        "kafka",
+        "valkey"
+      ],
+      "standards": [
+        "jls-jvms-se",
+        "iso-iec-ieee-42010",
+        "iso-iec-9075-sql"
+      ]
+    },
+    {
+      "number": "152",
+      "category": "기술 면접·코딩 테스트",
+      "subcategory": "면접 문제집",
+      "title": "100 Interview Questions Java Collections",
+      "identifier": "Leanpub / KDP Digital Series",
+      "sources": [
+        "openjdk-jdk",
+        "spring-boot",
+        "hibernate-orm",
+        "kafka",
+        "valkey"
+      ],
+      "standards": [
+        "jls-jvms-se",
+        "iso-iec-ieee-42010",
+        "iso-iec-9075-sql"
+      ]
+    },
+    {
+      "number": "153",
+      "category": "기술 면접·코딩 테스트",
+      "subcategory": "면접 문제집",
+      "title": "100 Interview Questions Java Spring Framework",
+      "identifier": "Leanpub / KDP Digital Series",
+      "sources": [
+        "openjdk-jdk",
+        "spring-boot",
+        "hibernate-orm",
+        "kafka",
+        "valkey"
+      ],
+      "standards": [
+        "jls-jvms-se",
+        "iso-iec-ieee-42010",
+        "iso-iec-9075-sql"
+      ]
+    },
+    {
+      "number": "154",
+      "category": "기술 면접·코딩 테스트",
+      "subcategory": "면접 문제집",
+      "title": "100 Interview Questions Software Engineer",
+      "identifier": "Leanpub / KDP Digital Series",
+      "sources": [
+        "openjdk-jdk",
+        "spring-boot",
+        "hibernate-orm",
+        "kafka",
+        "valkey"
+      ],
+      "standards": [
+        "jls-jvms-se",
+        "iso-iec-ieee-42010",
+        "iso-iec-9075-sql"
+      ]
+    },
+    {
+      "number": "155",
+      "category": "기술 면접·코딩 테스트",
+      "subcategory": "면접 문제집",
+      "title": "100 Interview Questions Spring Boot And Hibernate",
+      "identifier": "Leanpub / KDP Digital Series",
+      "sources": [
+        "openjdk-jdk",
+        "spring-boot",
+        "hibernate-orm",
+        "kafka",
+        "valkey"
+      ],
+      "standards": [
+        "jls-jvms-se",
+        "iso-iec-ieee-42010",
+        "iso-iec-9075-sql"
+      ]
+    },
+    {
+      "number": "156",
+      "category": "기술 면접·코딩 테스트",
+      "subcategory": "면접 문제집",
+      "title": "100 interview Questions Java JDBC",
+      "identifier": "Leanpub / KDP Digital Series",
+      "sources": [
+        "openjdk-jdk",
+        "spring-boot",
+        "hibernate-orm",
+        "kafka",
+        "valkey"
+      ],
+      "standards": [
+        "jls-jvms-se",
+        "iso-iec-ieee-42010",
+        "iso-iec-9075-sql"
+      ]
+    },
+    {
+      "number": "157",
+      "category": "기술 면접·코딩 테스트",
+      "subcategory": "면접 문제집",
+      "title": "System Design Interview",
+      "identifier": "9798664653403",
+      "sources": [
+        "openjdk-jdk",
+        "spring-boot",
+        "hibernate-orm",
+        "kafka",
+        "valkey"
+      ],
+      "standards": [
+        "jls-jvms-se",
+        "iso-iec-ieee-42010",
+        "iso-iec-9075-sql"
+      ]
+    },
+    {
+      "number": "158",
+      "category": "기술 면접·코딩 테스트",
+      "subcategory": "면접 문제집",
+      "title": "기술 면접 대비 CS전공 핵심요약집",
+      "identifier": "9791140706242 *(종이/세트 9791140706129)*",
+      "sources": [
+        "openjdk-jdk",
+        "spring-boot",
+        "hibernate-orm",
+        "kafka",
+        "valkey"
+      ],
+      "standards": [
+        "jls-jvms-se",
+        "iso-iec-ieee-42010",
+        "iso-iec-9075-sql"
+      ]
+    },
+    {
+      "number": "159",
+      "category": "기술 면접·코딩 테스트",
+      "subcategory": "코딩 테스트",
+      "title": "95가지 파이썬 알고리즘 인터뷰",
+      "identifier": "9791189909215 *(종이/세트 9791189909178)*",
+      "sources": [
+        "cpython",
+        "openjdk-jdk",
+        "llvm-project"
+      ],
+      "standards": [
+        "python-lang-ref",
+        "jls-jvms-se",
+        "iso-iec-14882-cpp"
+      ]
+    },
+    {
+      "number": "160",
+      "category": "기술 면접·코딩 테스트",
+      "subcategory": "코딩 테스트",
+      "title": "Ace the Coding Interview",
+      "identifier": "Leanpub / KDP Digital Series",
+      "sources": [
+        "cpython",
+        "openjdk-jdk",
+        "llvm-project"
+      ],
+      "standards": [
+        "python-lang-ref",
+        "jls-jvms-se",
+        "iso-iec-14882-cpp"
+      ]
+    },
+    {
+      "number": "161",
+      "category": "기술 면접·코딩 테스트",
+      "subcategory": "코딩 테스트",
+      "title": "Java Coding Interview 262문제",
+      "identifier": "9788966263196",
+      "sources": [
+        "cpython",
+        "openjdk-jdk",
+        "llvm-project"
+      ],
+      "standards": [
+        "python-lang-ref",
+        "jls-jvms-se",
+        "iso-iec-14882-cpp"
+      ]
+    },
+    {
+      "number": "162",
+      "category": "기술 면접·코딩 테스트",
+      "subcategory": "코딩 테스트",
+      "title": "cracking the coding interview",
+      "identifier": "9780984782857",
+      "sources": [
+        "cpython",
+        "openjdk-jdk",
+        "llvm-project"
+      ],
+      "standards": [
+        "python-lang-ref",
+        "jls-jvms-se",
+        "iso-iec-14882-cpp"
+      ]
+    },
+    {
+      "number": "163",
+      "category": "기술 면접·코딩 테스트",
+      "subcategory": "코딩 테스트",
+      "title": "프로그래머스 코딩테스트 문제 풀이 전략 자바편",
+      "identifier": "9791140703746 *(종이/세트 9791140702916)*",
+      "sources": [
+        "cpython",
+        "openjdk-jdk",
+        "llvm-project"
+      ],
+      "standards": [
+        "python-lang-ref",
+        "jls-jvms-se",
+        "iso-iec-14882-cpp"
+      ]
+    },
+    {
+      "number": "164",
+      "category": "IT 자격증",
+      "subcategory": "정보보안기사",
+      "title": "정보 보안 기사 요약집 용어",
+      "identifier": "9791162193396",
+      "sources": [
+        "openssl",
+        "linux",
+        "nginx"
+      ],
+      "standards": [
+        "owasp-asvs-top10",
+        "nist-sp-800-53",
+        "fips-197-aes",
+        "kisa-isms-p",
+        "rfc-8446-tls13"
+      ]
+    },
+    {
+      "number": "165",
+      "category": "IT 자격증",
+      "subcategory": "정보보안기사",
+      "title": "정보 보안 기사 필기 이론편",
+      "identifier": "9791162193396",
+      "sources": [
+        "openssl",
+        "linux",
+        "nginx"
+      ],
+      "standards": [
+        "owasp-asvs-top10",
+        "nist-sp-800-53",
+        "fips-197-aes",
+        "kisa-isms-p",
+        "rfc-8446-tls13"
+      ]
+    },
+    {
+      "number": "166",
+      "category": "IT 자격증",
+      "subcategory": "정보보안기사",
+      "title": "정보 보안 기사 필기 이론편 02",
+      "identifier": "9791162193396",
+      "sources": [
+        "openssl",
+        "linux",
+        "nginx"
+      ],
+      "standards": [
+        "owasp-asvs-top10",
+        "nist-sp-800-53",
+        "fips-197-aes",
+        "kisa-isms-p",
+        "rfc-8446-tls13"
+      ]
+    },
+    {
+      "number": "167",
+      "category": "IT 자격증",
+      "subcategory": "정보보안기사",
+      "title": "정보 보안 기사 핵심기출 1200",
+      "identifier": "9791162193396",
+      "sources": [
+        "openssl",
+        "linux",
+        "nginx"
+      ],
+      "standards": [
+        "owasp-asvs-top10",
+        "nist-sp-800-53",
+        "fips-197-aes",
+        "kisa-isms-p",
+        "rfc-8446-tls13"
+      ]
+    },
+    {
+      "number": "168",
+      "category": "IT 자격증",
+      "subcategory": "리눅스마스터",
+      "title": "리눅스마스터1급2권문제집",
+      "identifier": "9788931468359",
+      "sources": [
+        "linux",
+        "man-pages",
+        "nginx",
+        "openssl"
+      ],
+      "standards": [
+        "ieee-1003-1-posix",
+        "rfc-9293-tcp"
+      ]
+    },
+    {
+      "number": "169",
+      "category": "IT 자격증",
+      "subcategory": "리눅스마스터",
+      "title": "리마1급기본서이론서",
+      "identifier": "9788931468359",
+      "sources": [
+        "linux",
+        "man-pages",
+        "nginx",
+        "openssl"
+      ],
+      "standards": [
+        "ieee-1003-1-posix",
+        "rfc-9293-tcp"
+      ]
+    },
+    {
+      "number": "170",
+      "category": "IT 자격증",
+      "subcategory": "컴퓨터일반·컴활",
+      "title": "박미진 컴퓨터 일반",
+      "identifier": "9791193823279",
+      "sources": [
+        "sqlite",
+        "cpython",
+        "linux"
+      ],
+      "standards": [
+        "ieee-754",
+        "iso-iec-9075-sql"
+      ]
+    },
+    {
+      "number": "171",
+      "category": "IT 자격증",
+      "subcategory": "컴퓨터일반·컴활",
+      "title": "컴퓨터 활용 능력 1급",
+      "identifier": "9791140715176",
+      "sources": [
+        "sqlite",
+        "cpython",
+        "linux"
+      ],
+      "standards": [
+        "ieee-754",
+        "iso-iec-9075-sql"
+      ]
+    },
+    {
+      "number": "172",
+      "category": "부동산·감정평가·법",
+      "subcategory": "감정평가사",
+      "title": "감정평가사2차감정평가실무",
+      "identifier": "9791138378178",
+      "sources": [
+        "catala"
+      ],
+      "standards": [
+        "korea-appraisal-kab",
+        "korea-law-moleg"
+      ]
+    },
+    {
+      "number": "173",
+      "category": "부동산·감정평가·법",
+      "subcategory": "감정평가사",
+      "title": "감정평가사2차기본문제1권",
+      "identifier": "9791169878616 *(종이/세트 9791169878609)*",
+      "sources": [
+        "catala"
+      ],
+      "standards": [
+        "korea-appraisal-kab",
+        "korea-law-moleg"
+      ]
+    },
+    {
+      "number": "174",
+      "category": "부동산·감정평가·법",
+      "subcategory": "감정평가사",
+      "title": "감정평가사2차기본문제2권",
+      "identifier": "9791169878623 *(종이/세트 9791169878609)*",
+      "sources": [
+        "catala"
+      ],
+      "standards": [
+        "korea-appraisal-kab",
+        "korea-law-moleg"
+      ]
+    },
+    {
+      "number": "175",
+      "category": "부동산·감정평가·법",
+      "subcategory": "감정평가사",
+      "title": "감정평가사2차기본문제3권",
+      "identifier": "9791169878630 *(종이/세트 9791169878609)*",
+      "sources": [
+        "catala"
+      ],
+      "standards": [
+        "korea-appraisal-kab",
+        "korea-law-moleg"
+      ]
+    },
+    {
+      "number": "176",
+      "category": "부동산·감정평가·법",
+      "subcategory": "감정평가사",
+      "title": "감정평가사실무2차기본서",
+      "identifier": "9791169878029",
+      "sources": [
+        "catala"
+      ],
+      "standards": [
+        "korea-appraisal-kab",
+        "korea-law-moleg"
+      ]
+    },
+    {
+      "number": "177",
+      "category": "부동산·감정평가·법",
+      "subcategory": "감정평가사",
+      "title": "감정평가사실무연습2차기출문제1권",
+      "identifier": "9791172622305 *(종이/세트 9791172622299)*",
+      "sources": [
+        "catala"
+      ],
+      "standards": [
+        "korea-appraisal-kab",
+        "korea-law-moleg"
+      ]
+    },
+    {
+      "number": "178",
+      "category": "부동산·감정평가·법",
+      "subcategory": "감정평가사",
+      "title": "감정평가사실무연습2차종합문제1권",
+      "identifier": "9791169879576 *(종이/세트 9791169879569)*",
+      "sources": [
+        "catala"
+      ],
+      "standards": [
+        "korea-appraisal-kab",
+        "korea-law-moleg"
+      ]
+    },
+    {
+      "number": "179",
+      "category": "부동산·감정평가·법",
+      "subcategory": "감정평가사",
+      "title": "감정평가사실무연습2차종합문제2권",
+      "identifier": "9791169879583 *(종이/세트 9791169879569)*",
+      "sources": [
+        "catala"
+      ],
+      "standards": [
+        "korea-appraisal-kab",
+        "korea-law-moleg"
+      ]
+    },
+    {
+      "number": "180",
+      "category": "부동산·감정평가·법",
+      "subcategory": "감정평가사",
+      "title": "감정평가실무연습2차기출문제2권",
+      "identifier": "9791172622312 *(종이/세트 9791172622299)*",
+      "sources": [
+        "catala"
+      ],
+      "standards": [
+        "korea-appraisal-kab",
+        "korea-law-moleg"
+      ]
+    },
+    {
+      "number": "181",
+      "category": "부동산·감정평가·법",
+      "subcategory": "부동산 개발·토지보상",
+      "title": "공익사업토지수용보상금아는만큼더받는다",
+      "identifier": "9791189287153",
+      "sources": [
+        "catala"
+      ],
+      "standards": [
+        "korea-law-moleg",
+        "korea-appraisal-kab"
+      ]
+    },
+    {
+      "number": "182",
+      "category": "부동산·감정평가·법",
+      "subcategory": "부동산 개발·토지보상",
+      "title": "도시개발법 해설",
+      "identifier": "9791198539267",
+      "sources": [
+        "catala"
+      ],
+      "standards": [
+        "korea-law-moleg",
+        "korea-appraisal-kab"
+      ]
+    },
+    {
+      "number": "183",
+      "category": "부동산·감정평가·법",
+      "subcategory": "부동산 개발·토지보상",
+      "title": "부동산 pf 개발사업법",
+      "identifier": "9791130339719",
+      "sources": [
+        "catala"
+      ],
+      "standards": [
+        "korea-law-moleg",
+        "korea-appraisal-kab"
+      ]
+    },
+    {
+      "number": "184",
+      "category": "부동산·감정평가·법",
+      "subcategory": "부동산 개발·토지보상",
+      "title": "쉽게 익히는 부동산개발사업",
+      "identifier": "9791197577819",
+      "sources": [
+        "catala"
+      ],
+      "standards": [
+        "korea-law-moleg",
+        "korea-appraisal-kab"
+      ]
+    },
+    {
+      "number": "185",
+      "category": "부동산·감정평가·법",
+      "subcategory": "부동산 개발·토지보상",
+      "title": "환지수용보상도시개발법해설",
+      "identifier": "9791189287139",
+      "sources": [
+        "catala"
+      ],
+      "standards": [
+        "korea-law-moleg",
+        "korea-appraisal-kab"
+      ]
+    },
+    {
+      "number": "186",
+      "category": "부동산·감정평가·법",
+      "subcategory": "법률·법문서",
+      "title": "법률문장 어떻게 쓸 것인가",
+      "identifier": "9791130369143 *(종이/세트 9791130338361)*",
+      "sources": [
+        "catala"
+      ],
+      "standards": [
+        "korea-law-moleg"
+      ]
+    },
+    {
+      "number": "187",
+      "category": "부동산·감정평가·법",
+      "subcategory": "법률·법문서",
+      "title": "신 법문서 작성",
+      "identifier": "9788918912240",
+      "sources": [
+        "catala"
+      ],
+      "standards": [
+        "korea-law-moleg"
+      ]
+    },
+    {
+      "number": "188",
+      "category": "부동산·감정평가·법",
+      "subcategory": "법률·법문서",
+      "title": "정보 공개법",
+      "identifier": "9788954431439",
+      "sources": [
+        "catala"
+      ],
+      "standards": [
+        "korea-law-moleg"
+      ]
+    },
+    {
+      "number": "189",
+      "category": "건축·건설 관리",
+      "subcategory": "건축 자격증",
+      "title": "건축기사4주완성",
+      "identifier": "9791156566595",
+      "sources": [],
+      "standards": [
+        "kcs-kds-kcsc",
+        "korea-law-moleg"
+      ]
+    },
+    {
+      "number": "190",
+      "category": "건축·건설 관리",
+      "subcategory": "건축 자격증",
+      "title": "실내 건축기사",
+      "identifier": "9791156566588",
+      "sources": [],
+      "standards": [
+        "kcs-kds-kcsc",
+        "korea-law-moleg"
+      ]
+    },
+    {
+      "number": "191",
+      "category": "건축·건설 관리",
+      "subcategory": "건설 사업 관리",
+      "title": "계약 클레임 리스크 관리",
+      "identifier": "9791156107088",
+      "sources": [],
+      "standards": [
+        "kcs-kds-kcsc",
+        "pmbok-pmi",
+        "korea-law-moleg"
+      ]
+    },
+    {
+      "number": "192",
+      "category": "건축·건설 관리",
+      "subcategory": "건설 사업 관리",
+      "title": "공정 생산성 사업비 관리 경제성 분석",
+      "identifier": "9791156107101",
+      "sources": [],
+      "standards": [
+        "kcs-kds-kcsc",
+        "pmbok-pmi",
+        "korea-law-moleg"
+      ]
+    },
+    {
+      "number": "193",
+      "category": "건축·건설 관리",
+      "subcategory": "건설 사업 관리",
+      "title": "설계정보 관리 가치공학 LCC",
+      "identifier": "9791156107095",
+      "sources": [],
+      "standards": [
+        "kcs-kds-kcsc",
+        "pmbok-pmi",
+        "korea-law-moleg"
+      ]
+    },
+    {
+      "number": "194",
+      "category": "건축·건설 관리",
+      "subcategory": "건설 사업 관리",
+      "title": "품질 안전 환경 관리",
+      "identifier": "9791156107248 *(종이/세트 9791156107118)*",
+      "sources": [],
+      "standards": [
+        "kcs-kds-kcsc",
+        "pmbok-pmi",
+        "korea-law-moleg"
+      ]
+    },
+    {
+      "number": "195",
+      "category": "경영·금융·회계",
+      "subcategory": "회계(재경관리사)",
+      "title": "재경관리사 문제풀이",
+      "identifier": "9791157501878",
+      "sources": [
+        "catala"
+      ],
+      "standards": [
+        "k-ifrs-kasb",
+        "korea-law-moleg"
+      ]
+    },
+    {
+      "number": "196",
+      "category": "경영·금융·회계",
+      "subcategory": "회계(재경관리사)",
+      "title": "재경관리사 세무회계",
+      "identifier": "9791167841360",
+      "sources": [
+        "catala"
+      ],
+      "standards": [
+        "k-ifrs-kasb",
+        "korea-law-moleg"
+      ]
+    },
+    {
+      "number": "197",
+      "category": "경영·금융·회계",
+      "subcategory": "회계(재경관리사)",
+      "title": "재경관리사 원가관리",
+      "identifier": "9791167841100",
+      "sources": [
+        "catala"
+      ],
+      "standards": [
+        "k-ifrs-kasb",
+        "korea-law-moleg"
+      ]
+    },
+    {
+      "number": "198",
+      "category": "경영·금융·회계",
+      "subcategory": "회계(재경관리사)",
+      "title": "재경관리사 재무",
+      "identifier": "9791167841162",
+      "sources": [
+        "catala"
+      ],
+      "standards": [
+        "k-ifrs-kasb",
+        "korea-law-moleg"
+      ]
+    },
+    {
+      "number": "199",
+      "category": "경영·금융·회계",
+      "subcategory": "보험·금융·핀테크",
+      "title": "보험계리사 5",
+      "identifier": "9791138347662",
+      "sources": [
+        "catala",
+        "openssl"
+      ],
+      "standards": [
+        "k-ics-fss",
+        "korea-law-moleg",
+        "rfc-6749-oauth2"
+      ]
+    },
+    {
+      "number": "200",
+      "category": "경영·금융·회계",
+      "subcategory": "보험·금융·핀테크",
+      "title": "보험계리사1차한권으로끝내기 1",
+      "identifier": "9791138347662",
+      "sources": [
+        "catala",
+        "openssl"
+      ],
+      "standards": [
+        "k-ics-fss",
+        "korea-law-moleg",
+        "rfc-6749-oauth2"
+      ]
+    },
+    {
+      "number": "201",
+      "category": "경영·금융·회계",
+      "subcategory": "보험·금융·핀테크",
+      "title": "보험계리사1차한권으로끝내기 2",
+      "identifier": "9791138347662",
+      "sources": [
+        "catala",
+        "openssl"
+      ],
+      "standards": [
+        "k-ics-fss",
+        "korea-law-moleg",
+        "rfc-6749-oauth2"
+      ]
+    },
+    {
+      "number": "202",
+      "category": "경영·금융·회계",
+      "subcategory": "보험·금융·핀테크",
+      "title": "핀테크 규제와 실무 1",
+      "identifier": "9791167840059",
+      "sources": [
+        "catala",
+        "openssl"
+      ],
+      "standards": [
+        "k-ics-fss",
+        "korea-law-moleg",
+        "rfc-6749-oauth2"
+      ]
+    },
+    {
+      "number": "203",
+      "category": "경영·금융·회계",
+      "subcategory": "보험·금융·핀테크",
+      "title": "핀테크 규제와 실무 2",
+      "identifier": "9791165527433",
+      "sources": [
+        "catala",
+        "openssl"
+      ],
+      "standards": [
+        "k-ics-fss",
+        "korea-law-moleg",
+        "rfc-6749-oauth2"
+      ]
+    },
+    {
+      "number": "204",
+      "category": "경영·금융·회계",
+      "subcategory": "경영 관리·리스크",
+      "title": "기업업무 리스크 매니지먼트",
+      "identifier": "9788924116984",
+      "sources": [],
+      "standards": [
+        "pmbok-pmi",
+        "k-ifrs-kasb"
+      ]
+    },
+    {
+      "number": "205",
+      "category": "경영·금융·회계",
+      "subcategory": "경영 관리·리스크",
+      "title": "스마트 연간 사업 계획",
+      "identifier": "9791185703169",
+      "sources": [],
+      "standards": [
+        "pmbok-pmi",
+        "k-ifrs-kasb"
+      ]
+    },
+    {
+      "number": "206",
+      "category": "경영·금융·회계",
+      "subcategory": "호텔 경영",
+      "title": "최신 호텔 경영 관리론",
+      "identifier": "9788961835411",
+      "sources": [],
+      "standards": [
+        "usali-ahla",
+        "korea-law-moleg"
+      ]
+    },
+    {
+      "number": "207",
+      "category": "경영·금융·회계",
+      "subcategory": "호텔 경영",
+      "title": "호텔 시설 관리론",
+      "identifier": "9791190323604",
+      "sources": [],
+      "standards": [
+        "usali-ahla",
+        "korea-law-moleg"
+      ]
+    },
+    {
+      "number": "208",
+      "category": "경영·금융·회계",
+      "subcategory": "호텔 경영",
+      "title": "호텔에 관한 거의 모든것",
+      "identifier": "9791191133059",
+      "sources": [],
+      "standards": [
+        "usali-ahla",
+        "korea-law-moleg"
+      ]
+    },
+    {
+      "number": "209",
+      "category": "경영·금융·회계",
+      "subcategory": "보건의료",
+      "title": "보건의료정보학",
+      "identifier": "9791170681113 *(종이/세트 9791170680895)*",
+      "sources": [],
+      "standards": [
+        "hl7-fhir",
+        "kisa-isms-p"
+      ]
+    },
+    {
+      "number": "210",
+      "category": "학습·글쓰기·교양",
+      "subcategory": "학습법·지식 관리",
+      "title": "Building a second brain",
+      "identifier": "9791165347130 *(종이/세트 9791165347048)*",
+      "sources": [
+        "git"
+      ],
+      "standards": [
+        "google-tech-writing"
+      ]
+    },
+    {
+      "number": "211",
+      "category": "학습·글쓰기·교양",
+      "subcategory": "학습법·지식 관리",
+      "title": "How We Learn 우리의 뇌는 어떻게 배우는가",
+      "identifier": "9791135499135",
+      "sources": [
+        "git"
+      ],
+      "standards": [
+        "google-tech-writing"
+      ]
+    },
+    {
+      "number": "212",
+      "category": "학습·글쓰기·교양",
+      "subcategory": "학습법·지식 관리",
+      "title": "Second brain boost",
+      "identifier": "9791165349530 *(종이/세트 9791165349479)*",
+      "sources": [
+        "git"
+      ],
+      "standards": [
+        "google-tech-writing"
+      ]
+    },
+    {
+      "number": "213",
+      "category": "학습·글쓰기·교양",
+      "subcategory": "글쓰기·문서화",
+      "title": "Docs for Developers",
+      "identifier": "9791169216708 *(원서 9781484272169)*",
+      "sources": [
+        "git"
+      ],
+      "standards": [
+        "google-tech-writing"
+      ]
+    },
+    {
+      "number": "214",
+      "category": "학습·글쓰기·교양",
+      "subcategory": "글쓰기·문서화",
+      "title": "개발자를 위한 글쓰기 가이드",
+      "identifier": "9788997924806",
+      "sources": [
+        "git"
+      ],
+      "standards": [
+        "google-tech-writing"
+      ]
+    },
+    {
+      "number": "215",
+      "category": "학습·글쓰기·교양",
+      "subcategory": "글쓰기·문서화",
+      "title": "개발자의 글쓰기",
+      "identifier": "9791158391744",
+      "sources": [
+        "git"
+      ],
+      "standards": [
+        "google-tech-writing"
+      ]
+    },
+    {
+      "number": "216",
+      "category": "학습·글쓰기·교양",
+      "subcategory": "글쓰기·문서화",
+      "title": "책 읽고 글쓰기",
+      "identifier": "9791164380251",
+      "sources": [
+        "git"
+      ],
+      "standards": [
+        "google-tech-writing"
+      ]
+    },
+    {
+      "number": "217",
+      "category": "학습·글쓰기·교양",
+      "subcategory": "글쓰기·문서화",
+      "title": "한번에 통과하는 논문",
+      "identifier": "9791156649939",
+      "sources": [
+        "git"
+      ],
+      "standards": [
+        "google-tech-writing"
+      ]
+    },
+    {
+      "number": "218",
+      "category": "학습·글쓰기·교양",
+      "subcategory": "교양 과학",
+      "title": "클래식 파인만",
+      "identifier": "9788983718945",
+      "sources": [
+        "sympy",
+        "scipy"
+      ],
+      "standards": [
+        "nist-dlmf"
+      ]
+    },
+    {
+      "number": "219",
+      "category": "어학",
+      "subcategory": "영어 어휘",
+      "title": "WORD SMART 1+2",
+      "identifier": "9791166836343",
+      "sources": [],
+      "standards": [
+        "oxford-ets-lexicon"
+      ]
+    },
+    {
+      "number": "220",
+      "category": "어학",
+      "subcategory": "영어 어휘",
+      "title": "WORD SMART BASIC",
+      "identifier": "9791166836350",
+      "sources": [],
+      "standards": [
+        "oxford-ets-lexicon"
+      ]
+    },
+    {
+      "number": "221",
+      "category": "어학",
+      "subcategory": "영어 어휘",
+      "title": "토익보카",
+      "identifier": "9788917237481",
+      "sources": [],
+      "standards": [
+        "oxford-ets-lexicon"
+      ]
+    },
+    {
+      "number": "222",
+      "category": "논문(Saved from Chrome)",
+      "subcategory": "분산 시스템·보안",
+      "title": "Microsoft Word   sosp067 decandia1",
+      "identifier": "10.1145/1294261.1294281",
+      "sources": [
+        "valkey",
+        "kafka",
+        "openssl",
+        "gcc"
+      ],
+      "standards": [
+        "arxiv-cs-ai",
+        "iso-iec-ieee-42010",
+        "nist-sp-800-53"
+      ]
+    },
+    {
+      "number": "223",
+      "category": "논문(Saved from Chrome)",
+      "subcategory": "분산 시스템·보안",
+      "title": "Reflections on trusting trust",
+      "identifier": "10.1145/358198.358210",
+      "sources": [
+        "valkey",
+        "kafka",
+        "openssl",
+        "gcc"
+      ],
+      "standards": [
+        "arxiv-cs-ai",
+        "iso-iec-ieee-42010",
+        "nist-sp-800-53"
+      ]
+    },
+    {
+      "number": "224",
+      "category": "논문(Saved from Chrome)",
+      "subcategory": "분산 시스템·보안",
+      "title": "Time, clocks, and the ordering of events in a distributed system",
+      "identifier": "10.1145/359545.359563",
+      "sources": [
+        "valkey",
+        "kafka",
+        "openssl",
+        "gcc"
+      ],
+      "standards": [
+        "arxiv-cs-ai",
+        "iso-iec-ieee-42010",
+        "nist-sp-800-53"
+      ]
+    },
+    {
+      "number": "225",
+      "category": "논문(Saved from Chrome)",
+      "subcategory": "AI·ML",
+      "title": "1350_Pre_trained_Large_Languag",
+      "identifier": "arXiv:2406.03445",
+      "sources": [
+        "mamba",
+        "pytorch",
+        "transformers",
+        "LLMs-from-scratch"
+      ],
+      "standards": [
+        "arxiv-cs-ai",
+        "pytorch-docs",
+        "huggingface-docs"
+      ]
+    },
+    {
+      "number": "226",
+      "category": "논문(Saved from Chrome)",
+      "subcategory": "AI·ML",
+      "title": "2010.08895v3",
+      "identifier": "arXiv:2010.08895v3",
+      "sources": [
+        "mamba",
+        "pytorch",
+        "transformers",
+        "LLMs-from-scratch"
+      ],
+      "standards": [
+        "arxiv-cs-ai",
+        "pytorch-docs",
+        "huggingface-docs"
+      ]
+    },
+    {
+      "number": "227",
+      "category": "논문(Saved from Chrome)",
+      "subcategory": "AI·ML",
+      "title": "2312.00752v2",
+      "identifier": "arXiv:2312.00752v2",
+      "sources": [
+        "mamba",
+        "pytorch",
+        "transformers",
+        "LLMs-from-scratch"
+      ],
+      "standards": [
+        "arxiv-cs-ai",
+        "pytorch-docs",
+        "huggingface-docs"
+      ]
+    },
+    {
+      "number": "228",
+      "category": "논문(Saved from Chrome)",
+      "subcategory": "AI·ML",
+      "title": "2312.00752v2",
+      "identifier": "arXiv:2312.00752v2",
+      "sources": [
+        "mamba",
+        "pytorch",
+        "transformers",
+        "LLMs-from-scratch"
+      ],
+      "standards": [
+        "arxiv-cs-ai",
+        "pytorch-docs",
+        "huggingface-docs"
+      ]
+    },
+    {
+      "number": "229",
+      "category": "논문(Saved from Chrome)",
+      "subcategory": "AI·ML",
+      "title": "2405.21060v1",
+      "identifier": "arXiv:2405.21060v1",
+      "sources": [
+        "mamba",
+        "pytorch",
+        "transformers",
+        "LLMs-from-scratch"
+      ],
+      "standards": [
+        "arxiv-cs-ai",
+        "pytorch-docs",
+        "huggingface-docs"
+      ]
+    },
+    {
+      "number": "230",
+      "category": "논문(Saved from Chrome)",
+      "subcategory": "AI·ML",
+      "title": "A Fourier Explanation of AI music Artifacts",
+      "identifier": "arXiv:2506.19108v1",
+      "sources": [
+        "mamba",
+        "pytorch",
+        "transformers",
+        "LLMs-from-scratch"
+      ],
+      "standards": [
+        "arxiv-cs-ai",
+        "pytorch-docs",
+        "huggingface-docs"
+      ]
+    },
+    {
+      "number": "231",
+      "category": "논문(Saved from Chrome)",
+      "subcategory": "AI·ML",
+      "title": "Towards a Science of Scaling Agent Systems",
+      "identifier": "arXiv:2512.08296v3",
+      "sources": [
+        "mamba",
+        "pytorch",
+        "transformers",
+        "LLMs-from-scratch"
+      ],
+      "standards": [
+        "arxiv-cs-ai",
+        "pytorch-docs",
+        "huggingface-docs"
+      ]
+    },
+    {
+      "number": "232",
+      "category": "논문(Saved from Chrome)",
+      "subcategory": "수치 알고리즘",
+      "title": "S0025 5718 1965 0178586 1",
+      "identifier": "10.1090/S0025-5718-1965-0178586-1",
+      "sources": [
+        "scipy",
+        "numpy"
+      ],
+      "standards": [
+        "arxiv-cs-ai",
+        "ieee-754",
+        "nist-dlmf"
+      ]
+    },
+    {
+      "number": "233",
+      "category": "논문(Saved from Chrome)",
+      "subcategory": "미확인 arXiv",
+      "title": "2406.10254v1",
+      "identifier": "arXiv:2406.10254v1",
+      "sources": [
+        "pytorch",
+        "transformers",
+        "scipy"
+      ],
+      "standards": [
+        "arxiv-cs-ai",
+        "pytorch-docs"
+      ]
+    },
+    {
+      "number": "234",
+      "category": "논문(Saved from Chrome)",
+      "subcategory": "미확인 arXiv",
+      "title": "2410.22269v1",
+      "identifier": "arXiv:2410.22269v1",
+      "sources": [
+        "pytorch",
+        "transformers",
+        "scipy"
+      ],
+      "standards": [
+        "arxiv-cs-ai",
+        "pytorch-docs"
+      ]
+    }
+  ]
+}
