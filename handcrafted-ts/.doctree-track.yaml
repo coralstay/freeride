@@ -1,0 +1,7 @@
+schema_version: 1
+track: handcrafted-ts
+target_lang: ts
+content_langs:
+- ts
+- js
+docs_in_readme: false

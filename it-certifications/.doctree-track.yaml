@@ -1,0 +1,7 @@
+schema_version: 1
+track: it-certifications
+target_lang: python
+content_langs:
+- python
+- bash
+docs_in_readme: false

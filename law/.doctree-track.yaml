@@ -1,0 +1,6 @@
+schema_version: 1
+track: law
+target_lang: python
+content_langs:
+- python
+docs_in_readme: false

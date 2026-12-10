@@ -1,0 +1,7 @@
+schema_version: 1
+track: learning
+target_lang: python
+content_langs:
+- python
+- markdown
+docs_in_readme: false

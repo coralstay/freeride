@@ -1,10 +1,8 @@
-# 모든 하위 프로젝트 디렉토리는 각자 독립된 Git 저장소로 관리하므로 루트 Git에서는 전체 차단한다
+# 기본 정책: 하위 디렉토리는 기본적으로 차단하고, 독립 Git 저장소가 없는 9개 스캐폴딩 트랙만 화이트리스트로 추적한다
 /*/
 dev-toolchain
 
-# 하위 컴포넌트 디렉토리 목록
-architecture/
-business/
+# 독립 Git 저장소로 관리되는 하위 컴포넌트 (상위 freeride Git에서 제외)
 coding-style-refactoring-principles/
 databases/
 dev-toolchain/
@@ -13,18 +11,28 @@ doctree/
 handcrafted-cpp/
 handcrafted-java/
 handcrafted-python/
-handcrafted-ts/
-it-certifications/
-law/
-learning/
-math/
-real-estate/
-research/
 
-# macOS
-.DS_Store
+# 상위 freeride 저장소에서 순수 스켈레톤(README · scripts · .doctree-track.yaml)을 직접 추적하는 9개 트랙
+!architecture/
+!business/
+!handcrafted-ts/
+!it-certifications/
+!law/
+!learning/
+!math/
+!real-estate/
+!research/
 
-# 공개 저장소 제외 (TASK-16, 2026-10-31)
+# 저작권 원문 · 파생 산출물 · 오픈소스 번들 3중 격리 (전 하위 트랙 공통 차단, TASK-16)
+**/contents/
+**/content_data/
+**/.opensource/
+.opensource/
+**/*.pdf
+**/*.epub
 *.pdf
 *.epub
-.opensource/
+
+# macOS
+**/.DS_Store
+.DS_Store
