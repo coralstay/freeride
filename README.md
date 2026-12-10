@@ -3,7 +3,7 @@
 > freeride — F.R.E.E.-R.I.D.E.
 > Federated Repositories for Extracting Every Reference Into Developer-Executed Katas
 > *(모든 레퍼런스 도서를 추출하여 개발자가 직접 손으로 쳐서 실행하는 수련 과제(Kata)로 바꾸는 연합 저장소)*
-> *"이름은 무임승차(freeride)지만, 실체는 234권의 원서를 페이지마다 해부해 직접 손으로 코딩하고 테스트를 통과해야만 내릴 수 있는 수련 열차다."*
+> *"이름은 무임승차(freeride)지만, 실체는 보유 원서와 표준 코퍼스를 페이지마다 해부해 직접 손으로 코딩하고 테스트를 통과해야만 내릴 수 있는 수련 열차다."*
 
 > 3대 핵심 원칙
 > 1. doctree 자기 자신(Step 0)부터 먼저 개선·완성한 뒤 한 단계씩 결과를 눈으로 확인하며 진행한다.

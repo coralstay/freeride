@@ -89,8 +89,8 @@ sources:
   tag_prefix: null
   upstream_url: https://github.com/CatalaLang/catala
   official_docs:
-  - title: Catala Formal Law Language Docs
-    url: https://catala-lang.org/doc
+  - title: Catala Official Guide & Documentation
+    url: https://book.catala-lang.org/
   standards:
   - korea-law-moleg
   tracks:
@@ -720,9 +720,9 @@ sources:
 - slug: mysql-server
   name: mysql-server
   category: databases
-  release_strategy: github_tag
+  release_strategy: manual_url
   upstream_repo: mysql/mysql-server
-  tag_prefix: mysql-8.
+  tag_prefix: null
   upstream_url: https://github.com/mysql/mysql-server
   official_docs:
   - title: MySQL 8.4 / 8.0 Reference Manual
@@ -829,7 +829,7 @@ sources:
   category: java-spring
   release_strategy: github_tag
   upstream_repo: openjdk/jdk
-  tag_prefix: jdk-25
+  tag_prefix: jdk-
   upstream_url: https://github.com/openjdk/jdk
   official_docs:
   - title: Oracle Java SE Official Docs
@@ -841,8 +841,8 @@ sources:
   tracks:
   - handcrafted-java
   current_version: null
-  latest_version: null
-  latest_checked_at: null
+  latest_version: jdk-29+1
+  latest_checked_at: 2026-12-10 16:59:15 UTC+09:00
   local_path: .opensource/openjdk-jdk/current
   doc_paths: []
 - slug: openssl
@@ -1778,7 +1778,7 @@ standards:
   title: KISA 정보보호·개인정보보호 관리체계(ISMS-P) & 정보보안 기준
   issuer: KISA / 개인정보보호위원회
   domain: 보안·암호
-  url: https://isms.kisa.or.kr/
+  url: https://isms-p.or.kr/
   summary: 국내 정보보안·개인정보보호 법령·기술 기준
 - id: ieee-754
   title: IEEE Std 754 — Floating-Point Arithmetic
@@ -1796,7 +1796,7 @@ standards:
   title: Introduction to Information Retrieval (Official Online Edition)
   issuer: Stanford NLP Group
   domain: AI·검색
-  url: https://nlp.stanford.edu/IR-book/
+  url: https://www.informationretrieval.org/
   summary: 역색인·TF-IDF·BM25·평가 지표 표준 레퍼런스
 - id: pytorch-docs
   title: PyTorch Official Docs & ONNX Open Neural Network Exchange
@@ -1856,7 +1856,7 @@ standards:
   title: USALI (Uniform System of Accounts for the Lodging Industry)
   issuer: HFTP / AHLA
   domain: 경영·산업
-  url: https://www.hftp.org/hospitality_resources/usali
+  url: https://usali.hftp.org/
   summary: 호텔·호스피탈리티 표준 회계·운영 지표 체계
 - id: hl7-fhir
   title: HL7 FHIR & WHO ICD-11 Health Informatics Standards

@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-10 16:21:07 UTC+09:00",
+  "generated_at": "2026-12-10 16:59:16 UTC+09:00",
   "store_root": ".opensource",
   "snapshot_pointer": "2026-10-28.json",
   "doctree_pointers": {
@@ -128,8 +128,8 @@
       ],
       "official_docs": [
         {
-          "title": "Catala Formal Law Language Docs",
-          "url": "https://catala-lang.org/doc"
+          "title": "Catala Official Guide & Documentation",
+          "url": "https://book.catala-lang.org/"
         }
       ],
       "standards": [
@@ -1019,7 +1019,7 @@
       "name": "mysql-server",
       "category": "databases",
       "upstream_url": "https://github.com/mysql/mysql-server",
-      "release_strategy": "github_tag",
+      "release_strategy": "manual_url",
       "pinned_version": "mysql-8.0.40",
       "installed_version": "mysql-8.0.40",
       "latest_version": null,
@@ -1172,8 +1172,8 @@
       "release_strategy": "github_tag",
       "pinned_version": null,
       "installed_version": null,
-      "latest_version": null,
-      "latest_checked_at": null,
+      "latest_version": "jdk-29+1",
+      "latest_checked_at": "2026-12-10 16:59:15 UTC+09:00",
       "status": "LINK_ONLY",
       "symlink_ok": true,
       "local_path": ".opensource/openjdk-jdk/current",
@@ -2492,7 +2492,7 @@
       "title": "KISA 정보보호·개인정보보호 관리체계(ISMS-P) & 정보보안 기준",
       "issuer": "KISA / 개인정보보호위원회",
       "domain": "보안·암호",
-      "url": "https://isms.kisa.or.kr/",
+      "url": "https://isms-p.or.kr/",
       "summary": "국내 정보보안·개인정보보호 법령·기술 기준"
     },
     {
@@ -2516,7 +2516,7 @@
       "title": "Introduction to Information Retrieval (Official Online Edition)",
       "issuer": "Stanford NLP Group",
       "domain": "AI·검색",
-      "url": "https://nlp.stanford.edu/IR-book/",
+      "url": "https://www.informationretrieval.org/",
       "summary": "역색인·TF-IDF·BM25·평가 지표 표준 레퍼런스"
     },
     {
@@ -2596,7 +2596,7 @@
       "title": "USALI (Uniform System of Accounts for the Lodging Industry)",
       "issuer": "HFTP / AHLA",
       "domain": "경영·산업",
-      "url": "https://www.hftp.org/hospitality_resources/usali",
+      "url": "https://usali.hftp.org/",
       "summary": "호텔·호스피탈리티 표준 회계·운영 지표 체계"
     },
     {
