@@ -1,34 +1,36 @@
-# doctree 연계 공식문서 · 국제/국가 표준 · 업스트림 최신 릴리즈 소스코드 마스터 허브
+# doctree 2트랙 지식·참조 마스터 허브 (외부 OSS·공식문서·표준 / 로컬 도서 부록 소스)
 
 > **SSOT**: [`registry.yaml`](./registry.yaml) · **기계 조회용 JSON**: [`index.json`](./index.json) · **doctree 정준 분류**: [`doctree/config/category_tree.yaml`](../doctree/config/category_tree.yaml)
 
-- **최종 생성**: `2026-12-10 22:42:08 UTC+09:00` (doctree 최신 스냅샷 포인터: `2026-10-28.json`)
+- **최종 생성**: `2026-12-11 22:01:04 UTC+09:00` (doctree 최신 스냅샷 포인터: `2026-10-28.json`)
 - **연계 서지·코퍼스 (doctree 동적 집계)**: **총 883건** (Drive 스냅샷 `234건` + 로컬 코퍼스 `649건` · 정준 `81`개 `category_id` 전수 매핑)
-- **업스트림 소스·공식문서 패키지**: **70종** (로컬 `.opensource/` 고정 설치 `56종` · 링크 우선 `14종`)
+- **트랙 2 · 외부 참조 인제스천 (업스트림 OSS · 공식문서)**: **63종** (로컬 `.opensource/` 설치 `49종` · 링크 우선 `14종` — 릴리즈 추적 · SHA-256 동기화 대상)
+- **트랙 1 · 로컬 도서 부록 소스 (판본 고정 · 불변 격리)**: **7종** (로컬 `.book-sources/` 고정 설치 `7종` — 업스트림 자동 갱신 제외)
 - **국제·산업·국가 표준 문서**: **54종** (RFC · ISO/IEC/IEEE · POSIX · JLS/JVMS · ECMA · KCS/KDS · 법제처 등)
 
 ## 에이전트 · 사람 즉시 조회 CLI (`doctree oss`)
 
 ```bash
-# 키워드로 공식문서 URL · 표준 URL · 로컬 .opensource/<slug>/current 경로 · 서지/코퍼스 1초 검색
+# 키워드로 공식문서 URL · 표준 URL · 로컬 미러/도서 부록 경로 · 서지/코퍼스 1초 검색
 doctree oss find postgres
+doctree oss find spring --track book_local
 doctree oss find KCS --json
 
-# doctree 라이브 포인터 기준 공개 인덱스 재생성 및 전수 매핑 무결성 검증
+# doctree 라이브 포인터 기준 공개 인덱스 재생성 및 전수 매핑·2트랙 경계 무결성 검증
 doctree oss render --strict
 
-# 업스트림 GitHub/kernel.org 최신 안정 릴리즈 확인 (--write 시 registry.yaml·인덱스 반영)
+# 트랙 2(외부 참조) 업스트림 GitHub/kernel.org 최신 안정 릴리즈 확인 (--write 시 registry.yaml·인덱스 반영)
 GH_TOKEN="$(gh auth token)" doctree oss check --slug postgres --write
 
-# 최신 안정 릴리즈 로컬 동기화 (기본 dry-run, 실제 다운로드·SHA-256 검증·current 교체는 --apply)
+# 트랙 2(외부 참조) 최신 안정 릴리즈 로컬 동기화 (기본 dry-run, 실제 다운로드·SHA-256 검증·current 교체는 --apply)
 doctree oss sync --slug postgres --apply
 ```
 
 ---
 
-## 1. 기술별 업스트림 소스코드 · 최신 릴리즈 · 공식문서 마스터 표
+## 1. 트랙 2 — 외부 참조 인제스천: 업스트림 OSS · 공식문서 마스터 표 (`63종`, `.opensource/`)
 
-| 슬러그 | 분야 | 로컬 고정 버전 | 최신 릴리즈 | 상태 | 업스트림 소스 & 공식문서 | 로컬 미러 경로 |
+| 슬러그 | 분야 | 로컬 고정 버전 | 최신 릴리즈 | 상태 | 업스트림 소스 & 공식문서 | 로컬 경로 |
 | :--- | :--- | :--- | :--- | :---: | :--- | :--- |
 | `aws-cli` | `devops-cloud` | `-` | `2.43.6` | `LINK_ONLY` | [Source](https://github.com/aws/aws-cli) · [AWS CLI Command Reference](https://docs.aws.amazon.com/cli/latest/reference/) | `.opensource/aws-cli/current` |
 | `bcc` | `cpp-linux` | `v0.31.0` | `v0.37.0` | `UPDATE_AVAILABLE` | [Source](https://github.com/iovisor/bcc) · [BCC Reference Guide](https://github.com/iovisor/bcc/blob/master/docs/reference_guide.md) | `.opensource/bcc/current` |
@@ -38,10 +40,7 @@ doctree oss sync --slug postgres --apply
 | `containerd` | `devops-cloud` | `v2.0.2` | `v2.4.3` | `UPDATE_AVAILABLE` | [Source](https://github.com/containerd/containerd) · [containerd Official Docs](https://containerd.io/docs/) | `.opensource/containerd/current` |
 | `cpython` | `python-ai` | `v3.12.13` | `v3.15.3` | `UPDATE_AVAILABLE` | [Source](https://github.com/python/cpython) · [Python 3 Official Documentation](https://docs.python.org/3/) · [Python PEPs Index](https://peps.python.org/) | `.opensource/cpython/current` |
 | `curl` | `cpp-linux` | `-` | `curl-8_24_0` | `LINK_ONLY` | [Source](https://github.com/curl/curl) · [Everything curl Official Book](https://everything.curl.dev/) · [curl Official Documentation](https://curl.se/docs/) | `.opensource/curl/current` |
-| `deep-learning-from-scratch` | `ai-ml` | `master-07b11618cdb5` | `-` | `PINNED_LOCAL` | [Source](https://github.com/oreilly-japan/deep-learning-from-scratch) · [Deep Learning from Scratch 1 Official Code](https://github.com/oreilly-japan/deep-learning-from-scratch) | `.opensource/deep-learning-from-scratch/current` |
-| `deep-learning-from-scratch-3` | `ai-ml` | `master-b5f3cf12a9e4` | `-` | `PINNED_LOCAL` | [Source](https://github.com/oreilly-japan/deep-learning-from-scratch-3) · [Deep Learning from Scratch 3 (DeZero)](https://github.com/oreilly-japan/deep-learning-from-scratch-3) | `.opensource/deep-learning-from-scratch-3/current` |
 | `docker-docs` | `devops-cloud` | `main-5d9e0a17ab35` | `-` | `PINNED_LOCAL` | [Source](https://github.com/docker/docs) · [Docker Official Documentation](https://docs.docker.com/) | `.opensource/docker-docs/current` |
-| `fluentpython-example-code-2e` | `python-ai` | `master-cf3161ca006b` | `-` | `PINNED_LOCAL` | [Source](https://github.com/fluentpython/example-code-2e) · [Fluent Python 2e Official Examples](https://www.fluentpython.com/) | `.opensource/fluentpython-example-code-2e/current` |
 | `gcc` | `cpp-linux` | `-` | `releases/gcc-14.4.0` | `LINK_ONLY` | [Source](https://github.com/gcc-mirror/gcc) · [GCC Online Documentation](https://gcc.gnu.org/onlinedocs/) · [GNU C Library (glibc) Manual](https://www.gnu.org/software/libc/manual/) | `.opensource/gcc/current` |
 | `git` | `devops-cloud` | `v2.48.1` | `v2.56.1` | `UPDATE_AVAILABLE` | [Source](https://github.com/git/git) · [Git Official Documentation & Pro Git](https://git-scm.com/doc) · [Pro Git 2nd Ed (Free Official Book)](https://git-scm.com/book/en/v2) | `.opensource/git/current` |
 | `googletest` | `software-testing` | `v1.15.2` | `v1.18.0` | `UPDATE_AVAILABLE` | [Source](https://github.com/google/googletest) · [GoogleTest User's Guide](https://google.github.io/googletest/) | `.opensource/googletest/current` |
@@ -55,7 +54,6 @@ doctree oss sync --slug postgres --apply
 | `kubernetes-website` | `devops-cloud` | `release-1.32-a6b9d383dfe5` | `-` | `PINNED_LOCAL` | [Source](https://github.com/kubernetes/website) · [Kubernetes Docs Source (EN/KO)](https://kubernetes.io/ko/docs/home/) | `.opensource/kubernetes-website/current` |
 | `libbpf` | `cpp-linux` | `v1.5.0` | `v1.8.0` | `UPDATE_AVAILABLE` | [Source](https://github.com/libbpf/libbpf) · [libbpf API Documentation](https://libbpf.readthedocs.io/en/latest/) | `.opensource/libbpf/current` |
 | `linux` | `cpp-linux` | `v6.12.6` | `v7.3.8` | `UPDATE_AVAILABLE` | [Source](https://kernel.org/) · [Linux Kernel Official Documentation](https://docs.kernel.org/) · [Linux Kernel Releases](https://www.kernel.org/) | `.opensource/linux/current` |
-| `LLMs-from-scratch` | `ai-ml` | `v1.0.20` | `v1.0.20` | `PINNED_LOCAL` | [Source](https://github.com/rasbt/LLMs-from-scratch) · [Build a Large Language Model (Official Repo)](https://github.com/rasbt/LLMs-from-scratch) | `.opensource/LLMs-from-scratch/current` |
 | `llvm-project` | `cpp-linux` | `-` | `llvmorg-23.1.7` | `LINK_ONLY` | [Source](https://github.com/llvm/llvm-project) · [Clang Official Documentation](https://clang.llvm.org/docs/) · [cppreference C/C++ Reference](https://en.cppreference.com/w/) | `.opensource/llvm-project/current` |
 | `lucene` | `ai-ml` | `-` | `releases/lucene/10.6.1` | `LINK_ONLY` | [Source](https://github.com/apache/lucene) · [Apache Lucene Official Documentation](https://lucene.apache.org/core/documentation.html) | `.opensource/lucene/current` |
 | `mamba` | `ai-ml` | `v2.2.4` | `v2.3.2.post1` | `UPDATE_AVAILABLE` | [Source](https://github.com/state-spaces/mamba) · [Mamba Selective State Spaces Repo](https://github.com/state-spaces/mamba) | `.opensource/mamba/current` |
@@ -70,11 +68,9 @@ doctree oss sync --slug postgres --apply
 | `openjdk-jdk` | `java-spring` | `-` | `jdk-29+1` | `LINK_ONLY` | [Source](https://github.com/openjdk/jdk) · [Oracle Java SE Official Docs](https://docs.oracle.com/en/java/javase/) · [OpenJDK JEPs Index](https://openjdk.org/jeps/0) | `.opensource/openjdk-jdk/current` |
 | `openssl` | `security-crypto` | `openssl-3.4.0` | `openssl-4.1.1` | `UPDATE_AVAILABLE` | [Source](https://github.com/openssl/openssl) · [OpenSSL Official Documentation](https://docs.openssl.org/master/) | `.opensource/openssl/current` |
 | `opentelemetry-specification` | `devops-cloud` | `v1.40.0` | `v1.63.0` | `UPDATE_AVAILABLE` | [Source](https://github.com/open-telemetry/opentelemetry-specification) · [OpenTelemetry Official Docs](https://opentelemetry.io/docs/) | `.opensource/opentelemetry-specification/current` |
-| `ostep-code` | `cpp-linux` | `master-ba628e3dd929` | `-` | `PINNED_LOCAL` | [Source](https://github.com/remzi-arpacidusseau/ostep-code) · [OSTEP Official Free Book & Code](https://pages.cs.wisc.edu/~remzi/OSTEP/) | `.opensource/ostep-code/current` |
 | `pandas` | `python-ai` | `v2.2.3` | `v3.1.2` | `UPDATE_AVAILABLE` | [Source](https://github.com/pandas-dev/pandas) · [pandas Official Documentation](https://pandas.pydata.org/docs/) | `.opensource/pandas/current` |
 | `pandas-docs` | `python-ai` | `2.2.3` | `-` | `PINNED_LOCAL` | [Source](https://pandas.pydata.org/docs/) · [pandas API Reference](https://pandas.pydata.org/docs/reference/index.html) | `.opensource/pandas-docs/current` |
 | `postgres` | `databases` | `REL_17_2` | `REL_19_0` | `UPDATE_AVAILABLE` | [Source](https://github.com/postgres/postgres) · [PostgreSQL Current Official Documentation](https://www.postgresql.org/docs/current/) | `.opensource/postgres/current` |
-| `Pro-Spring-7` | `java-spring` | `main-e34aba3cda43` | `-` | `PINNED_LOCAL` | [Source](https://github.com/Apress/Pro-Spring-7) · [Apress Pro Spring Official Source](https://github.com/Apress/Pro-Spring-7) | `.opensource/Pro-Spring-7/current` |
 | `prometheus` | `devops-cloud` | `v3.1.0` | `v3.16.0` | `UPDATE_AVAILABLE` | [Source](https://github.com/prometheus/prometheus) · [Prometheus Official Documentation](https://prometheus.io/docs/introduction/overview/) | `.opensource/prometheus/current` |
 | `pytorch` | `ai-ml` | `v2.6.0` | `v2.15.0` | `UPDATE_AVAILABLE` | [Source](https://github.com/pytorch/pytorch) · [PyTorch Official Documentation](https://pytorch.org/docs/stable/index.html) | `.opensource/pytorch/current` |
 | `react` | `ts-web` | `v19.0.0` | `v19.3.1` | `UPDATE_AVAILABLE` | [Source](https://github.com/facebook/react) · [React Official Documentation](https://react.dev/reference/react) | `.opensource/react/current` |
@@ -92,7 +88,6 @@ doctree oss sync --slug postgres --apply
 | `sympy` | `math-scientific` | `sympy-1.13.3` | `1.14.0` | `UPDATE_AVAILABLE` | [Source](https://github.com/sympy/sympy) · [SymPy Official Documentation](https://docs.sympy.org/latest/index.html) | `.opensource/sympy/current` |
 | `terraform` | `devops-cloud` | `v1.10.3` | `v1.17.3` | `UPDATE_AVAILABLE` | [Source](https://github.com/hashicorp/terraform) · [Terraform Official Documentation](https://developer.hashicorp.com/terraform/docs) | `.opensource/terraform/current` |
 | `terraform-provider-aws` | `devops-cloud` | `-` | `v6.75.0` | `LINK_ONLY` | [Source](https://github.com/hashicorp/terraform-provider-aws) · [Terraform AWS Provider Registry Docs](https://registry.terraform.io/providers/hashicorp/aws/latest/docs) · [AWS Official Documentation](https://docs.aws.amazon.com/) | `.opensource/terraform-provider-aws/current` |
-| `tlpi-dist` | `cpp-linux` | `260523` | `-` | `PINNED_LOCAL` | [Source](https://man7.org/tlpi/code/) · [TLPI Official Site & Code Distribution](https://man7.org/tlpi/) | `.opensource/tlpi-dist/current` |
 | `tomcat` | `java-spring` | `10.1.34` | `11.0.30` | `UPDATE_AVAILABLE` | [Source](https://github.com/apache/tomcat) · [Apache Tomcat 10.1 Official Documentation](https://tomcat.apache.org/tomcat-10.1-doc/index.html) | `.opensource/tomcat/current` |
 | `transformers` | `ai-ml` | `v4.48.0` | `v5.27.0` | `UPDATE_AVAILABLE` | [Source](https://github.com/huggingface/transformers) · [Hugging Face Transformers Docs](https://huggingface.co/docs/transformers/index) | `.opensource/transformers/current` |
 | `TypeScript` | `ts-web` | `v5.7.2` | `v7.0.2` | `UPDATE_AVAILABLE` | [Source](https://github.com/microsoft/TypeScript) · [TypeScript Official Documentation](https://www.typescriptlang.org/docs/) | `.opensource/TypeScript/current` |
@@ -100,6 +95,20 @@ doctree oss sync --slug postgres --apply
 | `TypeScript-Website-Localizations` | `ts-web` | `main-40b00e0a2434` | `-` | `PINNED_LOCAL` | [Source](https://github.com/microsoft/TypeScript-Website-Localizations) · [TypeScript Docs Localization (KO)](https://www.typescriptlang.org/ko/docs/) | `.opensource/TypeScript-Website-Localizations/current` |
 | `valkey` | `databases` | `-` | `9.2.2` | `LINK_ONLY` | [Source](https://github.com/valkey-io/valkey) · [Valkey Official Documentation](https://valkey.io/docs/) · [Redis Documentation Reference](https://redis.io/docs/latest/) | `.opensource/valkey/current` |
 | `vim` | `devops-cloud` | `-` | `v9.2.1509` | `LINK_ONLY` | [Source](https://github.com/vim/vim) · [Vim Official Help Manual](https://vimhelp.org/) | `.opensource/vim/current` |
+
+---
+
+## 1-B. 트랙 1 — 로컬 도서 부록 소스: 판본 고정 코드 마스터 표 (`7종`, `.book-sources/`)
+
+| 슬러그 | 분야 | 로컬 고정 버전 | 최신 릴리즈 | 상태 | 업스트림 소스 & 공식문서 | 로컬 경로 |
+| :--- | :--- | :--- | :--- | :---: | :--- | :--- |
+| `deep-learning-from-scratch` | `ai-ml` | `master-07b11618cdb5` | `-` | `LOCAL_IMMUTABLE` | [Source](https://github.com/oreilly-japan/deep-learning-from-scratch) · [Deep Learning from Scratch 1 Official Code](https://github.com/oreilly-japan/deep-learning-from-scratch) | `.book-sources/deep-learning-from-scratch/current` |
+| `deep-learning-from-scratch-3` | `ai-ml` | `master-b5f3cf12a9e4` | `-` | `LOCAL_IMMUTABLE` | [Source](https://github.com/oreilly-japan/deep-learning-from-scratch-3) · [Deep Learning from Scratch 3 (DeZero)](https://github.com/oreilly-japan/deep-learning-from-scratch-3) | `.book-sources/deep-learning-from-scratch-3/current` |
+| `fluentpython-example-code-2e` | `python-ai` | `master-cf3161ca006b` | `-` | `LOCAL_IMMUTABLE` | [Source](https://github.com/fluentpython/example-code-2e) · [Fluent Python 2e Official Examples](https://www.fluentpython.com/) | `.book-sources/fluentpython-example-code-2e/current` |
+| `LLMs-from-scratch` | `ai-ml` | `v1.0.20` | `-` | `LOCAL_IMMUTABLE` | [Source](https://github.com/rasbt/LLMs-from-scratch) · [Build a Large Language Model (Official Repo)](https://github.com/rasbt/LLMs-from-scratch) | `.book-sources/LLMs-from-scratch/current` |
+| `ostep-code` | `cpp-linux` | `master-ba628e3dd929` | `-` | `LOCAL_IMMUTABLE` | [Source](https://github.com/remzi-arpacidusseau/ostep-code) · [OSTEP Official Free Book & Code](https://pages.cs.wisc.edu/~remzi/OSTEP/) | `.book-sources/ostep-code/current` |
+| `Pro-Spring-7` | `java-spring` | `main-e34aba3cda43` | `-` | `LOCAL_IMMUTABLE` | [Source](https://github.com/Apress/Pro-Spring-7) · [Apress Pro Spring Official Source](https://github.com/Apress/Pro-Spring-7) | `.book-sources/Pro-Spring-7/current` |
+| `tlpi-dist` | `cpp-linux` | `260523` | `-` | `LOCAL_IMMUTABLE` | [Source](https://man7.org/tlpi/code/) · [TLPI Official Site & Code Distribution](https://man7.org/tlpi/) | `.book-sources/tlpi-dist/current` |
 
 ---
 

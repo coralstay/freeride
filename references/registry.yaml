@@ -9,6 +9,7 @@
 # ---
 schema_version: 2
 store_root: .opensource
+book_store_root: .book-sources
 doctree_pointers:
   category_tree: doctree/config/category_tree.yaml
   content_category_map: doctree/config/content_category_map.yaml
@@ -37,6 +38,7 @@ sources:
   latest_checked_at: 2026-12-10 16:05:38 UTC+09:00
   local_path: .opensource/aws-cli/current
   doc_paths: []
+  ingestion_track: external_ref
 - slug: bcc
   name: bcc
   category: cpp-linux
@@ -59,6 +61,7 @@ sources:
   - docs
   - man
   - README.md
+  ingestion_track: external_ref
 - slug: bpftrace
   name: bpftrace
   category: cpp-linux
@@ -81,6 +84,7 @@ sources:
   - docs
   - man
   - README.md
+  ingestion_track: external_ref
 - slug: catala
   name: catala
   category: research-code
@@ -102,6 +106,7 @@ sources:
   doc_paths:
   - doc
   - README.md
+  ingestion_track: external_ref
 - slug: claude-code
   name: Anthropic Claude Code CLI
   category: ai-ml
@@ -124,6 +129,7 @@ sources:
   latest_checked_at: 2026-12-10 16:05:38 UTC+09:00
   local_path: .opensource/claude-code/current
   doc_paths: []
+  ingestion_track: external_ref
 - slug: containerd
   name: containerd
   category: devops-cloud
@@ -145,6 +151,7 @@ sources:
   doc_paths:
   - docs
   - README.md
+  ingestion_track: external_ref
 - slug: cpython
   name: cpython
   category: python-ai
@@ -170,6 +177,7 @@ sources:
   doc_paths:
   - Doc
   - README.rst
+  ingestion_track: external_ref
 - slug: curl
   name: curl (HTTP/1.1 · HTTP/2 · HTTP/3 · TLS)
   category: cpp-linux
@@ -195,6 +203,7 @@ sources:
   latest_checked_at: 2026-12-10 16:05:38 UTC+09:00
   local_path: .opensource/curl/current
   doc_paths: []
+  ingestion_track: external_ref
 - slug: deep-learning-from-scratch
   name: deep-learning-from-scratch
   category: ai-ml
@@ -212,9 +221,10 @@ sources:
   current_version: master-07b11618cdb5
   latest_version: null
   latest_checked_at: null
-  local_path: .opensource/deep-learning-from-scratch/current
+  local_path: .book-sources/deep-learning-from-scratch/current
   doc_paths:
   - README.md
+  ingestion_track: book_local
 - slug: deep-learning-from-scratch-3
   name: deep-learning-from-scratch-3
   category: ai-ml
@@ -232,9 +242,10 @@ sources:
   current_version: master-b5f3cf12a9e4
   latest_version: null
   latest_checked_at: null
-  local_path: .opensource/deep-learning-from-scratch-3/current
+  local_path: .book-sources/deep-learning-from-scratch-3/current
   doc_paths:
   - README.md
+  ingestion_track: book_local
 - slug: docker-docs
   name: docker-docs
   category: devops-cloud
@@ -258,6 +269,7 @@ sources:
   - content/manuals
   - content/reference
   - README.md
+  ingestion_track: external_ref
 - slug: fluentpython-example-code-2e
   name: fluentpython-example-code-2e
   category: python-ai
@@ -275,9 +287,10 @@ sources:
   current_version: master-cf3161ca006b
   latest_version: null
   latest_checked_at: null
-  local_path: .opensource/fluentpython-example-code-2e/current
+  local_path: .book-sources/fluentpython-example-code-2e/current
   doc_paths:
   - README.md
+  ingestion_track: book_local
 - slug: gcc
   name: GNU Compiler Collection (GCC / libstdc++)
   category: cpp-linux
@@ -301,6 +314,7 @@ sources:
   latest_checked_at: 2026-12-10 16:05:38 UTC+09:00
   local_path: .opensource/gcc/current
   doc_paths: []
+  ingestion_track: external_ref
 - slug: git
   name: git
   category: devops-cloud
@@ -324,6 +338,7 @@ sources:
   doc_paths:
   - Documentation
   - README.md
+  ingestion_track: external_ref
 - slug: googletest
   name: googletest
   category: software-testing
@@ -346,6 +361,7 @@ sources:
   doc_paths:
   - docs
   - README.md
+  ingestion_track: external_ref
 - slug: graphql-spec
   name: graphql-spec
   category: software-testing
@@ -368,6 +384,7 @@ sources:
   doc_paths:
   - spec
   - README.md
+  ingestion_track: external_ref
 - slug: hibernate-orm
   name: hibernate-orm
   category: java-spring
@@ -391,6 +408,7 @@ sources:
   doc_paths:
   - documentation
   - README.adoc
+  ingestion_track: external_ref
 - slug: jmeter
   name: jmeter
   category: software-testing
@@ -412,6 +430,7 @@ sources:
   doc_paths:
   - xdocs
   - README.md
+  ingestion_track: external_ref
 - slug: junit5
   name: junit5
   category: software-testing
@@ -434,6 +453,7 @@ sources:
   doc_paths:
   - documentation
   - README.md
+  ingestion_track: external_ref
 - slug: kafka
   name: Apache Kafka (Distributed Event Streaming)
   category: devops-cloud
@@ -454,6 +474,7 @@ sources:
   latest_checked_at: null
   local_path: .opensource/kafka/current
   doc_paths: []
+  ingestion_track: external_ref
 - slug: kotlin
   name: kotlin
   category: java-spring
@@ -476,6 +497,7 @@ sources:
   - spec-docs
   - docs
   - ReadMe.md
+  ingestion_track: external_ref
 - slug: kubernetes
   name: kubernetes
   category: devops-cloud
@@ -502,6 +524,7 @@ sources:
   - api
   - docs
   - README.md
+  ingestion_track: external_ref
 - slug: kubernetes-website
   name: kubernetes-website
   category: devops-cloud
@@ -525,6 +548,7 @@ sources:
   - content/en/docs
   - content/ko/docs
   - README.md
+  ingestion_track: external_ref
 - slug: libbpf
   name: libbpf
   category: cpp-linux
@@ -546,6 +570,7 @@ sources:
   doc_paths:
   - docs
   - README.md
+  ingestion_track: external_ref
 - slug: linux
   name: linux
   category: cpp-linux
@@ -574,6 +599,7 @@ sources:
   doc_paths:
   - Documentation
   - README
+  ingestion_track: external_ref
 - slug: LLMs-from-scratch
   name: LLMs-from-scratch
   category: ai-ml
@@ -590,11 +616,12 @@ sources:
   - handcrafted-python
   - research
   current_version: v1.0.20
-  latest_version: v1.0.20
+  latest_version: null
   latest_checked_at: 2026-12-10 16:09:53 UTC+09:00
-  local_path: .opensource/LLMs-from-scratch/current
+  local_path: .book-sources/LLMs-from-scratch/current
   doc_paths:
   - README.md
+  ingestion_track: book_local
 - slug: llvm-project
   name: LLVM / Clang (C & C++ Compiler)
   category: cpp-linux
@@ -617,6 +644,7 @@ sources:
   latest_checked_at: 2026-12-10 16:05:38 UTC+09:00
   local_path: .opensource/llvm-project/current
   doc_paths: []
+  ingestion_track: external_ref
 - slug: lucene
   name: Apache Lucene (Full-Text IR & BM25 Engine)
   category: ai-ml
@@ -637,6 +665,7 @@ sources:
   latest_checked_at: 2026-12-10 16:09:53 UTC+09:00
   local_path: .opensource/lucene/current
   doc_paths: []
+  ingestion_track: external_ref
 - slug: mamba
   name: mamba
   category: ai-ml
@@ -657,6 +686,7 @@ sources:
   local_path: .opensource/mamba/current
   doc_paths:
   - README.md
+  ingestion_track: external_ref
 - slug: man-pages
   name: man-pages
   category: cpp-linux
@@ -679,6 +709,7 @@ sources:
   doc_paths:
   - man
   - README
+  ingestion_track: external_ref
 - slug: moby
   name: moby
   category: devops-cloud
@@ -701,6 +732,7 @@ sources:
   - docs
   - man
   - README.md
+  ingestion_track: external_ref
 - slug: mongo
   name: mongo
   category: databases
@@ -723,6 +755,7 @@ sources:
   doc_paths:
   - docs
   - README.md
+  ingestion_track: external_ref
 - slug: mysql-server
   name: mysql-server
   category: databases
@@ -745,6 +778,7 @@ sources:
   - Docs
   - man
   - README
+  ingestion_track: external_ref
 - slug: neovim
   name: Neovim Editor
   category: devops-cloud
@@ -764,6 +798,7 @@ sources:
   latest_checked_at: 2026-12-10 16:05:38 UTC+09:00
   local_path: .opensource/neovim/current
   doc_paths: []
+  ingestion_track: external_ref
 - slug: next.js
   name: next.js
   category: ts-web
@@ -785,6 +820,7 @@ sources:
   local_path: .opensource/next.js/current
   doc_paths:
   - docs
+  ingestion_track: external_ref
 - slug: nginx
   name: NGINX HTTP Server & Reverse Proxy
   category: devops-cloud
@@ -808,6 +844,7 @@ sources:
   latest_checked_at: 2026-12-10 16:05:38 UTC+09:00
   local_path: .opensource/nginx/current
   doc_paths: []
+  ingestion_track: external_ref
 - slug: numpy
   name: numpy
   category: python-ai
@@ -832,6 +869,7 @@ sources:
   - doc
   - doc/source
   - README.md
+  ingestion_track: external_ref
 - slug: openjdk-jdk
   name: OpenJDK (JDK / HotSpot JVM)
   category: java-spring
@@ -853,6 +891,7 @@ sources:
   latest_checked_at: 2026-12-10 16:59:15 UTC+09:00
   local_path: .opensource/openjdk-jdk/current
   doc_paths: []
+  ingestion_track: external_ref
 - slug: openssl
   name: openssl
   category: security-crypto
@@ -876,6 +915,7 @@ sources:
   doc_paths:
   - doc
   - README.md
+  ingestion_track: external_ref
 - slug: opentelemetry-specification
   name: opentelemetry-specification
   category: devops-cloud
@@ -899,6 +939,7 @@ sources:
   doc_paths:
   - specification
   - README.md
+  ingestion_track: external_ref
 - slug: ostep-code
   name: ostep-code
   category: cpp-linux
@@ -916,9 +957,10 @@ sources:
   current_version: master-ba628e3dd929
   latest_version: null
   latest_checked_at: null
-  local_path: .opensource/ostep-code/current
+  local_path: .book-sources/ostep-code/current
   doc_paths:
   - README.md
+  ingestion_track: book_local
 - slug: pandas
   name: pandas
   category: python-ai
@@ -940,6 +982,7 @@ sources:
   local_path: .opensource/pandas/current
   doc_paths:
   - README.md
+  ingestion_track: external_ref
 - slug: pandas-docs
   name: pandas-docs
   category: python-ai
@@ -963,6 +1006,7 @@ sources:
   - reference
   - getting_started
   - index.html
+  ingestion_track: external_ref
 - slug: postgres
   name: postgres
   category: databases
@@ -988,6 +1032,7 @@ sources:
   - doc
   - doc/src
   - README.md
+  ingestion_track: external_ref
 - slug: Pro-Spring-7
   name: Pro-Spring-7
   category: java-spring
@@ -1005,9 +1050,10 @@ sources:
   current_version: main-e34aba3cda43
   latest_version: null
   latest_checked_at: null
-  local_path: .opensource/Pro-Spring-7/current
+  local_path: .book-sources/Pro-Spring-7/current
   doc_paths:
   - README.adoc
+  ingestion_track: book_local
 - slug: prometheus
   name: prometheus
   category: devops-cloud
@@ -1031,6 +1077,7 @@ sources:
   - docs
   - documentation
   - README.md
+  ingestion_track: external_ref
 - slug: pytorch
   name: pytorch
   category: ai-ml
@@ -1054,6 +1101,7 @@ sources:
   - docs
   - docs/source
   - README.md
+  ingestion_track: external_ref
 - slug: react
   name: react
   category: ts-web
@@ -1076,6 +1124,7 @@ sources:
   doc_paths:
   - packages/react
   - README.md
+  ingestion_track: external_ref
 - slug: react.dev
   name: react.dev
   category: ts-web
@@ -1097,6 +1146,7 @@ sources:
   doc_paths:
   - src/content
   - README.md
+  ingestion_track: external_ref
 - slug: scikit-learn
   name: scikit-learn
   category: ai-ml
@@ -1118,6 +1168,7 @@ sources:
   doc_paths:
   - doc
   - README.rst
+  ingestion_track: external_ref
 - slug: scipy
   name: scipy
   category: math-scientific
@@ -1143,6 +1194,7 @@ sources:
   - doc/source
   - doc
   - README.rst
+  ingestion_track: external_ref
 - slug: spring-boot
   name: spring-boot
   category: java-spring
@@ -1166,6 +1218,7 @@ sources:
   doc_paths:
   - spring-boot-project/spring-boot-docs
   - README.adoc
+  ingestion_track: external_ref
 - slug: spring-data-jpa
   name: Spring Data JPA
   category: java-spring
@@ -1186,6 +1239,7 @@ sources:
   latest_checked_at: 2026-12-10 16:05:38 UTC+09:00
   local_path: .opensource/spring-data-jpa/current
   doc_paths: []
+  ingestion_track: external_ref
 - slug: spring-framework
   name: spring-framework
   category: java-spring
@@ -1209,6 +1263,7 @@ sources:
   doc_paths:
   - framework-docs
   - README.md
+  ingestion_track: external_ref
 - slug: spring-security
   name: spring-security
   category: java-spring
@@ -1232,6 +1287,7 @@ sources:
   doc_paths:
   - docs
   - README.adoc
+  ingestion_track: external_ref
 - slug: sqlfluff
   name: sqlfluff
   category: databases
@@ -1254,6 +1310,7 @@ sources:
   - docs
   - docs/source
   - README.md
+  ingestion_track: external_ref
 - slug: sqlite
   name: sqlite
   category: databases
@@ -1275,6 +1332,7 @@ sources:
   doc_paths:
   - doc
   - README.md
+  ingestion_track: external_ref
 - slug: sqlite-doc
   name: sqlite-doc
   category: databases
@@ -1297,6 +1355,7 @@ sources:
   - index.html
   - lang.html
   - queryplanner.html
+  ingestion_track: external_ref
 - slug: statsmodels
   name: statsmodels
   category: math-scientific
@@ -1321,6 +1380,7 @@ sources:
   - docs/source
   - docs
   - README.rst
+  ingestion_track: external_ref
 - slug: sympy
   name: sympy
   category: math-scientific
@@ -1344,6 +1404,7 @@ sources:
   - doc/src
   - doc
   - README.md
+  ingestion_track: external_ref
 - slug: terraform
   name: terraform
   category: devops-cloud
@@ -1366,6 +1427,7 @@ sources:
   - docs
   - website
   - README.md
+  ingestion_track: external_ref
 - slug: terraform-provider-aws
   name: Terraform AWS Provider
   category: devops-cloud
@@ -1387,6 +1449,7 @@ sources:
   latest_checked_at: 2026-12-10 16:05:38 UTC+09:00
   local_path: .opensource/terraform-provider-aws/current
   doc_paths: []
+  ingestion_track: external_ref
 - slug: tlpi-dist
   name: tlpi-dist
   category: cpp-linux
@@ -1404,9 +1467,10 @@ sources:
   current_version: '260523'
   latest_version: null
   latest_checked_at: null
-  local_path: .opensource/tlpi-dist/current
+  local_path: .book-sources/tlpi-dist/current
   doc_paths:
   - README
+  ingestion_track: book_local
 - slug: tomcat
   name: tomcat
   category: java-spring
@@ -1429,6 +1493,7 @@ sources:
   doc_paths:
   - webapps/docs
   - README.md
+  ingestion_track: external_ref
 - slug: transformers
   name: transformers
   category: ai-ml
@@ -1455,6 +1520,7 @@ sources:
   - docs
   - docs/source
   - README.md
+  ingestion_track: external_ref
 - slug: TypeScript
   name: TypeScript
   category: ts-web
@@ -1478,6 +1544,7 @@ sources:
   - lib
   - src
   - README.md
+  ingestion_track: external_ref
 - slug: TypeScript-Website
   name: TypeScript-Website
   category: ts-web
@@ -1499,6 +1566,7 @@ sources:
   doc_paths:
   - packages/documentation/copy/en
   - README.md
+  ingestion_track: external_ref
 - slug: TypeScript-Website-Localizations
   name: TypeScript-Website-Localizations
   category: ts-web
@@ -1521,6 +1589,7 @@ sources:
   - docs/documentation/ko
   - docs
   - README.md
+  ingestion_track: external_ref
 - slug: valkey
   name: Valkey (Open-Source Redis-Compatible Store)
   category: databases
@@ -1544,6 +1613,7 @@ sources:
   latest_checked_at: 2026-12-10 16:05:38 UTC+09:00
   local_path: .opensource/valkey/current
   doc_paths: []
+  ingestion_track: external_ref
 - slug: vim
   name: Vim Text Editor
   category: devops-cloud
@@ -1563,6 +1633,7 @@ sources:
   latest_checked_at: 2026-12-10 16:05:38 UTC+09:00
   local_path: .opensource/vim/current
   doc_paths: []
+  ingestion_track: external_ref
 standards:
 - id: ieee-1003-1-posix
   title: IEEE Std 1003.1 (POSIX.1-2024)
