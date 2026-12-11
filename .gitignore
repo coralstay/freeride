@@ -25,6 +25,7 @@ software-architecture/
 !real-estate/
 !references/
 !research/
+!tests/
 
 # 저작권 원문 · 파생 산출물 · 로컬 도서 부록 · 오픈소스 번들 3중 격리 (전 하위 트랙 공통 차단, TASK-16)
 **/contents/
@@ -37,6 +38,11 @@ software-architecture/
 **/*.epub
 *.pdf
 *.epub
+
+# Python 테스트 캐시 차단
+**/__pycache__/
+.pytest_cache/
+.hypothesis/
 
 # macOS
 **/.DS_Store
